@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-11-27T22:06:23.087Z",
+  "updatedAt": "2026-11-28T22:03:53.041Z",
   "items": [
+    {
+      "id": "e7821d9d7b02989b",
+      "title": "Finlay Mangan Covers DSCENE Magazine’s The Method Issue - dscene magazine",
+      "url": "https://www.designscene.net/2026/11/finlay-mangan-cover.html",
+      "publishedAt": "2026-11-28T20:37:30.000Z",
+      "publisher": "dscene magazine",
+      "image": "https://www.designscene.net/wp-content/uploads/2026/11/dscene-025-mens-shoot.webp",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-11-28T22:03:44.341Z",
+      "summary": null,
+      "tags": []
+    },
     {
       "id": "58038497c47ef2d8",
       "title": "川久保玲がデザインした BE@RBRICK のフィギュアやアパレル全22型が COMME des GARÇONS の各店に集結 - Hypebeast",
@@ -67,6 +79,18 @@
       "importance": 2
     },
     {
+      "id": "daf0a83160b95f98",
+      "title": "Nightboutique Is The Archive For Mad Pieces With A Story Behind Them - 10 Magazine",
+      "url": "https://10magazine.com/nightboutique-archive-tw77/",
+      "publishedAt": "2026-11-26T14:05:10.000Z",
+      "publisher": "10 Magazine",
+      "image": "https://10magazine.com/wp-content/uploads/2026/11/Copy-of-Artboard-1.psd-17.jpg",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-11-28T22:03:44.341Z",
+      "summary": null,
+      "tags": []
+    },
+    {
       "id": "bedfe5f4cae06e3f",
       "title": "Luca Magliano On His Favourite Comme Des Garçons Suit",
       "url": "https://10magazine.com/luca-magliano-suit-tm64/",
@@ -80,6 +104,20 @@
         "インタビュー"
       ],
       "importance": 1
+    },
+    {
+      "id": "93d4c0fb48f1fde2",
+      "title": "コムデギャルソンオムドゥ 21SS DG-T016 ブラック ジップアップ フーディ L - SNKRDUNK",
+      "url": "https://snkrdunk.com/apparel-free-used-items/53587093",
+      "publishedAt": "2026-11-25T11:17:56.000Z",
+      "publisher": "SNKRDUNK",
+      "image": null,
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-11-28T22:03:44.103Z",
+      "summary": null,
+      "tags": [
+        "二次流通"
+      ]
     },
     {
       "id": "90b4e3ff6ffab4ee",
@@ -160,6 +198,18 @@
         "二次流通"
       ],
       "importance": 1
+    },
+    {
+      "id": "ad0ca1b488f1ca88",
+      "title": "Kyoichi Tsuzuki Goes Behind Closed Doors With Japan’s Most Devoted Fashion Collectors",
+      "url": "https://10magazine.com/kyoichi-tsuzuki-goes-behind-closed-doors-with-japans-most-devoted-fashion-collectors/",
+      "publishedAt": "2026-11-23T15:09:17.000Z",
+      "publisher": null,
+      "image": "https://10magazine.com/wp-content/uploads/2026/11/Copy-of-Artboard-1.psd-1-1.jpg",
+      "feed": "10 Magazine",
+      "fetchedAt": "2026-11-28T22:03:40.176Z",
+      "summary": null,
+      "tags": []
     },
     {
       "id": "193a3a5a31c3b412",
@@ -3406,6 +3456,20 @@
       ]
     },
     {
+      "id": "c716b5f058dc08d4",
+      "title": "COMME des GARCONS HOMME Batoner W-Name Wool Crew Neck Knit \"Black\" - SNKRDUNK",
+      "url": "https://snkrdunk.com/apparels/880283",
+      "publishedAt": "2026-09-04T12:17:53.000Z",
+      "publisher": "SNKRDUNK",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/16732a6e-bb29-45f0-8584-d0d5dccb6da7.webp",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-11-28T22:03:44.103Z",
+      "summary": null,
+      "tags": [
+        "二次流通"
+      ]
+    },
+    {
       "id": "2eaf636978859df1",
       "title": "des COMME tricot 画像50枚 2020-21年秋冬 KLD トリココムデギャルソンtricot COMME des GARCONS コットンジップデザインニット カーキS位 - pappaspost.com",
       "url": "https://www.pappaspost.com/?r",
@@ -5350,6 +5414,18 @@
         "二次流通"
       ],
       "importance": 1
+    },
+    {
+      "id": "913da83d170a6624",
+      "title": "【スナップ】50代のおしゃれさんはこう着る！小物で魅せるモノトーンコーデ - TRILL",
+      "url": "https://trilltrill.jp/articles/4912419",
+      "publishedAt": "2026-08-03T07:00:00.000Z",
+      "publisher": "TRILL",
+      "image": "https://media.trilltrill.jp/articles/4912419/featured-image.0ff934241f8470939201274d5e17f779?w=1200",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-11-28T22:03:44.104Z",
+      "summary": null,
+      "tags": []
     },
     {
       "id": "10b0ca41bc28eadf",
@@ -7488,6 +7564,18 @@
       "importance": 1
     },
     {
+      "id": "a60bcd110032bd7c",
+      "title": "“化繊”の無限の可能性。表現の幅を支える「コムデギャルソンの非天然素材」 - TRILL",
+      "url": "https://trilltrill.jp/articles/4836184",
+      "publishedAt": "2026-07-07T07:00:00.000Z",
+      "publisher": "TRILL",
+      "image": "https://media.trilltrill.jp/articles/4836184/featured-image.be116902196b2eeb1d597dca922c411a?w=1200",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-11-28T22:03:44.103Z",
+      "summary": null,
+      "tags": []
+    },
+    {
       "id": "050d3b1a9df58f13",
       "title": "【スナップ】“ギャルソン”ラバーはブランド横断のミックススタイルが気分　個性派アイテムも自在に着こなして",
       "url": "https://www.wwdjapan.com/articles/2443608",
@@ -8866,6 +8954,18 @@
         "二次流通"
       ],
       "importance": 1
+    },
+    {
+      "id": "787472f0c93b8e14",
+      "title": "【スナップ】「コムデギャルソン」のプリーツスカートに何合わせる？“楳図かずおTシャツ”でキャッチ―に - TRILL",
+      "url": "https://trilltrill.jp/articles/4780365",
+      "publishedAt": "2026-06-13T07:00:00.000Z",
+      "publisher": "TRILL",
+      "image": "https://media.trilltrill.jp/articles/4780365/featured-image.0885c1405ddfb6e63db6412f6e626da9?w=1200",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-11-28T22:03:44.104Z",
+      "summary": null,
+      "tags": []
     },
     {
       "id": "d94dce99c7ca4337",
@@ -10326,6 +10426,20 @@
       "importance": 2
     },
     {
+      "id": "f40884862365d780",
+      "title": "COMME des GARCONS HOMME Deux Eco Leather Tote Bag \"Black\"の新品/中古服・ブランド古着通販｜スニダン - SNKRDUNK",
+      "url": "https://snkrdunk.com/apparels/789218",
+      "publishedAt": "2026-04-03T03:18:49.000Z",
+      "publisher": "SNKRDUNK",
+      "image": null,
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-11-28T22:03:44.103Z",
+      "summary": null,
+      "tags": [
+        "二次流通"
+      ]
+    },
+    {
       "id": "00ccf3edf12100f3",
       "title": "COMME des GARCONS HOMME PLUS(コムデギャルソン オムプリュス) 人気の新作/中古通販【スニーカーダンク】 - SNKRDUNK",
       "url": "https://snkrdunk.com/brands/commedesgarcons-hommeplus",
@@ -11351,6 +11465,18 @@
       "image": "https://wwd.com/wp-content/uploads/2026/02/C.A.-Portrait-2-Cedric-Delaunoy.jpg?crop=0px%2C325px%2C2996px%2C1682px&resize=1000%2C563",
       "importance": 3,
       "cluster": "astuguevieille-obituary"
+    },
+    {
+      "id": "8771daeb30ef9ef1",
+      "title": "【スナップ】「コムデギャルソン」の靴下で足元のおしゃれをもっと楽しく！ - TRILL",
+      "url": "https://trilltrill.jp/articles/4579084",
+      "publishedAt": "2026-02-15T08:00:00.000Z",
+      "publisher": "TRILL",
+      "image": "https://media.trilltrill.jp/articles/4579084/featured-image.cb5bc04ab3c4f32441e7039010b21a86?w=1200",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-11-28T22:03:44.104Z",
+      "summary": null,
+      "tags": []
     },
     {
       "id": "5067d9ebfddc0973",
