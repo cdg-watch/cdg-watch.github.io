@@ -9,4 +9,7 @@ SNS運用エージェントが「公式コラボでない」「意見記事で�
 
 2026-11-27  https://10magazine.com/luca-magliano-suit-tm64/  愛用のコムデギャルソン オム・プリュス95SSスーツについての私物紹介インタビューで、発売日・発表日等の「出来事」を伴わない意見記事のため核心情報なし
 2026-11-27  https://smartmag.jp/archives/97179/  CDG HOMME PLUSとの過去コラボは背景紹介のみで主題ではなく、主題はキッズラブゲイトの春ブーツのため対象外(11-26・11-27の要約で2日連続削除、Issue #47の発端)
+2026-11-29  https://10magazine.com/nightboutique-archive-tw77/  ベルリンのヴィンテージアーカイブ「Nightboutique」へのインタビュー記事。コム デ ギャルソンは所蔵品の一例・市場変化の引用比較としてのみ触れられ主題ではない(フィルタ誤検知)
+2026-11-29  https://10magazine.com/kyoichi-tsuzuki-goes-behind-closed-doors-with-japans-most-devoted-fashion-collectors/  都築響一氏の写真集『Happy Victims』紹介記事。コム デ ギャルソンは「買い求める仏教僧」という一文の例示のみで主題ではない。前日(2026-11-28)にも同一記事をフィルタ誤検知として削除済みだが本ログ未登録のため再収集されたため、再発防止のため登録
+2026-11-29  https://trilltrill.jp/articles/4912419  50代女性のモノトーンコーデスナップ記事。コム デ ギャルソンは本文になく「関連する他の記事」見出しリンクにのみ出現するフィルタ誤検知
 

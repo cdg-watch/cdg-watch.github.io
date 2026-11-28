@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:03:53.041Z",
+  "updatedAt": "2026-11-28T22:06:20.551Z",
   "items": [
     {
       "id": "e7821d9d7b02989b",
@@ -10,8 +10,11 @@
       "image": "https://www.designscene.net/wp-content/uploads/2026/11/dscene-025-mens-shoot.webp",
       "feed": "Google News (English)",
       "fetchedAt": "2026-11-28T22:03:44.341Z",
-      "summary": null,
-      "tags": []
+      "summary": "DSCENE Magazine最新号「The Method Issue」の表紙特集で、モデルのフィンレイ・マンガンがコム デ ギャルソン・オム プリュスを着用。企画テーマ「男性性の構築」にあたり、川久保玲によるメンズウェアの慣習への問いかけが参照されている。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "58038497c47ef2d8",
@@ -79,18 +82,6 @@
       "importance": 2
     },
     {
-      "id": "daf0a83160b95f98",
-      "title": "Nightboutique Is The Archive For Mad Pieces With A Story Behind Them - 10 Magazine",
-      "url": "https://10magazine.com/nightboutique-archive-tw77/",
-      "publishedAt": "2026-11-26T14:05:10.000Z",
-      "publisher": "10 Magazine",
-      "image": "https://10magazine.com/wp-content/uploads/2026/11/Copy-of-Artboard-1.psd-17.jpg",
-      "feed": "Google News (English)",
-      "fetchedAt": "2026-11-28T22:03:44.341Z",
-      "summary": null,
-      "tags": []
-    },
-    {
       "id": "bedfe5f4cae06e3f",
       "title": "Luca Magliano On His Favourite Comme Des Garçons Suit",
       "url": "https://10magazine.com/luca-magliano-suit-tm64/",
@@ -114,7 +105,7 @@
       "image": null,
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-11-28T22:03:44.103Z",
-      "summary": null,
+      "summary": "(要約取得不可)",
       "tags": [
         "二次流通"
       ]
@@ -198,18 +189,6 @@
         "二次流通"
       ],
       "importance": 1
-    },
-    {
-      "id": "ad0ca1b488f1ca88",
-      "title": "Kyoichi Tsuzuki Goes Behind Closed Doors With Japan’s Most Devoted Fashion Collectors",
-      "url": "https://10magazine.com/kyoichi-tsuzuki-goes-behind-closed-doors-with-japans-most-devoted-fashion-collectors/",
-      "publishedAt": "2026-11-23T15:09:17.000Z",
-      "publisher": null,
-      "image": "https://10magazine.com/wp-content/uploads/2026/11/Copy-of-Artboard-1.psd-1-1.jpg",
-      "feed": "10 Magazine",
-      "fetchedAt": "2026-11-28T22:03:40.176Z",
-      "summary": null,
-      "tags": []
     },
     {
       "id": "193a3a5a31c3b412",
@@ -3464,10 +3443,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/16732a6e-bb29-45f0-8584-d0d5dccb6da7.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-11-28T22:03:44.103Z",
-      "summary": null,
+      "summary": "コムデギャルソン オム×バトナーのWネームウールクルーネックニット「ブラック」がSNKRDUNKに掲載。現在出品はなく、参考価格は75,900円。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "2eaf636978859df1",
@@ -5414,18 +5394,6 @@
         "二次流通"
       ],
       "importance": 1
-    },
-    {
-      "id": "913da83d170a6624",
-      "title": "【スナップ】50代のおしゃれさんはこう着る！小物で魅せるモノトーンコーデ - TRILL",
-      "url": "https://trilltrill.jp/articles/4912419",
-      "publishedAt": "2026-08-03T07:00:00.000Z",
-      "publisher": "TRILL",
-      "image": "https://media.trilltrill.jp/articles/4912419/featured-image.0ff934241f8470939201274d5e17f779?w=1200",
-      "feed": "Google News (日本語)",
-      "fetchedAt": "2026-11-28T22:03:44.104Z",
-      "summary": null,
-      "tags": []
     },
     {
       "id": "10b0ca41bc28eadf",
@@ -7572,8 +7540,11 @@
       "image": "https://media.trilltrill.jp/articles/4836184/featured-image.be116902196b2eeb1d597dca922c411a?w=1200",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-11-28T22:03:44.103Z",
-      "summary": null,
-      "tags": []
+      "summary": "コムデギャルソンがポリエステルなどの化学繊維を、天然素材と並ぶ基本素材として扱ってきた姿勢を紹介する記事。発色や丈夫さ、乾きやすさを活かしたコム デ ギャルソン・オム ドゥのジャケットなどが例に挙げられている。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "050d3b1a9df58f13",
@@ -8964,8 +8935,11 @@
       "image": "https://media.trilltrill.jp/articles/4780365/featured-image.0885c1405ddfb6e63db6412f6e626da9?w=1200",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-11-28T22:03:44.104Z",
-      "summary": null,
-      "tags": []
+      "summary": "大人のおしゃれ手帖のスナップで、60代の女性が楳図かずお氏のイラストTシャツにコム デ ギャルソンの幅広プリーツスカートを合わせ、モードな雰囲気にまとめたコーディネートを紹介。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "d94dce99c7ca4337",
@@ -10431,13 +10405,14 @@
       "url": "https://snkrdunk.com/apparels/789218",
       "publishedAt": "2026-04-03T03:18:49.000Z",
       "publisher": "SNKRDUNK",
-      "image": null,
+      "image": "https://snkrdunk.com/apparels/789218/opengraph-image?1ac4f6c638b53964",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-11-28T22:03:44.103Z",
-      "summary": null,
+      "summary": "コムデギャルソン オムドゥのエコレザートートバッグ「ブラック」がSNKRDUNKに掲載。関連する中古品はサイズSで36,850円。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "00ccf3edf12100f3",
@@ -11475,8 +11450,11 @@
       "image": "https://media.trilltrill.jp/articles/4579084/featured-image.cb5bc04ab3c4f32441e7039010b21a86?w=1200",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-11-28T22:03:44.104Z",
-      "summary": null,
-      "tags": []
+      "summary": "大人のおしゃれ手帖のスナップで、50代の女性がパラブーツのローファーに黒基調の装いを合わせ、スカートの裾からのぞくコム デ ギャルソンのロゴソックスを足元のポイントにしたコーディネートを紹介。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "5067d9ebfddc0973",
