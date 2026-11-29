@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:04:12.553Z",
+  "updatedAt": "2026-11-29T22:06:48.819Z",
   "items": [
     {
       "id": "6f29f382056f25cb",
@@ -7,14 +7,16 @@
       "url": "https://stupiddope.com/2026/11/comme-des-garcons-marimekko-tote-capsule-december-1/",
       "publishedAt": "2026-11-29T14:59:55.000Z",
       "publisher": "stupidDOPE",
-      "image": null,
+      "image": "https://stupiddope.com/wp-content/uploads/2026/11/featured-17.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-11-29T22:04:07.578Z",
-      "summary": null,
+      "summary": "コム デ ギャルソンがマリメッコのプリントアーカイブから選んだ4柄を使い、トートとショッパー各2柄・2サイズのバッグを展開するカプセルコレクションを、12月1日に国内のコム デ ギャルソン店舗で発売する。",
       "tags": [
         "コラボ",
         "新作"
-      ]
+      ],
+      "cluster": "cdg-marimekko-bag-2026",
+      "importance": 2
     },
     {
       "id": "9c6d1e3b33d21bd4",
@@ -25,10 +27,11 @@
       "image": null,
       "feed": "Google News (English)",
       "fetchedAt": "2026-11-29T22:04:07.578Z",
-      "summary": null,
+      "summary": "(要約取得不可)",
       "tags": [
         "コラボ"
-      ]
+      ],
+      "cluster": "cdg-marimekko-bag-2026"
     },
     {
       "id": "e7821d9d7b02989b",
@@ -51,13 +54,16 @@
       "url": "https://snkrdunk.com/products/FD4159-101",
       "publishedAt": "2026-11-28T01:05:02.000Z",
       "publisher": "SNKRDUNK",
-      "image": null,
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/20230331064320-1.webp?size=l",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-11-29T22:04:07.006Z",
-      "summary": null,
+      "summary": "コムデギャルソン オムプリュス×ナイキ ターミネーターハイのブラックカラーが、スニーカー二次流通サイト「スニダン」に新品/中古フリマ出品されている(最安値約1.5万円、定価3万9600円)。",
       "tags": [
-        "二次流通"
-      ]
+        "二次流通",
+        "コラボ"
+      ],
+      "cluster": "cdg-nike-terminator-high",
+      "importance": 1
     },
     {
       "id": "58038497c47ef2d8",
