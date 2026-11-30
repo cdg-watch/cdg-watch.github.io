@@ -1,36 +1,33 @@
-# CDG Watch 日次ダイジェスト 2026-11-30
+# CDG Watch 日次ダイジェスト 2026-12-01
 
-collect.jsで新規3件収集。`summary: null` の3件を処理(要約2件・取得不可1件[Hypebeast、
-WAFにブロックされ本文取得不可])。削除・フィルタ誤検知はなし。
+collect.jsで新規8件収集。`summary: null` の8件すべてを処理(要約6件・取得不可2件
+[Hypebeast・SNKRDUNK、いずれもアクセス制限でWebFetch不可])。削除・フィルタ誤検知はなし。
 
 ## 今日の要点
 
-- [COMME des GARÇONS x Marimekko Totes and Shoppers: December 1 Release Details - stupidDOPE](https://stupiddope.com/2026/11/comme-des-garcons-marimekko-tote-capsule-december-1/) — マリメッコのプリントアーカイブから4柄を選び、トート・ショッパー各2柄×2サイズで展開するカプセルコレクション。12/1に国内コム デ ギャルソン店舗で発売(既存の `cdg-marimekko-bag-2026` クラスタに合流)。
-- [COMME des GARCONS HOMME PLUS × Nike Terminator High "Black"の新品/中古フリマ(通販)｜スニダン - SNKRDUNK](https://snkrdunk.com/products/FD4159-101) — ナイキとのコラボスニーカー(型番FD4159-101)がスニダンに新品/中古フリマ出品(最安値約1.5万円、定価39,600円)。二次流通掲載。
-- [The COMME des GARÇONS x Marimekko Capsule Cuts Four Finnish Prints Into Everyday Bags - Hypebeast](https://hypebeast.com/2026/11/comme-des-garcons-marimekko-tote-bag-collaboration-collection-release-info) — AWS WAFのチャレンジページに阻まれ本文取得不可。`summary` は「(要約取得不可)」。上記stupidDOPE記事と同一事象のため `cdg-marimekko-bag-2026` クラスタのみ付与し要約は据え置き。
+- [TRADING MUSEUM コム デ ギャルソン×BAJOWOO「THE M1%RACLE」](https://cdg-freak.com/news/trading-museum-bajowoo-miracle-2026/) — CDG FREAK発。表参道・東京ミッドタウンの直営店で12/1〜20展開。安全ピンやスタッズを加えたカスタムシャツ・ジャケット85点に加え、川久保玲氏の提案で実現したGIRLラインTシャツも登場(BAJOWOO初のGIRL参加)。`trading-museum-bajowoo-m1racle` クラスタで同内容のpap-magazine記事と束ね。
+- [コム デ ギャルソン×ステューシー コラボアイテム](https://www.fullress.com/cdg-stussy-20261204/) — 12/4発売。CDG表参道GYRE・丸の内・渋谷パルコ・大阪・福岡ゲリラストアで事前抽選(12/2 17時締切)、オンラインは12/4 11時〜。`cdg-stussy-20261204` 新規クラスタ。
+- [HOLIDAYS WITH BE@RBRICK at COMME des GARÇONS OSAKA](https://www.fullress.com/holidays-with-bearbrick-at-comme-des-garcons-osaka/) — 大阪店でのBE@RBRICKコラボホリデーポップアップ(12/1〜)。既存のスケジュール登録(青山・丸の内・大阪・京都・福岡)と同一キャンペーンのため `productDrops` への追加なし。
 
-⚠古(公開日が本日から7日より前): 該当なし。
+⚠古(公開日が本日から7日より前): [タレントIKKOさんがコム デ ギャルソンのドレスを披露](https://www.chunichi.co.jp/article/239578)(初出2021-04-19。Google Newsフィード経由で本日新着扱いになったバックログ記事)。
 
-二次流通: 本日1件(SNKRDUNK)。既存商品ページのフリマ出品情報。
+二次流通: 本日1件(SNKRDUNK、要約取得不可のため内容未確認。既存タグ付与済み)。
 
-リリースカレンダー: マリメッココラボの発売日(12/1)は既に `data/schedule.json` の
-`productDrops` に登録済み(fashion-press.net記事経由)のため追加なし。
-storeLaunchesは本日(JST 11/30・月曜)対象だが、CDG FREAKの立ち上がり日程ページに
-11/20以降の新規日程が未掲載(ページ自体が10/10更新のまま)のため、未来分の追加なし。
-過去1年より古い項目の削除もなし。
+リリースカレンダー: `productDrops` に新規2件追加(THE M1%RACLE 12/1、CDG×STUSSY 12/4)。
+storeLaunchesは本日(JST 12/1・火曜)対象外(月曜のみ)。過去1年より古い項目の削除もなし。
 
-重要度: stupidDOPE記事(新作コラボ発表)は importance=2。SNKRDUNKの二次流通掲載は
-importance=1(ルーティンのフリマ情報)。
+重要度: THE M1%RACLE(川久保玲氏直接関与の大型コラボ、CDG FREAK発)はimportance=3。
+CDG×STUSSY・BE@RBRICKポップアップはimportance=2。snapやIKKO記事などの小ネタはimportance=1。
+取得不可の2件はimportance未設定。
 
-タグ: stupidDOPE/Hypebeastは既存の`コラボ`に`新作`(stupidDOPEのみ)。SNKRDUNKは
-`二次流通`に`コラボ`を追加。
+タグ: 新規項目に`新作`/`コラボ`/`店舗`/`その他`を内容に応じて付与。SNKRDUNKは既存の`二次流通`を維持。
 
-重複整理・フィルタ誤検知の削除: 本日はなし。
+重複整理・フィルタ誤検知の削除: 本日はなし(pap-magazineとcdg-freakは内容重複だが
+クラスタで束ねるのみで両方残置)。
 
-cluster: 新規clusterなし。既存の `cdg-marimekko-bag-2026`(stupidDOPE・Hypebeast)
-と `cdg-nike-terminator-high`(SNKRDUNK)を使い回し。
+cluster: 新規2件(`cdg-stussy-20261204`、`trading-museum-bajowoo-m1racle`)。
+既存clusterの使い回しは今回なし。
 
 directive: `directive`ラベルのopen Issueは1件(#44, SNS 2段階クエリ方式)。
-11/20付でsnowが「進展があるまで日次コメントは控える」と決定済みで、状況に変化なし
-(SNS運用エージェント側の継続観察事項であり、日次データ収集エージェントの対応範囲外)。
-本日も対応・コメントなし。
+SNS運用エージェント側の継続観察事項であり、日次データ収集エージェントの対応範囲外。
+状況に変化なく、本日も対応・コメントなし。

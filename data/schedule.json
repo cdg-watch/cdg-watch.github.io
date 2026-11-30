@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T22:06:41.000Z",
+  "updatedAt": "2026-11-30T22:06:11.070Z",
   "storeLaunches": [
     {
       "date": "2026-11-20",
@@ -358,6 +358,22 @@
       "price": "財布 16,500円〜30,800円 / 香水ミニチュアセット 26,400円",
       "where": "各正規取扱直営店(12/1〜)、その他取扱ショップ(12/11〜)",
       "url": "https://cdg-freak.com/news/wallet-cdg-extra-small-parfums-2026/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "コム デ ギャルソン×ステューシー コラボアイテム発売",
+      "brand": "COMME des GARÇONS x STUSSY",
+      "price": null,
+      "where": "CDG表参道GYRE・丸の内・渋谷パルコ・大阪・福岡ゲリラストア(事前抽選12/2 17時締切)、CDG公式オンライン(12/4 11時〜)",
+      "url": "https://www.fullress.com/cdg-stussy-20261204/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "TRADING MUSEUM コム デ ギャルソン×BAJOWOO「THE M1%RACLE」発売・展開(〜12/20)",
+      "brand": "TRADING MUSEUM COMME des GARÇONS x BAJOWOO",
+      "price": null,
+      "where": "TRADING MUSEUM COMME des GARÇONS 表参道・東京ミッドタウン",
+      "url": "https://cdg-freak.com/news/trading-museum-bajowoo-miracle-2026/"
     }
   ]
 }
