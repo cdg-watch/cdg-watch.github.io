@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:04:05.750Z",
+  "updatedAt": "2026-12-01T22:08:04.121Z",
   "items": [
     {
       "id": "71a5f5e7a2187927",
@@ -10,10 +10,12 @@
       "image": "https://fashionweekdaily.com/wp-content/uploads/2026/12/Untitled-Design210.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-01T22:03:56.809Z",
-      "summary": null,
+      "summary": "マリメッコとのコラボにより、同社の2種のアーカイブ柄をシルクスクリーンで配したショッパー型トートバッグ2サイズが12月1日に発売。日本の直営店26店舗とソウル・香港・バンコクなど海外一部店舗限定で販売される。",
       "tags": [
         "コラボ"
-      ]
+      ],
+      "cluster": "cdg-marimekko-bag-2026",
+      "importance": 2
     },
     {
       "id": "7c1e25185acc4124",
@@ -24,11 +26,12 @@
       "image": "https://fashionsnap-assets.com/asset/format=auto,fit=crop,width=300,height=300/article/images/2026/12/8d8f8ded-8571-4213-b32f-ab4caf29c916.jpg",
       "feed": "FASHIONSNAP",
       "fetchedAt": "2026-12-01T22:03:38.619Z",
-      "summary": null,
+      "summary": "FASHIONSNAPの連載「今日の1番さん」で、12月1日に青山店で発売されたコム デ ギャルソン×ベアブリックのコラボ商品を購入した写真家とアパレル自営業の2人を取材。ブランドの前衛性やジェンダーを超えた着こなしの自由さが支持される理由として語られている。",
       "tags": [
-        "コラボ",
         "インタビュー"
-      ]
+      ],
+      "cluster": "cdg-bearbrick-holidays-2026",
+      "importance": 1
     },
     {
       "id": "b91b0341825e0760",
@@ -39,11 +42,11 @@
       "image": null,
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-01T22:03:56.809Z",
-      "summary": null,
+      "summary": "(要約取得不可)",
       "tags": [
-        "コラボ",
-        "インタビュー"
-      ]
+        "コラボ"
+      ],
+      "cluster": "cdg-marimekko-bag-2026"
     },
     {
       "id": "9603cf530af80f1a",
@@ -54,8 +57,10 @@
       "image": null,
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-01T22:03:56.809Z",
-      "summary": null,
-      "tags": []
+      "summary": "(要約取得不可)",
+      "tags": [
+        "インタビュー"
+      ]
     },
     {
       "id": "9cc2c16e8e3259a2",
@@ -66,8 +71,13 @@
       "image": "https://openers.jp/images/upload/2026/11/jxv3ersn74u89aiyfyyhcc73k4xwgbpv.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-01T22:03:56.809Z",
-      "summary": null,
-      "tags": []
+      "summary": "コム デ ギャルソンのホリデーキャンペーン「HOLIDAYS WITH BE@RBRICK」が12月1日〜28日に開催。川久保玲デザインのBE@RBRICKや関連アパレル・アクセサリー計22点を、青山・丸の内・大阪・京都・福岡(福岡のみ12/11開始)とパリ・NY等海外拠点のポップアップで展開する。",
+      "tags": [
+        "新作",
+        "店舗"
+      ],
+      "cluster": "cdg-bearbrick-holidays-2026",
+      "importance": 2
     },
     {
       "id": "2d2de154aafee29e",
@@ -206,10 +216,11 @@
       "image": "https://news.walkerplus.com/article/1154044/12115877_615.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-01T22:03:56.232Z",
-      "summary": null,
+      "summary": "コム デ ギャルソンの二つ折り財布(並行輸入品)がAmazonのタイムセールで21%オフの2万1780円になっていたことを紹介する記事(初出は2023年8月、Google Newsフィード経由で再掲され新着表示された可能性)。",
       "tags": [
         "再販/セール"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "9c6d1e3b33d21bd4",
@@ -516,13 +527,15 @@
       "url": "https://snkrdunk.com/products/IV7639-001/used/53351009",
       "publishedAt": "2026-11-21T09:13:31.000Z",
       "publisher": "SNKRDUNK",
-      "image": null,
+      "image": "https://snkrdunk.com/products/IV7639-001/opengraph-image?35f81bf90842a624",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-01T22:03:56.232Z",
-      "summary": null,
+      "summary": "スニーカー専門フリマ「スニーカーダンク」で、コム デ ギャルソン オムプリュス×ナイキ エアジョーダン11「ブラック」の中古出品が確認できる。定価5万3000円に対し、同モデルの中古相場は5万8000円前後。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "cluster": "cdg-hommeplus-airjordan11",
+      "importance": 1
     },
     {
       "id": "f0256b72f3d21095",
