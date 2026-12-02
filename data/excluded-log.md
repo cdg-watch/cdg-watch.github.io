@@ -13,4 +13,4 @@ SNS運用エージェントが「公式コラボでない」「意見記事で�
 2026-11-29  https://10magazine.com/kyoichi-tsuzuki-goes-behind-closed-doors-with-japans-most-devoted-fashion-collectors/  都築響一氏の写真集『Happy Victims』紹介記事。コム デ ギャルソンは「買い求める仏教僧」という一文の例示のみで主題ではない。前日(2026-11-28)にも同一記事をフィルタ誤検知として削除済みだが本ログ未登録のため再収集されたため、再発防止のため登録
 2026-11-29  https://trilltrill.jp/articles/4912419  50代女性のモノトーンコーデスナップ記事。コム デ ギャルソンは本文になく「関連する他の記事」見出しリンクにのみ出現するフィルタ誤検知
 2026-11-29  https://www.designscene.net/2026/11/finlay-mangan-cover.html  DSCENE誌「The Method Issue」表紙特集でオム プリュスを着用したスタイリング紹介のみで、発売日・価格等の出来事を伴わない雑誌特集のため核心情報なし(SNS運用エージェント判定)
-
+2026-12-03  https://vogue.ph/fashion/comme-des-garcons-adrian-joffe-ginza/  Adrian Joffe氏(インターナショナル ディレクター)への創造性・存在意義についての人物インタビューで、発売日・発表日等の「出来事」を伴わない意見記事のため核心情報なし(SNS運用エージェント判定)
