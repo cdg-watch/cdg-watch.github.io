@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:03:34.340Z",
+  "updatedAt": "2026-12-02T22:05:49.202Z",
   "items": [
     {
       "id": "186e3958b1ab0d9f",
@@ -10,7 +10,7 @@
       "image": null,
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-02T22:03:28.925Z",
-      "summary": null,
+      "summary": "(要約取得不可)",
       "tags": [
         "新作"
       ]
@@ -24,10 +24,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/29bc3565-04db-4537-8e2e-fcf254e8c27f.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-02T22:03:28.570Z",
-      "summary": null,
+      "summary": "ウォレット・コム デ ギャルソンの財布を形(ファスナー型/ラウンドジップの二つ折り・長財布)とデザイン(カラーレザー、エンボス、プリント柄、異素材)で分類して紹介し、初めて選ぶ人にはクラシックやポルカドット柄などの定番シリーズを勧める記事。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "c9abc66c026b3e21",
@@ -38,10 +39,12 @@
       "image": "https://www.fashion-press.net/img/news/154133/top.jpg?1796178645",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-02T22:03:28.570Z",
-      "summary": null,
+      "summary": "コム デ ギャルソンとステューシーのコラボ全12型が2026年12月4日発売。ロゴを重ねたニットやジップアップフーディーなどで、CDG直営店(事前抽選制)とE-SHOPで取り扱う。",
       "tags": [
         "コラボ"
-      ]
+      ],
+      "cluster": "cdg-stussy-20261204",
+      "importance": 2
     },
     {
       "id": "5c650e1a8f5f06f6",
@@ -52,10 +55,12 @@
       "image": "https://modernnotoriety.com/wp-content/uploads/2026/12/stussy-cdg-fw26-release-date-info.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-02T22:03:28.925Z",
-      "summary": null,
+      "summary": "ステューシーとコム デ ギャルソンのコラボ全12型が2026年12月4日(米国時間13時)発売。ニットやコーチジャケット、スカーフなどを展開し、ステューシー公式サイトやDover Street Market、CDG店舗などで取り扱う。",
       "tags": [
-        "ショー/コレクション"
-      ]
+        "コラボ"
+      ],
+      "cluster": "cdg-stussy-20261204",
+      "importance": 2
     },
     {
       "id": "e0e5256e70d32bc4",
@@ -66,8 +71,12 @@
       "image": "https://igcazquhkwxtqsaqpznx.supabase.co/storage/v1/object/public/media/ig-articles/18111879569194835/0.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-02T22:03:28.925Z",
-      "summary": null,
-      "tags": []
+      "summary": "ステューシーとコム デ ギャルソンのコラボコレクションが2026年12月4日に世界同時発売。ロゴを重ねたフーディーやチェック柄マフラーなどを、ステューシー店舗やCDG、Dover Street Marketで取り扱う。",
+      "tags": [
+        "コラボ"
+      ],
+      "cluster": "cdg-stussy-20261204",
+      "importance": 2
     },
     {
       "id": "71a5f5e7a2187927",
