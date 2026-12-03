@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-03T22:03:00.438Z",
+  "updatedAt": "2026-12-03T22:11:06.182Z",
   "items": [
-    {
-      "id": "f2013e5c480d6b1d",
-      "title": "Kylie Jenner gets in ‘Dune: Part 3’ spirit with tied-together designer look - Page Six",
-      "url": "https://pagesix.com/2026/12/03/style/kylie-jenner-shows-skin-in-vintage-comme-des-garcons-at-dune-part-3-la-premiere-with-timothee-chalamet/",
-      "publishedAt": "2026-12-03T18:34:00.000Z",
-      "publisher": "Page Six",
-      "image": null,
-      "feed": "Google News (English)",
-      "fetchedAt": "2026-12-03T22:02:53.409Z",
-      "summary": null,
-      "tags": []
-    },
     {
       "id": "7a5e11e09d9652d4",
       "title": "Stüssy x CDG FW26 Collection Drops December 4th - Sneaker Bar Detroit",
@@ -22,12 +10,13 @@
       "image": "https://sneakerbardetroit.com/wp-content/uploads/2026/12/stussy-cdg-fw26-collection-20.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-03T22:02:53.409Z",
-      "summary": null,
+      "summary": "ステューシーとコム デ ギャルソン(CDG)のコラボ全12型が2026年12月4日に世界同時発売。1984年のスタッフコートの文字をあしらったパーカーやエイトボール柄ニット、サテントートなどを展開し、Stüssy公式サイトやDover Street Market、CDG店舗などで取り扱う。",
       "tags": [
         "コラボ",
-        "ショー/コレクション",
         "新作"
-      ]
+      ],
+      "cluster": "cdg-stussy-20261204",
+      "importance": 2
     },
     {
       "id": "887afeff4affdbd8",
@@ -38,8 +27,11 @@
       "image": "https://img.particlenews.com/img/id/0D8mIZ_1HhaFXBI00",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-03T22:02:53.409Z",
-      "summary": null,
-      "tags": []
+      "summary": "カイリー・ジェンナーが「Dune: Part Three」のLAプレミアにティモシー・シャラメと出席した際、ヴィンテージのコム デ ギャルソンのタイアップドレスを着用したと報じられた。本人はInstagramで「ヴィンテージのアーカイブピース」と紹介している。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "95b11fc0edc9489a",
@@ -50,11 +42,13 @@
       "image": "https://images.highwise.com/stories/480779-1796284336543.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-03T22:02:53.409Z",
-      "summary": null,
+      "summary": "ステューシーとコム デ ギャルソンのコラボ全12型が2026年12月4日に発売。2021年以来のコラボで、Tシャツやパーカー、コーチジャケットなど12アイテムを展開する。",
       "tags": [
-        "ショー/コレクション",
+        "コラボ",
         "新作"
-      ]
+      ],
+      "cluster": "cdg-stussy-20261204",
+      "importance": 2
     },
     {
       "id": "43a8ea301ca9d8e5",
@@ -65,20 +59,13 @@
       "image": null,
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-03T22:02:53.409Z",
-      "summary": null,
-      "tags": []
-    },
-    {
-      "id": "50904c8ba0623deb",
-      "title": "ライラ パリスがコム デ ギャルソンの販売イベント開催　「黒の衝撃」のアイテムも",
-      "url": "https://www.fashionsnap.com/article/2026-12-03/laila-paris-comme-des-garcons/",
-      "publishedAt": "2026-12-03T04:50:10.000Z",
-      "publisher": null,
-      "image": "https://fashionsnap-assets.com/asset/format=auto,fit=crop,width=300,height=300/article/images/2026/12/cbef66a4-257f-4567-9c14-86b6cee55daf.jpg",
-      "feed": "FASHIONSNAP",
-      "fetchedAt": "2026-12-03T22:02:38.535Z",
-      "summary": null,
-      "tags": []
+      "summary": "ステューシーとコム デ ギャルソンのCDGが2026年12月4日発売の12型コラボカプセルを発表。2021年以来の再コラボとなる。",
+      "tags": [
+        "コラボ",
+        "新作"
+      ],
+      "cluster": "cdg-stussy-20261204",
+      "importance": 2
     },
     {
       "id": "cf1a2139a2776efc",
@@ -89,11 +76,13 @@
       "image": "https://fashionsnap-assets.com/asset/format=auto,fit=crop,width=300,height=300/article/images/2026/12/18426556-fda2-4773-af86-5e8986d0077a.jpg",
       "feed": "FASHIONSNAP",
       "fetchedAt": "2026-12-03T22:02:38.535Z",
-      "summary": null,
+      "summary": "ステューシーとコム デ ギャルソンのCDGのコラボ全12型が12月4日午前10時発売。価格は1万1000円〜3万800円で、両ブランド直営店やドーバー ストリート マーケットなどで取り扱う。",
       "tags": [
         "コラボ",
         "新作"
-      ]
+      ],
+      "cluster": "cdg-stussy-20261204",
+      "importance": 2
     },
     {
       "id": "a18abf0acc27b75b",
@@ -104,8 +93,12 @@
       "image": "https://media.cdg-freak.com/reader-thumbnails/8b125ab88c7a7783f0477298f0234b55-landscape-960.83d7c1cba9ac.webp",
       "feed": "CDG FREAK",
       "fetchedAt": "2026-12-03T22:02:37.290Z",
-      "summary": null,
-      "tags": []
+      "summary": "表参道の「ライラ パリス」が、コム デ ギャルソンの1970〜80年代ヴィンテージアーカイブ約380点を販売するイベント「コムデギャルソン 1970-1989」を開催。店舗は12月10日〜20日、オンラインは12月14日22時〜23日12時に展開し、1981年「黒の衝撃」コレクションの作品も含む。",
+      "tags": [
+        "二次流通",
+        "店舗"
+      ],
+      "importance": 2
     },
     {
       "id": "186e3958b1ab0d9f",
@@ -1059,18 +1052,6 @@
       ],
       "cluster": "cdg-shibuya-parco-popup-2026",
       "importance": 2
-    },
-    {
-      "id": "9f9287d4539c91c8",
-      "title": "激安ファッション - 【美品】COMME des GARCONS コムデギャルソン 財布 チェック柄 U8574121 - realestatemarket.com.mx",
-      "url": "https://realestatemarket.com.mx/good-detail-U85535371294.shtml",
-      "publishedAt": "2026-11-06T02:24:30.000Z",
-      "publisher": "realestatemarket.com.mx",
-      "image": null,
-      "feed": "Google News (日本語)",
-      "fetchedAt": "2026-12-03T22:02:53.101Z",
-      "summary": null,
-      "tags": []
     },
     {
       "id": "e54167a095f966d9",
@@ -15143,8 +15124,11 @@
       "image": "https://www.highsnobiety.com/static-assets/dato/1744644773-1g0a1920.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-03T22:02:53.409Z",
-      "summary": null,
-      "tags": []
+      "summary": "ジュンヤ ワタナベ マンが原宿のヴィンテージ専門店ベルバージンとLevi'sの3度目のコラボを展開。経年変化やダメージ加工を実際の加工ではなくプリントで再現したデニムジャケット・パンツを2026年4月18日からコム デ ギャルソン店舗とDover Street Marketで発売した。",
+      "tags": [
+        "コラボ"
+      ],
+      "importance": 1
     },
     {
       "id": "9e90589bcefef8c4",
@@ -17107,20 +17091,6 @@
         "ショー/コレクション"
       ],
       "importance": 2
-    },
-    {
-      "id": "35455053dac8e334",
-      "title": "Comme des Garçons Shirt News, Collections, Fashion Shows, Fashion Week Reviews, and More - Vogue",
-      "url": "https://www.vogue.com/fashion-shows/designer/comme-des-garcons-shirt",
-      "publishedAt": "2017-09-08T10:26:53.000Z",
-      "publisher": "Vogue",
-      "image": null,
-      "feed": "Google News (English)",
-      "fetchedAt": "2026-12-03T22:02:53.409Z",
-      "summary": null,
-      "tags": [
-        "ショー/コレクション"
-      ]
     },
     {
       "id": "b53ae2cef7ce1b92",

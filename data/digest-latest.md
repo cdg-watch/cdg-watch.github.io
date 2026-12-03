@@ -1,24 +1,25 @@
-# CDG Watch 日次ダイジェスト 2026-12-03
+# CDG Watch 日次ダイジェスト 2026-12-04
 
-collect.jsで新規5件収集。`summary: null` の5件すべてを処理(要約4件・取得不可1件
-[Hypebeast、Cloudflare系チャレンジ応答でWebFetch/curlともに本文取得不可])。削除・フィルタ誤検知はなし。
+collect.jsで新規11件収集。`summary: null` の11件すべてを処理(要約7件・重複削除2件・無関係記事削除2件)。取得不可プレースホルダーの発生なし。
 
 ## 今日の要点
 
-- [CDG×ステューシー、ロゴを重ねたニットやジップアップフーディー](https://www.fashion-press.net/news/154133) — コム デ ギャルソンとステューシーのコラボ全12型が12/4発売。CDG直営店(事前抽選制)とE-SHOPで取り扱う。既存クラスタ`cdg-stussy-20261204`に統合、価格表(11,000円〜33,880円)を基に`schedule.json`のproductDrops該当エントリの価格を更新。
-- [Stüssy & CDG Reunite With Fall/Winter '26 Collection](https://modernnotoriety.com/stussy-x-cdg-fw26-collection-release-date/) — 同コラボの英語圏向け記事。ニットやコーチジャケット、スカーフなど。タグを`ショー/コレクション`から`コラボ`に修正(自動付与の誤り)。同クラスタに統合。
-- [Stüssy and CDG Reunite](https://www.pap-magazine.com/en/article/stussy-cdg-reunite-new-collaboration) — 同コラボの別ソース記事(フーディー・マフラー等5型紹介)。タグ`コラボ`を新規付与、同クラスタに統合。
+- [ステューシー × コム デ ギャルソン(CDG) コラボ全12型、12/4発売](https://www.fashionsnap.com/article/2026-12-03/cdg-stussy/) — 2021年以来のコラボで、パーカーやニット、コーチジャケット、トートなど。価格は1万1000円〜3万800円。CDG/ステューシー直営店とDover Street Market、各公式オンラインストアで取り扱う。英語圏3媒体(Sneaker Bar Detroit、Wisevoter、Hypebeast)にも同日掲載があり、既存クラスタ`cdg-stussy-20261204`に統合(4件とも要約・importance=2)。`schedule.json`のproductDropsには既に12/4の該当エントリがあるため追加は不要。
+- [【ライラ パリス】コム デ ギャルソン・アーカイヴ販売「1970-1989」12/10開催](https://cdg-freak.com/news/laila-paris-cdg-archive-1970-1989-2026/) — 表参道のライラ パリスが1970〜80年代のヴィンテージアーカイブ約380点を販売。店舗は12/10〜20、オンラインは12/14 22時〜12/23 12時。1981年「黒の衝撃」コレクションの作品も含む。二次流通(アーカイブ・リセール)のため`二次流通`タグを付与、公式リリースカレンダーには追加せず。信頼ソースのCDG FREAKを優先し、同一内容のFASHIONSNAP記事は重複として削除。
+- カイリー・ジェンナーが「Dune: Part Three」LAプレミアでヴィンテージのコム デ ギャルソンを着用 — ティモシー・シャラメと出席した際、本人がInstagramで「vintage comme for the win」と紹介したタイアップドレス姿が話題。NewsBreak(Reality Tea)記事を要約・採用、同内容のPage Six記事(本文アクセス不可)は重複として削除。
+- ⚠古 [ジュンヤ ワタナベ マン × ベルバージン × Levi's、プリントで経年変化を再現した「リアル・フェイク」デニム](https://www.highsnobiety.com/p/eye-junya-watanabe-man-berber-jin-levis/) — publishedAtは2025-04-16(Google News経由のバックログ)。3度目のコラボで、2026年4月18日発売済み。
 
-二次流通: 本日summary対応分はなし(SNKRDUNKの財布選び方ガイド1件は既存タグ`二次流通`のまま要約のみ実施。具体的な中古出品情報ではなく選び方ガイドだが、ソース側の自動分類方針を維持)。
+## 削除・フィルタ誤検知
 
-取得不可: [Hypebeast「8 Drops You Don't Want to Miss This Week」](https://hypebeast.com/2026/12/best-drops-december-week-1-palace-nike-undercover) — WebFetch・curl(UA指定)とも空レスポンス(HTTP 202、Cloudflare系チャレンジと推測)。スパムドメインではないため削除せず、`summary`に「(要約取得不可)」を記録。
+- 重複(同一内容の別ソース記事、古い方を残して削除): Page Six「Kylie Jenner...」(→NewsBreak採用)、FASHIONSNAP「ライラ パリスが...販売イベント開催」(→CDG FREAK採用)。
+- 無関係記事として削除(`excluded-log.md`に追記、`collect.js`のSPAM_URL_REにも`realestatemarket.com.mx`を追加して再収集を防止): realestatemarket.com.mx(ハイジャックされた不動産サイトの偽装商品ページ、常に404)、Vogue「Comme des Garçons Shirt」designer タグ一覧ページ(個別記事ではなくカテゴリページ、publishedAtも2017年のフィード既定値)。
 
-リリースカレンダー: `productDrops`は12/4のCDG×ステューシー既存エントリに価格情報(11,000円〜33,880円)を追加。新規追加なし(既存登録がカバー)。storeLaunchesは本日(JST 12/3・木曜)対象外(月曜のみ)。過去1年より古い項目の削除もなし。
+## リリースカレンダー・重要度・cluster
 
-重要度: CDG×ステューシー関連3件はimportance=2。SNKRDUNK財布ガイドはimportance=1。Hypebeast(取得不可)はimportance未設定。
+- productDrops: 新規追加なし(12/4のCDG×ステューシーは既存エントリでカバー済み)。storeLaunchesは本日(JST 12/4・金曜)対象外(月曜のみ)。過去1年より古い項目の削除もなし。
+- importance: CDG×ステューシー関連4件とライラ パリス archive はimportance=2。カイリー・ジェンナー記事とジュンヤ ワタナベ記事はimportance=1。
+- cluster: 新規作成なし。既存の`cdg-stussy-20261204`を4件に使い回し(命名ゆれ防止)。
 
-重複整理・フィルタ誤検知の削除: 本日はなし。
+## directive
 
-cluster: 新規作成なし。既存の`cdg-stussy-20261204`を3件に使い回し(命名ゆれ防止)。
-
-directive: `directive`ラベルのopen Issueは1件(#44、SNS 2段階クエリ方式)。SNS運用エージェント側の継続観察事項であり、2026-11-19付でsnow自身が「進展があるまで日次コメントは控える」と決定済み。状況変化なく日次データ収集エージェントの対応範囲外のため、本日もコメントなし。
+`directive`ラベルのopen Issueは1件(#44、SNS 2段階クエリ方式)。SNS運用エージェント側の継続観察事項であり、2026-11-19付でsnow自身が「進展があるまで日次コメントは控える」と決定済み。コメント欄を確認したところ状況変化なく、日次データ収集エージェントの対応範囲外のため本日もコメントなし。

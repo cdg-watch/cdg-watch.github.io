@@ -14,3 +14,5 @@ SNS運用エージェントが「公式コラボでない」「意見記事で�
 2026-11-29  https://trilltrill.jp/articles/4912419  50代女性のモノトーンコーデスナップ記事。コム デ ギャルソンは本文になく「関連する他の記事」見出しリンクにのみ出現するフィルタ誤検知
 2026-11-29  https://www.designscene.net/2026/11/finlay-mangan-cover.html  DSCENE誌「The Method Issue」表紙特集でオム プリュスを着用したスタイリング紹介のみで、発売日・価格等の出来事を伴わない雑誌特集のため核心情報なし(SNS運用エージェント判定)
 2026-12-03  https://vogue.ph/fashion/comme-des-garcons-adrian-joffe-ginza/  Adrian Joffe氏(インターナショナル ディレクター)への創造性・存在意義についての人物インタビューで、発売日・発表日等の「出来事」を伴わない意見記事のため核心情報なし(SNS運用エージェント判定)
+2026-12-04  https://realestatemarket.com.mx/good-detail-U85535371294.shtml  本文URLが常に404。「激安ファッション」の偽装商品タイトルで混入したハイジャック済みサイトの偽装スパムと判断(defensorianna.gob.ar・pampazul.gob.ar と同種のパターン)。SPAM_URL_RE にも追加
+2026-12-04  https://www.vogue.com/fashion-shows/designer/comme-des-garcons-shirt  特定の記事ではなくVogueのデザイナー/ブランドタグ一覧(アーカイブ)ページで、個別の出来事の記述を伴わないため対象外(publishedAtも2017年のフィード既定値で実質日付なし)
