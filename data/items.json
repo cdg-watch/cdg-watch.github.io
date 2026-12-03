@@ -1,6 +1,112 @@
 {
-  "updatedAt": "2026-12-02T22:05:49.202Z",
+  "updatedAt": "2026-12-03T22:03:00.438Z",
   "items": [
+    {
+      "id": "f2013e5c480d6b1d",
+      "title": "Kylie Jenner gets in ‘Dune: Part 3’ spirit with tied-together designer look - Page Six",
+      "url": "https://pagesix.com/2026/12/03/style/kylie-jenner-shows-skin-in-vintage-comme-des-garcons-at-dune-part-3-la-premiere-with-timothee-chalamet/",
+      "publishedAt": "2026-12-03T18:34:00.000Z",
+      "publisher": "Page Six",
+      "image": null,
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-03T22:02:53.409Z",
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "7a5e11e09d9652d4",
+      "title": "Stüssy x CDG FW26 Collection Drops December 4th - Sneaker Bar Detroit",
+      "url": "https://sneakerbardetroit.com/stussy-cdg-fw26-collection-release-date/",
+      "publishedAt": "2026-12-03T14:00:26.000Z",
+      "publisher": "Sneaker Bar Detroit",
+      "image": "https://sneakerbardetroit.com/wp-content/uploads/2026/12/stussy-cdg-fw26-collection-20.jpg",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-03T22:02:53.409Z",
+      "summary": null,
+      "tags": [
+        "コラボ",
+        "ショー/コレクション",
+        "新作"
+      ]
+    },
+    {
+      "id": "887afeff4affdbd8",
+      "title": "Kylie Jenner’s Vintage Comme des Garcons Tie-up Dress Has Cutouts Throughout - NewsBreak: Local News & Alerts",
+      "url": "https://www.newsbreak.com/reality-tea-1552139/5045125937058-kylie-jenner-s-vintage-comme-des-garcons-tie-up-dress-has-cutouts-throughout",
+      "publishedAt": "2026-12-03T10:54:31.000Z",
+      "publisher": "NewsBreak: Local News & Alerts",
+      "image": "https://img.particlenews.com/img/id/0D8mIZ_1HhaFXBI00",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-03T22:02:53.409Z",
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "95b11fc0edc9489a",
+      "title": "Stüssy, CDG Drop 12-Piece Fall Collection to Launch - Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/03/stussy-cdg-12-piece-fall-2026-capsule",
+      "publishedAt": "2026-12-03T07:50:01.000Z",
+      "publisher": "Wisevoter",
+      "image": "https://images.highwise.com/stories/480779-1796284336543.jpg",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-03T22:02:53.409Z",
+      "summary": null,
+      "tags": [
+        "ショー/コレクション",
+        "新作"
+      ]
+    },
+    {
+      "id": "43a8ea301ca9d8e5",
+      "title": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule - Hypebeast",
+      "url": "https://hypebeast.com/2026/12/stussy-x-comme-des-garcons-cdg-capsule-release-info",
+      "publishedAt": "2026-12-03T06:36:59.000Z",
+      "publisher": "Hypebeast",
+      "image": null,
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-03T22:02:53.409Z",
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "50904c8ba0623deb",
+      "title": "ライラ パリスがコム デ ギャルソンの販売イベント開催　「黒の衝撃」のアイテムも",
+      "url": "https://www.fashionsnap.com/article/2026-12-03/laila-paris-comme-des-garcons/",
+      "publishedAt": "2026-12-03T04:50:10.000Z",
+      "publisher": null,
+      "image": "https://fashionsnap-assets.com/asset/format=auto,fit=crop,width=300,height=300/article/images/2026/12/cbef66a4-257f-4567-9c14-86b6cee55daf.jpg",
+      "feed": "FASHIONSNAP",
+      "fetchedAt": "2026-12-03T22:02:38.535Z",
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "cf1a2139a2776efc",
+      "title": "ステューシーがCDGとコラボ　両ブランドのロゴを配したアイテム登場",
+      "url": "https://www.fashionsnap.com/article/2026-12-03/cdg-stussy/",
+      "publishedAt": "2026-12-03T01:52:53.000Z",
+      "publisher": null,
+      "image": "https://fashionsnap-assets.com/asset/format=auto,fit=crop,width=300,height=300/article/images/2026/12/18426556-fda2-4773-af86-5e8986d0077a.jpg",
+      "feed": "FASHIONSNAP",
+      "fetchedAt": "2026-12-03T22:02:38.535Z",
+      "summary": null,
+      "tags": [
+        "コラボ",
+        "新作"
+      ]
+    },
+    {
+      "id": "a18abf0acc27b75b",
+      "title": "【ライラ パリス】コムデギャルソンのアーカイヴ販売を12月10日(木)から開催｜1970〜80年代の280点",
+      "url": "https://cdg-freak.com/news/laila-paris-cdg-archive-1970-1989-2026/",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "publisher": null,
+      "image": "https://media.cdg-freak.com/reader-thumbnails/8b125ab88c7a7783f0477298f0234b55-landscape-960.83d7c1cba9ac.webp",
+      "feed": "CDG FREAK",
+      "fetchedAt": "2026-12-03T22:02:37.290Z",
+      "summary": null,
+      "tags": []
+    },
     {
       "id": "186e3958b1ab0d9f",
       "title": "8 Drops You Don't Want to Miss This Week Palace - Hypebeast",
@@ -953,6 +1059,18 @@
       ],
       "cluster": "cdg-shibuya-parco-popup-2026",
       "importance": 2
+    },
+    {
+      "id": "9f9287d4539c91c8",
+      "title": "激安ファッション - 【美品】COMME des GARCONS コムデギャルソン 財布 チェック柄 U8574121 - realestatemarket.com.mx",
+      "url": "https://realestatemarket.com.mx/good-detail-U85535371294.shtml",
+      "publishedAt": "2026-11-06T02:24:30.000Z",
+      "publisher": "realestatemarket.com.mx",
+      "image": null,
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-03T22:02:53.101Z",
+      "summary": null,
+      "tags": []
     },
     {
       "id": "e54167a095f966d9",
@@ -15017,6 +15135,18 @@
       ]
     },
     {
+      "id": "281c11a2ff1e401a",
+      "title": "Real-Fake Japanese Denim Both Compelling & Confusing - Highsnobiety",
+      "url": "https://www.highsnobiety.com/p/eye-junya-watanabe-man-berber-jin-levis/",
+      "publishedAt": "2025-04-16T07:00:00.000Z",
+      "publisher": "Highsnobiety",
+      "image": "https://www.highsnobiety.com/static-assets/dato/1744644773-1g0a1920.jpg",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-03T22:02:53.409Z",
+      "summary": null,
+      "tags": []
+    },
+    {
       "id": "9e90589bcefef8c4",
       "title": "後藤洋平のコレクション日記 『ギャルソンデー」の痛烈なメッセージ - 朝日新聞",
       "url": "https://www.asahi.com/articles/AST3F0RJVT3FUCVL008M.html",
@@ -16977,6 +17107,20 @@
         "ショー/コレクション"
       ],
       "importance": 2
+    },
+    {
+      "id": "35455053dac8e334",
+      "title": "Comme des Garçons Shirt News, Collections, Fashion Shows, Fashion Week Reviews, and More - Vogue",
+      "url": "https://www.vogue.com/fashion-shows/designer/comme-des-garcons-shirt",
+      "publishedAt": "2017-09-08T10:26:53.000Z",
+      "publisher": "Vogue",
+      "image": null,
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-03T22:02:53.409Z",
+      "summary": null,
+      "tags": [
+        "ショー/コレクション"
+      ]
     },
     {
       "id": "b53ae2cef7ce1b92",
