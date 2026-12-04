@@ -1,54 +1,6 @@
 {
-  "updatedAt": "2026-12-04T22:03:28.109Z",
+  "updatedAt": "2026-12-04T22:10:24.931Z",
   "items": [
-    {
-      "id": "736066e963a8f6c7",
-      "title": "Stussy Teams Up With CDG for Holiday 2026 - House of Heat°",
-      "url": "https://houseofheat.co/stussy-cdg-holiday-2026-collection",
-      "publishedAt": "2026-12-04T18:31:41.000Z",
-      "publisher": "House of Heat°",
-      "image": "https://cdn.sanity.io/images/pu5wtzfc/production/d8d870fcbbaa494f4a15197ba98b81375d71fcb1-2000x1250.gif?rect=0,100,2000,1050&w=1200&h=630",
-      "feed": "Google News (English)",
-      "fetchedAt": "2026-12-04T22:03:20.788Z",
-      "summary": null,
-      "tags": []
-    },
-    {
-      "id": "efb3d51889458e42",
-      "title": "Kylie Jenner Stuns in Knotted Comme des Garcons Cutout Dress at LA Premiere - شبكة تواصل الإخبارية",
-      "url": "https://twaslnews1.twaslnews.com/8816777/",
-      "publishedAt": "2026-12-04T09:46:52.000Z",
-      "publisher": "شبكة تواصل الإخبارية",
-      "image": null,
-      "feed": "Google News (English)",
-      "fetchedAt": "2026-12-04T22:03:20.788Z",
-      "summary": null,
-      "tags": []
-    },
-    {
-      "id": "2b228738b7e692a4",
-      "title": "Kylie Jenner Makes a Surprise Appearance at the 'Dune: Part Three' After-Party With Timothée Chalamet - Harper's BAZAAR",
-      "url": "https://www.harpersbazaar.com/celebrity/latest/a74604920/kylie-jenner-surprise-appearance-dune-part-three-after-party/",
-      "publishedAt": "2026-12-03T22:13:00.000Z",
-      "publisher": "Harper's BAZAAR",
-      "image": null,
-      "feed": "Google News (English)",
-      "fetchedAt": "2026-12-04T22:03:20.789Z",
-      "summary": null,
-      "tags": []
-    },
-    {
-      "id": "cd72cb6efd90a524",
-      "title": "Kylie Jenner Supports Boyfriend Timothée Chalamet at Dune: Part Three Premiere Afterparty in Skin-Baring Dress - People.com",
-      "url": "https://people.com/kylie-jenner-attends-dune-part-three-afterparty-plunging-dress-supports-timothee-chalamet-12295981",
-      "publishedAt": "2026-12-03T19:49:00.000Z",
-      "publisher": "People.com",
-      "image": null,
-      "feed": "Google News (English)",
-      "fetchedAt": "2026-12-04T22:03:20.788Z",
-      "summary": null,
-      "tags": []
-    },
     {
       "id": "c79616feb0d88a2c",
       "title": "Comme Des Garçons - FashionNetwork France",
@@ -58,19 +10,7 @@
       "image": null,
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-04T22:03:20.788Z",
-      "summary": null,
-      "tags": []
-    },
-    {
-      "id": "f2013e5c480d6b1d",
-      "title": "Kylie Jenner gets in ‘Dune: Part 3’ spirit with tied-together designer look - Page Six",
-      "url": "https://pagesix.com/2026/12/03/style/kylie-jenner-shows-skin-in-vintage-comme-des-garcons-at-dune-part-3-la-premiere-with-timothee-chalamet/",
-      "publishedAt": "2026-12-03T18:34:00.000Z",
-      "publisher": "Page Six",
-      "image": null,
-      "feed": "Google News (English)",
-      "fetchedAt": "2026-12-04T22:03:20.788Z",
-      "summary": null,
+      "summary": "(要約取得不可)",
       "tags": []
     },
     {
@@ -138,18 +78,6 @@
       ],
       "cluster": "cdg-stussy-20261204",
       "importance": 2
-    },
-    {
-      "id": "50904c8ba0623deb",
-      "title": "ライラ パリスがコム デ ギャルソンの販売イベント開催　「黒の衝撃」のアイテムも",
-      "url": "https://www.fashionsnap.com/article/2026-12-03/laila-paris-comme-des-garcons/",
-      "publishedAt": "2026-12-03T04:50:10.000Z",
-      "publisher": null,
-      "image": "https://fashionsnap-assets.com/asset/format=auto,fit=crop,width=300,height=300/article/images/2026/12/cbef66a4-257f-4567-9c14-86b6cee55daf.jpg",
-      "feed": "FASHIONSNAP",
-      "fetchedAt": "2026-12-04T22:03:10.543Z",
-      "summary": null,
-      "tags": []
     },
     {
       "id": "cf1a2139a2776efc",
@@ -1046,10 +974,12 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/ade148ef-9bc1-41f3-9cc4-707f9d09ac75.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-04T22:03:20.407Z",
-      "summary": null,
+      "summary": "CDG×ステューシーのコラボ「ブラック」セーターが、マーケットプレイスSNKRDUNK上で新品¥32,299〜・中古¥33,000前後で取引されている。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "cluster": "cdg-shibuya-parco-popup-2026",
+      "importance": 1
     },
     {
       "id": "d3dc1b64cccc9c14",
@@ -1060,10 +990,12 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/c0c9d5f8-42fc-4842-bcc7-fd3d99122074.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-04T22:03:20.407Z",
-      "summary": null,
+      "summary": "CDG×ステューシーのコラボ「チェッカー」Tシャツ(ホワイト/ブラック)が、マーケットプレイスSNKRDUNK上で¥13,400〜で取引されている。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "cluster": "cdg-shibuya-parco-popup-2026",
+      "importance": 1
     },
     {
       "id": "5ffec4e5c907e84b",
