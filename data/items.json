@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-04T22:10:24.931Z",
+  "updatedAt": "2026-12-05T22:03:26.059Z",
   "items": [
+    {
+      "id": "d701fca987974238",
+      "title": "Kylie Jenner Stuns in Knotted Comme des Garcons Cutout Dress at LA Premiere - AOL.com",
+      "url": "https://www.aol.com/articles/kylie-jenner-stuns-knotted-comme-055110000.html",
+      "publishedAt": "2026-12-04T05:51:00.000Z",
+      "publisher": "AOL.com",
+      "image": "https://hermes.media.transform.aol.com/4742ba15fa453b299b43cb2ead237f2c7673bbbe/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/04/edfa3ad0-68ab-328e-b194-815c7247330b/b9489e83-cf97-456d-9865-f886611ed29a.jpg",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-05T22:03:18.912Z",
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "4e6c3334700c8390",
+      "title": "Kylie Jenner stuns in vintage Comme des Garçons dress with daring cut-outs at Timothée Chalamet's Dune: Part Three afterparty | Fashion Trends - Hindustan Times",
+      "url": "https://www.hindustantimes.com/lifestyle/fashion/kylie-jenner-stuns-in-vintage-comme-des-garcons-dress-with-daring-cut-outs-at-timothee-chalamet-dune-part-three-afterparty-101796357313318.html",
+      "publishedAt": "2026-12-04T04:32:27.000Z",
+      "publisher": "Hindustan Times",
+      "image": null,
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-05T22:03:18.913Z",
+      "summary": null,
+      "tags": []
+    },
     {
       "id": "c79616feb0d88a2c",
       "title": "Comme Des Garçons - FashionNetwork France",
@@ -980,6 +1004,34 @@
       ],
       "cluster": "cdg-shibuya-parco-popup-2026",
       "importance": 1
+    },
+    {
+      "id": "2b5a32cd99f2d594",
+      "title": "COMME des GARCONS CDG x Stussy World Tour Tee \"White\"の新品/中古服・ブランド古着通販｜スニダン - SNKRDUNK",
+      "url": "https://snkrdunk.com/apparels/938029",
+      "publishedAt": "2026-11-08T03:36:59.000Z",
+      "publisher": "SNKRDUNK",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/f907876c-3c01-46da-81c2-b097778b128c.webp",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-05T22:03:18.525Z",
+      "summary": null,
+      "tags": [
+        "二次流通"
+      ]
+    },
+    {
+      "id": "d658c11099034949",
+      "title": "COMME des GARCONS CDG x Stussy Hoodie \"Black\"の新品/中古服・ブランド古着通販｜スニダン - SNKRDUNK",
+      "url": "https://snkrdunk.com/apparels/938024",
+      "publishedAt": "2026-11-08T03:36:57.000Z",
+      "publisher": "SNKRDUNK",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/691cdc27-268c-42ce-bccb-a10abbb41009.webp",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-05T22:03:18.525Z",
+      "summary": null,
+      "tags": [
+        "二次流通"
+      ]
     },
     {
       "id": "d3dc1b64cccc9c14",
@@ -2241,6 +2293,20 @@
         "その他"
       ],
       "importance": 1
+    },
+    {
+      "id": "5ffa127c65e40c31",
+      "title": "繊研新聞 (@SENKENplus) on X - Howl.Link",
+      "url": "https://t.co/MWmiWGFgWZ",
+      "publishedAt": "2026-10-11T07:00:00.000Z",
+      "publisher": "Howl.Link",
+      "image": null,
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-05T22:03:18.525Z",
+      "summary": null,
+      "tags": [
+        "コラボ"
+      ]
     },
     {
       "id": "f9f764e2b1e42a61",
