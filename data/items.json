@@ -990,10 +990,12 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/41519649-f5cc-4364-a8fc-b0f035a38c20.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-06T22:02:51.923Z",
-      "summary": null,
+      "summary": "CDGとステューシーによるコラボコーチジャケットがスニダンに新品・中古で出品。定価26,400円に対し、中古相場は3万円台後半〜7万円台で取引されている。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1,
+      "cluster": "cdg-stussy-20261204"
     },
     {
       "id": "2b5a32cd99f2d594",
@@ -16646,7 +16648,7 @@
       "image": null,
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-06T22:02:51.923Z",
-      "summary": null,
+      "summary": "(要約取得不可)",
       "tags": [
         "ショー/コレクション"
       ]
