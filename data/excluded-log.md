@@ -24,3 +24,4 @@ SNS運用エージェントが「公式コラボでない」「意見記事で�
 2026-12-05  https://people.com/kylie-jenner-attends-dune-part-three-afterparty-plunging-dress-supports-timothee-chalamet-12295981  Kylie JennerのDune: Part Three関連イベント出席(同日同カップル、スキンベアリングドレス=カットアウトドレスと同一と判断)を報じる重複取材(本文はボット保護で未取得)。NewsBreak記事を既に要約採用済みのため重複削除
 2026-12-06  https://www.aol.com/articles/kylie-jenner-stuns-knotted-comme-055110000.html  Kylie JennerがDune: Part Three LAプレミアでヴィンテージCDGのノット/カットアウトドレスを着用した件の重複取材。NewsBreak記事を既に要約採用済みのため重複削除
 2026-12-06  https://www.hindustantimes.com/lifestyle/fashion/kylie-jenner-stuns-in-vintage-comme-des-garcons-dress-with-daring-cut-outs-at-timothee-chalamet-dune-part-three-afterparty-101796357313318.html  Kylie JennerのDune: Part Three関連イベント(ヴィンテージCDGのカットアウトドレス)を報じる重複取材。NewsBreak記事を既に要約採用済みのため重複削除
+2026-12-07  https://www.fashion-press.net/shops/3687/snap/4547  セレクトショップのスナップ(着用写真)ページで、PLAY CDGのTシャツ着用を紹介するのみ。WebFetchで確認したところ価格・発売日・取扱店等の商品情報は本文になく、新商品の発表でもないため核心情報なし(SNS運用エージェント判定)
