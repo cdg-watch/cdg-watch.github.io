@@ -1,10 +1,11 @@
-# CDG Watch 日次ダイジェスト 2026-12-07
+# CDG Watch 日次ダイジェスト 2026-12-08
 
-collect.jsで新規2件収集。`summary: null` の2件すべてを処理(要約1件・取得不可プレースホルダー1件)。
+collect.jsで新規2件収集。`summary: null` の2件すべてを処理(要約2件)。
 
 ## 今日の要点
 
-- ⚠古 [CDG×ステューシーのコーチジャケット(ブラック)がスニダンで取引中](https://snkrdunk.com/apparels/938021) — publishedAtは2026-11-08(バックログ)。定価¥26,400、中古相場は3万円台後半〜7万円台。既存クラスタ`cdg-stussy-20261204`に統合(importance=1)。
+- [コム デ ギャルソンの新作ミニ財布「エクストラ スモール」シリーズ](https://www.webuomo.jp/uomolist/wallet30-202627winter/3wr6bw/) — 二つ折り(¥30,800)・L字ジップ(¥17,600)・ジップポーチ(¥16,500)の3種、ブラックレザー×ゴールドパーツ。既存クラスタ`cdg-wallet-parfums-extrasmall-2026`に統合(importance=2)。
+- ⚠古 [CDG×ステューシーのロングスリーブTシャツ(ブラック)がスニダンで取引中](https://snkrdunk.com/apparels/938025) — publishedAtは2026-11-08(バックログ)。定価¥16,500、2026年12月4日発売。既存クラスタ`cdg-stussy-20261204`に統合(importance=1)。
 
 ## 削除・フィルタ誤検知
 
@@ -12,14 +13,14 @@ collect.jsで新規2件収集。`summary: null` の2件すべてを処理(要約
 
 ## 要約取得不可
 
-- 朝日新聞「コムデギャルソン、22年メンズ秋冬コレクションは…」(2022-01-19付、Google Newsフィード経由) — アクセス不可のため`(要約取得不可)`。SPAM_URL_REには一致せず削除対象外のため保持。CDGと無関係とは判断できないため削除はしていない。
+- なし。
 
 ## リリースカレンダー・重要度・cluster
 
-- productDrops: 新規追加なし(本日要約した記事に未来の発売日なし)。
-- storeLaunches: 月曜のためCDG FREAKスケジュールページを確認したが、2026年12月6日以降の新規立ち上がり日程は未掲載(ページ最終更新2026-10-10、最新記載は8月分)。追加なし。
-- importance: 本日要約したスニダン1件はimportance=1。
-- cluster: 新規作成なし。スニダン1件は既存クラスタ`cdg-stussy-20261204`を使い回し。
+- productDrops: 新規追加なし(本日要約した記事の発売日はいずれも過去日のため)。
+- storeLaunches: 本日は月曜ではないため確認・更新なし。
+- importance: ウォレット記事=2、スニダン記事=1。
+- cluster: 新規作成なし。2件とも既存クラスタ(`cdg-wallet-parfums-extrasmall-2026`, `cdg-stussy-20261204`)を使い回し。
 
 ## directive
 

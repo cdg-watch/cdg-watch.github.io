@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:03:26.524Z",
+  "updatedAt": "2026-12-07T22:04:20.110Z",
   "items": [
     {
       "id": "de1036d6775b478e",
@@ -10,10 +10,12 @@
       "image": "https://img.webuomo.jp/article/sns/image/67/675aeb21-b469-4d55-93bd-06627e8ae917-1200x630.jpg",
       "feed": "WEB UOMO (Google News経由)",
       "fetchedAt": "2026-12-07T22:03:15.081Z",
-      "summary": null,
+      "summary": "コム デ ギャルソンが2026年12月、人気の財布をひと回り小さくしフック金具を加えた「エクストラ スモール」シリーズを発売。二つ折り(¥30,800)、L字ジップ(¥17,600)、ジップポーチ(¥16,500)をブラックレザー×ゴールドパーツで展開する。",
       "tags": [
         "新作"
-      ]
+      ],
+      "importance": 2,
+      "cluster": "cdg-wallet-parfums-extrasmall-2026"
     },
     {
       "id": "c79616feb0d88a2c",
@@ -988,10 +990,12 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/40ecd01e-e845-4219-a9c3-527f5307394b.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-07T22:03:15.623Z",
-      "summary": null,
+      "summary": "コムデギャルソン(CDG)とステューシーのコラボ長袖Tシャツ(ブラック、定価¥16,500、2026年12月4日発売)が、中古・新品マーケットプレイス「スニダン」に出品されている。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1,
+      "cluster": "cdg-stussy-20261204"
     },
     {
       "id": "17f747352e1d6330",
