@@ -1,15 +1,16 @@
-# CDG Watch 日次ダイジェスト 2026-12-08
+# CDG Watch 日次ダイジェスト 2026-12-09
 
-collect.jsで新規2件収集。`summary: null` の2件すべてを処理(要約2件)。
+collect.jsで新規4件収集。`summary: null` の4件すべてを処理(要約2件、無関係/重複として削除2件)。
 
 ## 今日の要点
 
-- [コム デ ギャルソンの新作ミニ財布「エクストラ スモール」シリーズ](https://www.webuomo.jp/uomolist/wallet30-202627winter/3wr6bw/) — 二つ折り(¥30,800)・L字ジップ(¥17,600)・ジップポーチ(¥16,500)の3種、ブラックレザー×ゴールドパーツ。既存クラスタ`cdg-wallet-parfums-extrasmall-2026`に統合(importance=2)。
-- ⚠古 [CDG×ステューシーのロングスリーブTシャツ(ブラック)がスニダンで取引中](https://snkrdunk.com/apparels/938025) — publishedAtは2026-11-08(バックログ)。定価¥16,500、2026年12月4日発売。既存クラスタ`cdg-stussy-20261204`に統合(importance=1)。
+- [スニダンでプレイ コム デ ギャルソンのラウンドネックカーディガンが出品中](https://snkrdunk.com/apparels/665350/used/51742276) — エンブレム×ラインストーン、ブラック、Mサイズ、2万5600円の中古フリマ出品(importance=1)。
+- [ELLEが川久保玲の2023年春夏コレクションを特集](https://www.elle.com/jp/runway/g41580167/comme-des-garcons-2023-spring-summer-collection/) — ⚠古 publishedAtは2022-10-10と旧ランウェイ特集の再掲(importance=1)。
 
 ## 削除・フィルタ誤検知
 
-- 削除・重複なし。
+- [OCEANS「初冬のパタゴニアンスナップ5選」(Yahoo!ニュース)](https://news.yahoo.co.jp/articles/6f9d0bfdeffb102c8c528562b1880fef1b87de34/images/005) — コム デ ギャルソンは着用アイテムのキャプションに他ブランドと並んで名前が出るだけで無関係のため削除(excluded-log登録済み)。
+- [UOMO「コム デ ギャルソンの新作ミニ財布と香水」](https://www.webuomo.jp/fashion/news/2026-12-01-Hl_TZQ/) — 既存クラスタ`cdg-wallet-parfums-extrasmall-2026`に同一内容の記事が既に4件(UOMO別記事・FASHION PRESS2件・CDG FREAK)採用済みの重複のため削除(excluded-log登録済み)。
 
 ## 要約取得不可
 
@@ -17,10 +18,10 @@ collect.jsで新規2件収集。`summary: null` の2件すべてを処理(要約
 
 ## リリースカレンダー・重要度・cluster
 
-- productDrops: 新規追加なし(本日要約した記事の発売日はいずれも過去日のため)。
+- productDrops: 新規追加なし(本日要約した記事に未来日付の発売情報なし)。
 - storeLaunches: 本日は月曜ではないため確認・更新なし。
-- importance: ウォレット記事=2、スニダン記事=1。
-- cluster: 新規作成なし。2件とも既存クラスタ(`cdg-wallet-parfums-extrasmall-2026`, `cdg-stussy-20261204`)を使い回し。
+- importance: スニダン記事=1、ELLE記事=1。
+- cluster: 新規作成なし。既存clusterの使い回し対象もなし。
 
 ## directive
 

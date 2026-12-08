@@ -1,30 +1,6 @@
 {
-  "updatedAt": "2026-12-08T22:02:58.190Z",
+  "updatedAt": "2026-12-08T22:05:51.622Z",
   "items": [
-    {
-      "id": "8eb58c406a4d8d8a",
-      "title": "初冬のパタゴニアンスナップ5選！洒落者たちの愛用品は、フリース、ジャケット、バッグetc. (OCEANS) - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/6f9d0bfdeffb102c8c528562b1880fef1b87de34/images/005",
-      "publishedAt": "2026-12-08T09:29:23.000Z",
-      "publisher": "Yahoo!ニュース",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ478RyVfFvPw32ZNkYo6qOYq5QWG57hIfATf4zF5vuq8SAiDAbQA1Qw19dM8LGz3s0He7pkYgvBFFS0oxxyWdwwVzltveqa-fK1_3hmGNrXsoY8qwhLKgtjY7CNoFlgWcxP-2O0rM-OvUoMvZcDFa1go=",
-      "feed": "Google News (日本語)",
-      "fetchedAt": "2026-12-08T22:02:50.073Z",
-      "summary": null,
-      "tags": []
-    },
-    {
-      "id": "a872fce0164fe6e5",
-      "title": "【大人が買うべき年末ご褒美】小さくてかわいい「コム デ ギャルソン」。フック付きのミニ財布と小石型の香水5本が買い！ - UOMO",
-      "url": "https://www.webuomo.jp/fashion/news/2026-12-01-Hl_TZQ/",
-      "publishedAt": "2026-12-08T02:00:00.000Z",
-      "publisher": "UOMO",
-      "image": "https://img.webuomo.jp/article/sns/image/54/5463850a-7ecf-49cd-a5dc-7caf51cdcc86-1200x630.jpg",
-      "feed": "WEB UOMO (Google News経由)",
-      "fetchedAt": "2026-12-08T22:02:49.632Z",
-      "summary": null,
-      "tags": []
-    },
     {
       "id": "de1036d6775b478e",
       "title": "【コム デ ギャルソン】冬ボーナスで大人が買うべきミニ財布｜ひと回り小さいサイズにフックを付けた新作「エクストラ スモール」シリーズ【Wallet COMME des GARÇONS】 - UOMO",
@@ -1836,10 +1812,11 @@
       "image": "https://cdn.snkrdunk.com/apparel_used_listings/8edad65e-dc97-4b98-b3dc-4ec0e1554b32/8198509.jpeg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-08T22:02:50.074Z",
-      "summary": null,
+      "summary": "プレイ コム デ ギャルソンのラウンドネックカーディガン(エンブレム×ラインストーン、ブラック、Mサイズ)が、SNKRDUNKの中古フリマに2万5600円で出品。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "1f539a48f286ee64",
@@ -16547,13 +16524,14 @@
       "url": "https://www.elle.com/jp/runway/g41580167/comme-des-garcons-2023-spring-summer-collection/",
       "publishedAt": "2022-10-10T07:00:00.000Z",
       "publisher": "ELLE",
-      "image": null,
+      "image": "https://hips.hearstapps.com/hmg-prod/images/comme-des-garcons-s23-001-1665457967.jpg?crop=1.00xw:0.334xh;0,0.0403xh&resize=1200:*",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-08T22:02:50.074Z",
-      "summary": null,
+      "summary": "ELLEが川久保玲によるコム デ ギャルソンの2023年春夏コレクションのランウェイルックをまとめて紹介。",
       "tags": [
         "ショー/コレクション"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "cc66181c9fdad050",
