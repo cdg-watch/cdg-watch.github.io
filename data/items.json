@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:03:49.213Z",
+  "updatedAt": "2026-12-09T22:06:07.000Z",
   "items": [
     {
       "id": "7bf17508eaae4a9b",
@@ -10,8 +10,14 @@
       "image": "https://data2.nssmag.com/images/galleries/50711/cdg-h.webp",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-09T22:03:37.985Z",
-      "summary": null,
-      "tags": []
+      "summary": "コム デ ギャルソンとBE@RBRICKのコラボ「HOLIDAYS WITH BE@RBRICK」が12月からパリなど各都市の店舗・Dover Street Marketで展開中。川久保玲デザインのBE@RBRICKフィギュア全22種と関連アパレル・アクセサリーが販売されている。",
+      "tags": [
+        "新作",
+        "コラボ",
+        "店舗"
+      ],
+      "cluster": "cdg-bearbrick-holidays-2026",
+      "importance": 2
     },
     {
       "id": "ac4d8483796ccf91",
@@ -22,8 +28,11 @@
       "image": "https://media.cdg-freak.com/reader-thumbnails/2ff9b77ecca3c01d0f1a0b53235cabcb-landscape-960.f7f47523b65e.webp",
       "feed": "CDG FREAK",
       "fetchedAt": "2026-12-09T22:03:22.150Z",
-      "summary": null,
-      "tags": []
+      "summary": "ジュンヤワタナベ初の単独展「Matter, Mutation, Monozukuri」が米マイアミのParodi Costume Collectionで12月8日から2027年4月2日まで開催。型紙設計や素材研究に焦点を当て、2001年春夏のシルクオーガンジースーツなど過去作品も展示する(予約制)。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2
     },
     {
       "id": "de1036d6775b478e",
@@ -16940,10 +16949,12 @@
       "image": "https://oki.ismcdn.jp/mwimgs/f/2/1200wm/img_f248ddf7b85b8c8094a23fbdd6861697990803.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-09T22:03:37.478Z",
-      "summary": null,
+      "summary": "2021年2月、コムデギャルソンが都内で2021-22年秋冬メンズコレクションを発表。ヒールパンプスを履いた男性モデルを登場させ、川久保玲氏は「闇の中で新しいものを見つけ出す」との考えを語った。",
       "tags": [
-        "新作"
-      ]
+        "新作",
+        "ショー/コレクション"
+      ],
+      "importance": 1
     },
     {
       "id": "d7581213d330b163",

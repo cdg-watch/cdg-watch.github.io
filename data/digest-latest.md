@@ -1,16 +1,16 @@
-# CDG Watch 日次ダイジェスト 2026-12-09
+# CDG Watch 日次ダイジェスト 2026-12-10
 
-collect.jsで新規4件収集。`summary: null` の4件すべてを処理(要約2件、無関係/重複として削除2件)。
+collect.jsで新規3件収集。`summary: null` の3件すべてを要約(無関係/重複はなし)。
 
 ## 今日の要点
 
-- [スニダンでプレイ コム デ ギャルソンのラウンドネックカーディガンが出品中](https://snkrdunk.com/apparels/665350/used/51742276) — エンブレム×ラインストーン、ブラック、Mサイズ、2万5600円の中古フリマ出品(importance=1)。
-- [ELLEが川久保玲の2023年春夏コレクションを特集](https://www.elle.com/jp/runway/g41580167/comme-des-garcons-2023-spring-summer-collection/) — ⚠古 publishedAtは2022-10-10と旧ランウェイ特集の再掲(importance=1)。
+- [nss magazineがコム デ ギャルソン×BE@RBRICKのパリ含む国際展開を紹介](https://www.nssmag.com/en/fashion/47978/holidays-with-bearbrick-comme-des-garcons-paris) — 川久保玲デザインのBE@RBRICK全22種が12月から各都市の店舗・Dover Street Marketで販売中(既存クラスタ`cdg-bearbrick-holidays-2026`、importance=2)。
+- [ジュンヤワタナベ初の単独展がマイアミで開幕](https://cdg-freak.com/news/junya-watanabe-miami-exhibition-2026/) — 「Matter, Mutation, Monozukuri」を12/8〜2027/4/2開催、型紙設計・素材研究と過去作品を展示(予約制、importance=2)。
+- ⚠古 [沖縄タイムスが川久保玲の「闇から新しいものを」発言を報じる記事](https://www.okinawatimes.co.jp/articles/-/707915) — publishedAtは2021-02-16の21-22年秋冬メンズコレクション発表記事(importance=1)。
 
 ## 削除・フィルタ誤検知
 
-- [OCEANS「初冬のパタゴニアンスナップ5選」(Yahoo!ニュース)](https://news.yahoo.co.jp/articles/6f9d0bfdeffb102c8c528562b1880fef1b87de34/images/005) — コム デ ギャルソンは着用アイテムのキャプションに他ブランドと並んで名前が出るだけで無関係のため削除(excluded-log登録済み)。
-- [UOMO「コム デ ギャルソンの新作ミニ財布と香水」](https://www.webuomo.jp/fashion/news/2026-12-01-Hl_TZQ/) — 既存クラスタ`cdg-wallet-parfums-extrasmall-2026`に同一内容の記事が既に4件(UOMO別記事・FASHION PRESS2件・CDG FREAK)採用済みの重複のため削除(excluded-log登録済み)。
+- なし。
 
 ## 要約取得不可
 
@@ -18,10 +18,10 @@ collect.jsで新規4件収集。`summary: null` の4件すべてを処理(要約
 
 ## リリースカレンダー・重要度・cluster
 
-- productDrops: 新規追加なし(本日要約した記事に未来日付の発売情報なし)。
+- productDrops: 新規追加なし。BE@RBRICKコラボは既存エントリ(2026-12-01)でJP店舗分を登録済みで、今回のnss記事は同一キャンペーンの海外拠点紹介のため重複登録せず。ジュンヤワタナベ展は製品発売ではなく展示のため対象外。
 - storeLaunches: 本日は月曜ではないため確認・更新なし。
-- importance: スニダン記事=1、ELLE記事=1。
-- cluster: 新規作成なし。既存clusterの使い回し対象もなし。
+- importance: nss記事=2、ジュンヤワタナベ展=2、沖縄タイムス記事=1。
+- cluster: 新規作成なし。nss記事は既存cluster`cdg-bearbrick-holidays-2026`を使い回し。
 
 ## directive
 
