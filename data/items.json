@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-08T22:05:51.622Z",
+  "updatedAt": "2026-12-09T22:03:49.213Z",
   "items": [
+    {
+      "id": "7bf17508eaae4a9b",
+      "title": "Holidays with BE@RBRICK: Comme des Garçons Unveils Its Paris Capsule - nss magazine",
+      "url": "https://www.nssmag.com/en/fashion/47978/holidays-with-bearbrick-comme-des-garcons-paris",
+      "publishedAt": "2026-12-09T13:36:18.000Z",
+      "publisher": "nss magazine",
+      "image": "https://data2.nssmag.com/images/galleries/50711/cdg-h.webp",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-09T22:03:37.985Z",
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "ac4d8483796ccf91",
+      "title": "ジュンヤワタナベ初の単独展がマイアミで開幕｜2027年4月2日(金)まで開催",
+      "url": "https://cdg-freak.com/news/junya-watanabe-miami-exhibition-2026/",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "publisher": null,
+      "image": "https://media.cdg-freak.com/reader-thumbnails/2ff9b77ecca3c01d0f1a0b53235cabcb-landscape-960.f7f47523b65e.webp",
+      "feed": "CDG FREAK",
+      "fetchedAt": "2026-12-09T22:03:22.150Z",
+      "summary": null,
+      "tags": []
+    },
     {
       "id": "de1036d6775b478e",
       "title": "【コム デ ギャルソン】冬ボーナスで大人が買うべきミニ財布｜ひと回り小さいサイズにフックを付けた新作「エクストラ スモール」シリーズ【Wallet COMME des GARÇONS】 - UOMO",
@@ -16906,6 +16930,20 @@
         "コラボ"
       ],
       "importance": 1
+    },
+    {
+      "id": "81bc183fa81ef516",
+      "title": "川久保さんが新作発 コムデギャルソン 「闇から新しいものを」 - 沖縄タイムス社",
+      "url": "https://www.okinawatimes.co.jp/articles/-/707915",
+      "publishedAt": "2021-02-16T08:00:00.000Z",
+      "publisher": "沖縄タイムス社",
+      "image": "https://oki.ismcdn.jp/mwimgs/f/2/1200wm/img_f248ddf7b85b8c8094a23fbdd6861697990803.jpg",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-09T22:03:37.478Z",
+      "summary": null,
+      "tags": [
+        "新作"
+      ]
     },
     {
       "id": "d7581213d330b163",
