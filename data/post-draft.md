@@ -1,13 +1,22 @@
-# X投稿ドラフト 2026-12-10
+# X投稿ドラフト 2026-12-11
 
 ## 本日の投稿(確定)
 
 ```
-【CDG】ジュンヤワタナベ、初の単独展がマイアミで開幕
-「Matter, Mutation, Monozukuri」を12/8〜2027/4/2、Parodi Costume Collectionで開催(予約制)。2001年SSのシルクオーガンジースーツなど過去作品を展示。
+【CDG】アンダーカバー×シンディ・シャーマン、90年代ギャルソンDM作品の限定アイテムが12/12発売
+シャツなど全7型、8,800円〜61,600円。ドーバー ストリート マーケット ギンザ限定品と会場インスタレーションも。
 ▼記事
-https://cdg-freak.com/news/junya-watanabe-miami-exhibition-2026/
+https://cdg-freak.com/news/undercover-cindy-sherman-cdg-dm-2026/
 #コムデギャルソン #CommeDesGarcons #CDG
 ```
 
-判定根拠: 木曜のため単体トピック1本(補足4)。CDG FREAK(信頼できる一次情報源)の記事で公開2026-12-08、鮮度良好(開催中の出来事)。ジュンヤワタナベ初の単独展という具体的な出来事・日付(12/8〜2027/4/2)が判明している。他候補のnss magazine記事(BE@RBRICKホリデーキャンペーンのパリ/DSM展開紹介)は同cluster `cdg-bearbrick-holidays-2026`が11/26に確定投稿済みの同一キャンペーンの海外拠点追加紹介で新規核心情報(価格・発売日変更等)なしのため不採用。沖縄タイムス記事はdigest側で⚠古判定(publishedAt 2021-02-16の過去コレクション記事)のため不採用。マイアミでの開催自体は日本の読者が来場できない話題だが、過去の同種の海外文化イベント(DSM Paris中川幸夫インスタレーション、9/30投稿済み)と同様、店舗・物販ではなく編集的・文化的な話題として扱い、海外ローカル色除外ルール(新規海外店舗オープン・海外限定販売等)の対象外と判断した。
+補足: 金曜のため単体トピック1本(補足4)。公開2026-12-10・発売12/12で鮮度・新規性ともに良好、importance=3。
+同一cluster `undercover-cindysherman-cdgdm-2026` にFASHIONSNAP版(同日公開)もあるが、価格帯(8,800円〜61,600円)と会場インスタレーション情報が揃うCDG FREAK版を採用。
+posted-log.md・excluded-log.mdに「undercover」「シンディ・シャーマン」「cindy sherman」の既出記載なし、重複なしを確認。
+他候補: 「Verdy Holidays at DSM」第1弾(12/10発売、CDG FREAK)はウォレット コム デ ギャルソンとのコラボだが本命候補ほどの新規性・重要度(importance=2)ではなく見送り(続報が出れば翌日以降の候補)。
+BE@RBRICKホリデーキャンペーンの世界6店舗展開紹介(parisselectbook)はcluster `cdg-bearbrick-holidays-2026` が11/26投稿済みと同一キャンペーンの海外拠点紹介で新規核心情報なしのため不採用。
+⚠古のdot COMMEアーカイブ競売記事(Yahoo UK、publishedAt 8/16)は8/18〜8/19判断済みの二次流通除外と同種のため不採用。
+
+Issue直近コメント(12-10分、作成2026-12-09T22:47:45Z)とposted-log.mdの最新行(2026-12-10)は一致しており未通知の欠落なし。日付ギャップも差1日で問題なし。
+フォロー候補: 省略(Issue #44の進展待ちのため日次提起を控える方針、2026-11-19 snow決定)。
+いいね/リプ候補: `https://x.com/search?q=アンダーカバー%20ギャルソン&f=live` 、`https://x.com/search?q=ギャルソン%20買った&f=live`
