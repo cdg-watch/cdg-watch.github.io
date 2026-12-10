@@ -10,8 +10,13 @@
       "image": null,
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-10T22:03:09.378Z",
-      "summary": null,
-      "tags": []
+      "summary": "コム デ ギャルソンのホリデーキャンペーン「HOLIDAYS WITH BE@RBRICK」を世界6店舗で展開していることを伝える記事。川久保玲デザインのBE@RBRICKフィギュア・アパレル全22型が各店に集結している。",
+      "tags": [
+        "新作",
+        "店舗"
+      ],
+      "cluster": "cdg-bearbrick-holidays-2026",
+      "importance": 2
     },
     {
       "id": "79de03f56fceb78e",
@@ -22,8 +27,13 @@
       "image": null,
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-10T22:03:09.379Z",
-      "summary": null,
-      "tags": []
+      "summary": "グラフィックアーティストVERDYとドーバー ストリート マーケットによるホリデー企画「Verdy Holidays at DSM」第1弾が12月10日に発売されたことを伝える記事。ウォレット コム デ ギャルソンとのコラボアイテムを含む。",
+      "tags": [
+        "コラボ",
+        "新作"
+      ],
+      "cluster": "verdy-holidays-dsm-cdgwallet-2026",
+      "importance": 2
     },
     {
       "id": "ddb38de4dbfbfe96",
@@ -34,10 +44,13 @@
       "image": "https://fashionsnap-assets.com/asset/format=auto,fit=crop,width=300,height=300/article/images/2026/12/4fc87b77-bbd0-43a1-b95a-52110876ceb6.jpg",
       "feed": "FASHIONSNAP",
       "fetchedAt": "2026-12-10T22:02:56.420Z",
-      "summary": null,
+      "summary": "アンダーカバーが、写真家シンディ・シャーマンが90年代にコム デ ギャルソンのDM用に手がけた作品を使ったシャツなど全7型を12月12日に発売。ドーバー ストリート マーケット ギンザ限定品や会場でのインスタレーション展示もある。",
       "tags": [
+        "コラボ",
         "新作"
-      ]
+      ],
+      "cluster": "undercover-cindysherman-cdgdm-2026",
+      "importance": 3
     },
     {
       "id": "4a2c1060394ae27e",
@@ -48,11 +61,13 @@
       "image": "https://media.cdg-freak.com/reader-thumbnails/a17ced97d4e211c4f382fa3102db8395-landscape-960.9e9eec6e1d08.webp",
       "feed": "CDG FREAK",
       "fetchedAt": "2026-12-10T22:02:55.718Z",
-      "summary": null,
+      "summary": "アンダーカバー×シンディ・シャーマンの90年代コム デ ギャルソンDM作品を使った限定アイテムが12月12日発売。価格は8,800円〜61,600円で、ドーバー ストリート マーケット ギンザでは同日から関連インスタレーションも展示される。",
       "tags": [
         "コラボ",
         "新作"
-      ]
+      ],
+      "cluster": "undercover-cindysherman-cdgdm-2026",
+      "importance": 3
     },
     {
       "id": "bc46592bd4799241",
@@ -63,11 +78,13 @@
       "image": "https://media.cdg-freak.com/reader-thumbnails/ab3ea3eeaa738a9e1a0df9c9a2ddae59-landscape-960.608bfe3647c2.webp",
       "feed": "CDG FREAK",
       "fetchedAt": "2026-12-10T22:02:55.718Z",
-      "summary": null,
+      "summary": "「Verdy Holidays at DSM」第1弾が12月10日に発売。ウォレット コム デ ギャルソンとのカモフラージュ柄コラボウォレットのほか、Girls Don't CryやWasted Youthのアイテムもドーバー ストリート マーケット銀座などで取り扱われる。",
       "tags": [
         "コラボ",
         "新作"
-      ]
+      ],
+      "cluster": "verdy-holidays-dsm-cdgwallet-2026",
+      "importance": 2
     },
     {
       "id": "7bf17508eaae4a9b",
@@ -96,10 +113,12 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/990f401a-8e6a-4a13-b33d-43f4f52f4c3b.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-10T22:03:08.912Z",
-      "summary": null,
+      "summary": "2018年発売のSupreme×コム デ ギャルソン シャツのスプリットボックスロゴTシャツ(黒)が、フリマ通販サイトSNKRDUNKで発売当時の価格を上回る価格で出品されている二次流通の商品ページ。",
       "tags": [
-        "二次流通"
-      ]
+        "二次流通",
+        "コラボ"
+      ],
+      "importance": 1
     },
     {
       "id": "ac4d8483796ccf91",
@@ -1318,8 +1337,11 @@
       "image": "https://images-prod.anothermag.com/1200/0-22-1389-925/azure/another-prod/470/9/479594.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-10T22:03:09.379Z",
-      "summary": null,
-      "tags": []
+      "summary": "川久保玲が手がけたコム デ ギャルソンのアートブック/マガジン「SIX」の図版を集めたAnOther Magazineのフォトギャラリー記事。本文解説はなく画像中心の特集。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "4c603706f5f0e84d",
@@ -5410,8 +5432,11 @@
       "image": "https://s.yimg.com/lo/mysterio/api/f1ba7ff16e2667b9ad64600d24c067d7002c0d9b866373fc918d942fae61b1fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F1f36bf74ba793153cf427b54ec8301b3.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-10T22:03:09.379Z",
-      "summary": null,
-      "tags": []
+      "summary": "コム デ ギャルソンのアーカイブを4,000点近く所有するコレクター、Octavius La Rosa氏の秘蔵コレクションが9月15日にロンドンのKerry Taylor Auctionsで競売にかかると報じる記事。1970年代の創業期や1980年代の川久保玲パリコレの衣装など265ロットが出品される。",
+      "tags": [
+        "二次流通"
+      ],
+      "importance": 2
     },
     {
       "id": "ef75e885bcccc9a0",
@@ -15417,11 +15442,11 @@
       "image": "https://senken.co.jp/production/uploads/file_content/file/364437/facebook_comme-des-garcons-250418.png",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-10T22:03:08.913Z",
-      "summary": null,
+      "summary": "コム デ ギャルソンが2025年4月18日、渋谷パルコにメンズ(2階)・ウィメンズ(3階)の複合店2店を同時オープンしたことを伝える記事。川久保玲が手がけた最新の店舗デザインで、若い世代へのアピールを狙う。",
       "tags": [
-        "店舗",
-        "インタビュー"
-      ]
+        "店舗"
+      ],
+      "importance": 1
     },
     {
       "id": "281c11a2ff1e401a",
@@ -16113,8 +16138,11 @@
       "image": "https://senken.co.jp/production/uploads/file_content/file/303926/facebook_DSC_0020.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-10T22:03:08.913Z",
-      "summary": null,
-      "tags": []
+      "summary": "東京・原宿のジャイル(GYRE)内にある「トレーディングミュージアム・コムデギャルソン・ジャイル」が従来の約1.5倍の260平方メートルに増床してリニューアルオープンしたことを伝える記事(2023年11月22日)。",
+      "tags": [
+        "店舗"
+      ],
+      "importance": 1
     },
     {
       "id": "32d8cce9169702e5",

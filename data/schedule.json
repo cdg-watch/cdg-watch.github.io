@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:06:04.177Z",
+  "updatedAt": "2026-12-10T22:08:17.222Z",
   "storeLaunches": [
     {
       "date": "2026-11-20",
@@ -374,6 +374,22 @@
       "price": null,
       "where": "TRADING MUSEUM COMME des GARÇONS 表参道・東京ミッドタウン",
       "url": "https://cdg-freak.com/news/trading-museum-bajowoo-miracle-2026/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Verdy Holidays at DSM 第1弾発売(ウォレット コム デ ギャルソンとのカモフラージュ柄コラボウォレット含む)",
+      "brand": "VERDY x WALLET COMME des GARÇONS / Girls Don't Cry / Wasted Youth",
+      "price": "10,120円〜44,000円(Vick Vinyl Toyは32,450円)",
+      "where": "ドーバー ストリート マーケット各店・DSM E-SHOP",
+      "url": "https://cdg-freak.com/news/verdy-holidays-at-dsm-cdg-wallet-2026/"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "アンダーカバー×シンディ・シャーマン(90年代コム デ ギャルソンDM作品使用)限定アイテム発売",
+      "brand": "UNDERCOVER x Cindy Sherman (for COMME des GARÇONS DM)",
+      "price": "8,800円〜61,600円",
+      "where": "アンダーカバー各店・ドーバー ストリート マーケット ギンザ(DSMG限定品あり)",
+      "url": "https://cdg-freak.com/news/undercover-cindy-sherman-cdg-dm-2026/"
     }
   ]
 }
