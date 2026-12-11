@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:03:08.945Z",
+  "updatedAt": "2026-12-11T22:03:54.820Z",
   "items": [
     {
       "id": "a990e4297ec6c84d",
@@ -15442,10 +15442,11 @@
       "image": "https://senken.co.jp/production/uploads/file_content/file/366937/facebook_comme-des-garcons-250513.png",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-11T22:03:00.172Z",
-      "summary": null,
+      "summary": "2025年4月、コムデギャルソン神戸店が大丸神戸店別館から路面の直営店へ移転オープン。梅田・阪急百貨店梅田本店でもポップアップストアを開催するなど、関西で新店舗展開を進めた。",
       "tags": [
         "店舗"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "7c6d93edb508720d",
