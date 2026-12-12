@@ -27,3 +27,4 @@ SNS運用エージェントが「公式コラボでない」「意見記事で�
 2026-12-07  https://www.fashion-press.net/shops/3687/snap/4547  セレクトショップのスナップ(着用写真)ページで、PLAY CDGのTシャツ着用を紹介するのみ。WebFetchで確認したところ価格・発売日・取扱店等の商品情報は本文になく、新商品の発表でもないため核心情報なし(SNS運用エージェント判定)
 2026-12-08  https://news.yahoo.co.jp/articles/6f9d0bfdeffb102c8c528562b1880fef1b87de34/images/005  OCEANSの「初冬のパタゴニアンスナップ5選」というスタイリング記事。コム デ ギャルソンは着用アイテムのキャプション(コート/シャツ/パンツ)に他の多数ブランドと並んで名前が出るだけで、本文での紹介・出来事はないフィルタ誤検知
 2026-12-09  https://www.webuomo.jp/fashion/news/2026-12-01-Hl_TZQ/  ウォレット コム デ ギャルソン「EXTRA SMALL」シリーズとパルファムミニチュアセット(12/1発売)の重複取材。既存クラスタ`cdg-wallet-parfums-extrasmall-2026`に同一内容の記事が既に4件(UOMO別記事・FASHION PRESS2件・CDG FREAK)採用済みのため重複削除
+2026-12-12  https://www.fashionsnap.com/article/2026-12-12/commedesgarcons-fukuoka-renewal/  コム デ ギャルソン福岡店移転リニューアル(432平方メートル・限定Tシャツ2型)の重複取材。CDG FREAK記事(https://cdg-freak.com/news/cdg-fukuoka-renewal-2026/、公開時刻がより早い)を既に要約採用済みのため重複削除

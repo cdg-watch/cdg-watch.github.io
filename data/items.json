@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:03:41.274Z",
+  "updatedAt": "2026-12-12T22:06:20.631Z",
   "items": [
     {
       "id": "6c9ca08f588e1413",
@@ -10,22 +10,11 @@
       "image": "https://media.wwdjapan.com/wp-content/uploads/2026/12/07144158/5526cc49-50e7-4395-90b4-1209f7b926fa-150x150.jpg",
       "feed": "WWD JAPAN",
       "fetchedAt": "2026-12-12T22:03:17.429Z",
-      "summary": null,
-      "tags": []
-    },
-    {
-      "id": "65dc959a61795dc1",
-      "title": "九州最大規模、コム デ ギャルソン 福岡店が移転リニューアル　限定Tシャツを発売",
-      "url": "https://www.fashionsnap.com/article/2026-12-12/commedesgarcons-fukuoka-renewal/",
-      "publishedAt": "2026-12-12T06:00:00.000Z",
-      "publisher": null,
-      "image": "https://fashionsnap-assets.com/asset/format=auto,fit=crop,width=300,height=300/article/images/2026/12/10d7e508-1e4d-4757-9ff2-f11c4ae95df7.jpg",
-      "feed": "FASHIONSNAP",
-      "fetchedAt": "2026-12-12T22:03:17.519Z",
-      "summary": null,
+      "summary": "訪日外国人のクリスマス前の買い物を取材したWWDJAPANのスナップ企画で、韓国からワーキングホリデーで来日中の女性が日本人パートナーとともにコム デ ギャルソンでスカートとソックスを購入した例が紹介されている。多数のブランドを扱う連載記事の一例としての登場であり、ギャルソン単独の特集ではない。",
       "tags": [
-        "新作"
-      ]
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "1ec918136a646e25",
@@ -36,8 +25,12 @@
       "image": "https://media.cdg-freak.com/reader-thumbnails/195c9fad2301ad4f66d8d3a4e7e515cc-landscape-960.a1b9a3ca7e9d.webp",
       "feed": "CDG FREAK",
       "fetchedAt": "2026-12-12T22:03:17.021Z",
-      "summary": null,
-      "tags": []
+      "summary": "コム デ ギャルソン福岡店が博多駅近くの新店舗(売場面積432平方メートル、九州最大規模)に移転リニューアルした。川久保玲氏自身がディレクションした内装のもと、チェーンハーネスと安全ピンをモチーフに「FUKUOKA」の文字を配した移転記念の限定Tシャツ2型(各12,100円)が発売される。",
+      "tags": [
+        "店舗",
+        "新作"
+      ],
+      "importance": 2
     },
     {
       "id": "e2c1060c43793262",
@@ -48,10 +41,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/7cff02a7-6081-4d28-85db-1511f4fd57ad.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-12T22:03:31.894Z",
-      "summary": null,
+      "summary": "フリマ型マーケットプレイス「スニーカーダンク」に、2018年発売のSupreme×コム デ ギャルソン シャツのニットセーター「ブラック」(当時の定価27,000円)が新品・中古で出品されている。現在の販売価格はMサイズが85,000円から、Lサイズが135,000円からとなっている。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "a990e4297ec6c84d",
