@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:02:48.580Z",
+  "updatedAt": "2026-12-13T22:03:40.677Z",
   "items": [
     {
       "id": "6c9ca08f588e1413",
@@ -250,8 +250,11 @@
       "image": "https://s.yimg.com/lo/mysterio/api/d01ae1efded1b33102b862db661bf8dc8170767e53e37aa35d43c51b1211b7e5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2Fc95c46fe16bd9a13fda87a484e8953f3.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-13T22:02:39.063Z",
-      "summary": null,
-      "tags": []
+      "summary": "ケイリー・ジェンナーが映画「デューン/パート3」プレミア後のアフターパーティーで、コム デ ギャルソン1983年秋冬コレクションのヴィンテージドレスを着用した。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "95b11fc0edc9489a",
@@ -1262,10 +1265,13 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/d5cc980f-e7b6-4641-9e9e-7a4212ba3517.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-13T22:02:38.609Z",
-      "summary": null,
+      "summary": "コム デ ギャルソン CDGとステューシーのコラボキャップがフリマアプリSNKRDUNKに出品されており、新品の最安値は参考小売価格16,500円に対し約1万9千円。",
       "tags": [
-        "二次流通"
-      ]
+        "二次流通",
+        "コラボ"
+      ],
+      "cluster": "cdg-stussy-20261204",
+      "importance": 1
     },
     {
       "id": "d3dc1b64cccc9c14",

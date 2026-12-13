@@ -1,16 +1,15 @@
-# CDG Watch 日次ダイジェスト 2026-12-13
+# CDG Watch 日次ダイジェスト 2026-12-14
 
-collect.jsで新規4件収集。`summary: null` の4件を要約(うち1件は重複として削除)。
+collect.jsで新規2件収集。`summary: null` の2件を要約(重複・無関係記事の削除は発生せず)。
 
 ## 今日の要点
 
-- [コム デ ギャルソン福岡店、博多駅前に移転リニューアル](https://cdg-freak.com/news/cdg-fukuoka-renewal-2026/) — 売場432平方メートルの九州最大規模店舗に移転。移転記念の限定Tシャツ2型(各12,100円)も発売(importance=2)。
-- [Supreme×コム デ ギャルソン シャツ セーター「ブラック」が二次流通で高値](https://snkrdunk.com/apparels/2682) — 2018年発売・定価27,000円の同アイテムが、スニーカーダンクでMサイズ85,000円から出品中(二次流通/importance=1)。
-- [訪日客スナップ企画でギャルソンの購入例](https://www.wwdjapan.com/articles/2570443) — WWDJAPANの連載記事で、来日中の女性がギャルソンでスカート・ソックスを購入した一例として登場(importance=1)。
+- ⚠古 [ケイリー・ジェンナー、ヴィンテージ コム デ ギャルソンのドレスを着用](https://www.yahoo.com/entertainment/celebrity/fashion/articles/kylie-jenner-stuns-knotted-comme-055110901.html) — 映画「デューン/パート3」プレミア後のアフターパーティーで、1983年秋冬コレクションのグレーのニットドレスを着用(初出2026-12-03/importance=1)。
+- ⚠古 [コム デ ギャルソンCDG×ステューシー コラボキャップが二次流通に出品](https://snkrdunk.com/apparels/938030) — 12/4発売のコラボキャップがSNKRDUNKに出品。新品最安値は参考小売価格16,500円に対し約1万9千円(二次流通/importance=1)。
 
 ## 削除・フィルタ誤検知
 
-- [コム デ ギャルソン福岡店 移転リニューアル(FASHIONSNAP)](https://www.fashionsnap.com/article/2026-12-12/commedesgarcons-fukuoka-renewal/) — CDG FREAK記事(公開時刻がより早い)と同一内容の重複取材のため削除。`excluded-log.md`に登録済み。
+- なし。collect.js側のスパム・重複フィルタ([excluded]/[rehash])で3件が収集時点で弾かれており、items.jsonへの追加自体がなかったため手動削除は発生せず。
 
 ## 要約取得不可
 
@@ -18,11 +17,11 @@ collect.jsで新規4件収集。`summary: null` の4件を要約(うち1件は�
 
 ## リリースカレンダー・重要度・cluster
 
-- productDrops: 追加なし(福岡店リニューアル記事に具体的な発売日の記載なし。他2件も将来の発売日情報なし)。
-- storeLaunches: 本日(JST日曜)は月曜ではないため確認・更新なし。
-- importance: 福岡店リニューアル=2、二次流通(SNKRDUNK)=1、WWDJAPANスナップ=1。
-- cluster: 新規作成なし(各記事とも単独ソースのため)。
+- productDrops: 追加なし(両記事とも初出記事の日付が過去のため、将来の発売日情報なし)。
+- storeLaunches: 本日(JST月曜)はCDG FREAKスケジュールページを確認。今日以降の新しい立ち上がり日程の掲載なし(最新掲載は2026年8月分のみ、既存データと重複)。追加なし。
+- importance: 両記事とも1(小ネタ)。
+- cluster: CDG×ステューシーの記事は既存cluster `cdg-stussy-20261204` を使い回し。ケイリー・ジェンナー記事は単独ソースのため新規clusterなし。
 
 ## directive
 
-`directive`ラベルのopen Issueは1件(#44、SNS 2段階クエリ方式)。従来どおりSNS運用エージェントの管轄(SNS.md)であり日次データ収集エージェントの対応範囲外のため、本日もコメントなし。状況変化の確認なし。
+`directive`ラベルのopen Issueは1件(#44、SNS 2段階クエリ方式)。SNS.mdへの対応は完了済みで、残りは監督(snow)の方針判断待ちの継続観察状態。前回コメント(11/20付)で「進展があるまで日次コメントは控える」と明記されており、状況変化もないため本日もコメントなし。
