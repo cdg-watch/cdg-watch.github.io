@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:06:20.631Z",
+  "updatedAt": "2026-12-13T22:02:48.580Z",
   "items": [
     {
       "id": "6c9ca08f588e1413",
@@ -240,6 +240,18 @@
         "その他"
       ],
       "importance": 1
+    },
+    {
+      "id": "0435e827eb8c6a46",
+      "title": "Kylie Jenner Stuns in Knotted Comme des Garcons Cutout Dress at LA Premiere - Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kylie-jenner-stuns-knotted-comme-055110901.html",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "publisher": "Yahoo",
+      "image": "https://s.yimg.com/lo/mysterio/api/d01ae1efded1b33102b862db661bf8dc8170767e53e37aa35d43c51b1211b7e5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2Fc95c46fe16bd9a13fda87a484e8953f3.jpg",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-13T22:02:39.063Z",
+      "summary": null,
+      "tags": []
     },
     {
       "id": "95b11fc0edc9489a",
@@ -1240,6 +1252,20 @@
       ],
       "cluster": "cdg-stussy-20261204",
       "importance": 1
+    },
+    {
+      "id": "d49b39152024ec6e",
+      "title": "COMME des GARCONS CDG x Stussy Cap \"Black\"の新品/中古服・ブランド古着通販｜スニダン - SNKRDUNK",
+      "url": "https://snkrdunk.com/apparels/938030",
+      "publishedAt": "2026-11-08T03:36:42.000Z",
+      "publisher": "SNKRDUNK",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/d5cc980f-e7b6-4641-9e9e-7a4212ba3517.webp",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-13T22:02:38.609Z",
+      "summary": null,
+      "tags": [
+        "二次流通"
+      ]
     },
     {
       "id": "d3dc1b64cccc9c14",
