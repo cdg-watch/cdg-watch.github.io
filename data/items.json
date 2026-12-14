@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-13T22:03:40.677Z",
+  "updatedAt": "2026-12-14T22:04:02.727Z",
   "items": [
+    {
+      "id": "62e19274fcf45d9f",
+      "title": "UNDERCOVER Brings Cindy Sherman’s 1990s Artwork to Fashion - dscene magazine",
+      "url": "https://www.designscene.net/2026/12/undercover-x-cindy-sherman.html",
+      "publishedAt": "2026-12-14T10:04:51.000Z",
+      "publisher": "dscene magazine",
+      "image": "https://www.designscene.net/wp-content/uploads/2026/12/UNDERCOVER-x-Cindy-Sherman-f.webp",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-14T22:03:51.351Z",
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "944a0e826b682eaa",
+      "title": "【COMME des GARCONS】沼から抜け出せない！26AW購入品と着こなしレビュー - ライブドアニュース",
+      "url": "https://news.livedoor.com/article/detail/33055655/",
+      "publishedAt": "2026-12-14T04:36:52.000Z",
+      "publisher": "ライブドアニュース",
+      "image": "https://image.news.livedoor.com/newsimage/stf/8/d/8d218_1845_7f274d48_2a52c34f.jpg",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-14T22:03:50.853Z",
+      "summary": null,
+      "tags": []
+    },
+    {
+      "id": "f737247fe3d788e4",
+      "title": "【コムデギャルソン】即完コラボスニーカー「ドルチェ」を入手！ナイキの歩きやすさに感動 - ライブドアニュース",
+      "url": "https://news.livedoor.com/article/detail/33055634/",
+      "publishedAt": "2026-12-14T04:33:15.000Z",
+      "publisher": "ライブドアニュース",
+      "image": "https://image.news.livedoor.com/newsimage/stf/f/4/f483e_1845_2237c593_e6bbffdc.jpg",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-14T22:03:50.853Z",
+      "summary": null,
+      "tags": [
+        "コラボ"
+      ]
+    },
+    {
+      "id": "31dda755d069cb67",
+      "title": "コム デ ギャルソン 福岡店が移転リニューアル - ウェアから香水まで18ブランド、限定Tシャツも",
+      "url": "https://www.fashion-press.net/news/154633",
+      "publishedAt": "2026-12-14T03:15:00.000Z",
+      "publisher": "ファッションプレス",
+      "image": "https://www.fashion-press.net/img/news/154633/top.jpg?1797218016",
+      "feed": "Fashion Press",
+      "fetchedAt": "2026-12-14T22:03:49.947Z",
+      "summary": null,
+      "tags": []
+    },
     {
       "id": "6c9ca08f588e1413",
       "title": "【スナップ】過去最多の訪日客は何を買う？〜ベーシック編〜「モンベル」に「ギャルソン」、クリスマスのギフト需要",
@@ -46,6 +96,21 @@
         "二次流通"
       ],
       "importance": 1
+    },
+    {
+      "id": "c74d0613763f6b1c",
+      "title": "VERDY が Dover Street Market でホリデーシーズンを彩るカプセルコレクションを発売",
+      "url": "https://hypebeast.com/jp/2026/12/verdy-holidays-dsm-collaboration-release-info",
+      "publishedAt": "2026-12-11T08:59:32.000Z",
+      "publisher": null,
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fjp.hypebeast.com%2Ffiles%2F2026%2F12%2Fverdy-holidays-x-dsm-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+      "feed": "Hypebeast JP",
+      "fetchedAt": "2026-12-14T22:03:33.355Z",
+      "summary": null,
+      "tags": [
+        "ショー/コレクション",
+        "新作"
+      ]
     },
     {
       "id": "a990e4297ec6c84d",
@@ -12420,6 +12485,20 @@
       "importance": 1
     },
     {
+      "id": "827f06f507c7afbc",
+      "title": "元コムデギャルソン店員のTikTokerが語る仕事論「最低限の努力で楽して稼ぎたい」そのための“今の苦労”とは - ライブドアニュース",
+      "url": "https://news.livedoor.com/article/detail/30537174/",
+      "publishedAt": "2026-02-08T08:00:00.000Z",
+      "publisher": "ライブドアニュース",
+      "image": "https://image.news.livedoor.com/newsimage/stf/4/d/4d927_1845_59c0f507_6262d0e3.jpg",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-14T22:03:50.854Z",
+      "summary": null,
+      "tags": [
+        "インタビュー"
+      ]
+    },
+    {
       "id": "49697d69f35bf08a",
       "title": "PLAY COMME des GARCONS Heart Print T-shirt \"Navy\"の新品/中古服・ブランド古着通販｜スニダン - SNKRDUNK",
       "url": "https://snkrdunk.com/apparels/757248",
@@ -17273,6 +17352,22 @@
       "importance": 1
     },
     {
+      "id": "031d45c92289806f",
+      "title": "BAPE®️ x COMME des GARÇONS の初となるコラボコレクションが登場 - Hypebeast",
+      "url": "https://hypebeast.com/jp/2020/6/bape-comme-des-garcons-collab-collection-osaka",
+      "publishedAt": "2020-06-15T07:00:00.000Z",
+      "publisher": "Hypebeast",
+      "image": null,
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-14T22:03:50.854Z",
+      "summary": null,
+      "tags": [
+        "コラボ",
+        "ショー/コレクション",
+        "新作"
+      ]
+    },
+    {
       "id": "7fc969f61abba936",
       "title": "50 of Michelle Elie’s Comme des Garçons Pieces Are Now on View in Frankfurt, Germany - Vogue",
       "url": "https://www.vogue.com/slideshow/michelle-elie-comme-des-garcons-collection-museum-exhibit-frankfurt",
@@ -17286,6 +17381,20 @@
         "その他"
       ],
       "importance": 1
+    },
+    {
+      "id": "3db5b3c606f487ea",
+      "title": "UPDATE：COMME des GARÇONS 大阪内に BAPE STORE® がオープン - Hypebeast",
+      "url": "https://hypebeast.com/jp/2020/4/comme-des-garcons-bape-osaka-store-info",
+      "publishedAt": "2020-04-06T07:00:00.000Z",
+      "publisher": "Hypebeast",
+      "image": null,
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-14T22:03:50.854Z",
+      "summary": null,
+      "tags": [
+        "店舗"
+      ]
     },
     {
       "id": "27bf07357af5ead1",
