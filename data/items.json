@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:04:02.727Z",
+  "updatedAt": "2026-12-14T22:06:39.755Z",
   "items": [
     {
       "id": "62e19274fcf45d9f",
@@ -10,8 +10,13 @@
       "image": "https://www.designscene.net/wp-content/uploads/2026/12/UNDERCOVER-x-Cindy-Sherman-f.webp",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-14T22:03:51.351Z",
-      "summary": null,
-      "tags": []
+      "summary": "アンダーカバーが、1990年代にコム デ ギャルソンのダイレクトメール用に制作されたシンディ・シャーマンの作品を使ったアイテム(コーチジャケットやTシャツなど7型)を12月12日から発売した。",
+      "tags": [
+        "コラボ",
+        "新作"
+      ],
+      "cluster": "undercover-cindysherman-cdgdm-2026",
+      "importance": 3
     },
     {
       "id": "944a0e826b682eaa",
@@ -22,8 +27,12 @@
       "image": "https://image.news.livedoor.com/newsimage/stf/8/d/8d218_1845_7f274d48_2a52c34f.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-14T22:03:50.853Z",
-      "summary": null,
-      "tags": []
+      "summary": "YouTubeチャンネル「たなかの服」が、今シーズン購入したコムデギャルソン26AWアイテム(黒シャツや光沢トライチ等)と、ラグタグなど二次流通で購入した過去シーズン品を併せて紹介する動画をまとめた記事。",
+      "tags": [
+        "その他",
+        "二次流通"
+      ],
+      "importance": 1
     },
     {
       "id": "f737247fe3d788e4",
@@ -34,10 +43,12 @@
       "image": "https://image.news.livedoor.com/newsimage/stf/f/4/f483e_1845_2237c593_e6bbffdc.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-14T22:03:50.853Z",
-      "summary": null,
+      "summary": "コム デ ギャルソン オム プリュスとナイキのコラボスニーカー「ドルチェ」(5月発売即完売)が、ロンドンのドーバーストリートマーケットで在庫復活し購入できたとして、履き心地の良さを紹介する記事。",
       "tags": [
-        "コラボ"
-      ]
+        "コラボ",
+        "再販/セール"
+      ],
+      "importance": 2
     },
     {
       "id": "31dda755d069cb67",
@@ -48,8 +59,12 @@
       "image": "https://www.fashion-press.net/img/news/154633/top.jpg?1797218016",
       "feed": "Fashion Press",
       "fetchedAt": "2026-12-14T22:03:49.947Z",
-      "summary": null,
-      "tags": []
+      "summary": "コム デ ギャルソン福岡店が12月11日、博多駅前の明治安田渡辺ビル1階へ移転リニューアルオープン。ジュンヤ ワタナベなど全18ブランドを取り扱い、記念限定Tシャツ2型も発売された。",
+      "tags": [
+        "店舗",
+        "新作"
+      ],
+      "importance": 3
     },
     {
       "id": "6c9ca08f588e1413",
@@ -106,11 +121,13 @@
       "image": "https://image-cdn.hypb.st/https%3A%2F%2Fjp.hypebeast.com%2Ffiles%2F2026%2F12%2Fverdy-holidays-x-dsm-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
       "feed": "Hypebeast JP",
       "fetchedAt": "2026-12-14T22:03:33.355Z",
-      "summary": null,
+      "summary": "VERDYがドーバーストリートマーケットでホリデー企画「Verdy Holidays at DSM」を展開。コム デ ギャルソン ウォレットとのコラボを含む第1弾は販売中、第2弾は12月17日発売予定。",
       "tags": [
-        "ショー/コレクション",
+        "コラボ",
         "新作"
-      ]
+      ],
+      "cluster": "verdy-holidays-dsm-cdgwallet-2026",
+      "importance": 2
     },
     {
       "id": "a990e4297ec6c84d",
@@ -12493,10 +12510,11 @@
       "image": "https://image.news.livedoor.com/newsimage/stf/4/d/4d927_1845_59c0f507_6262d0e3.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-14T22:03:50.854Z",
-      "summary": null,
+      "summary": "元コムデギャルソン店員で現在はTikTokerの女性が、YouTube「街角給与明細」でクリエイター活動の収入事情や「最低限の努力で稼ぎたい」という仕事観を語った。",
       "tags": [
         "インタビュー"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "49697d69f35bf08a",
@@ -17360,7 +17378,7 @@
       "image": null,
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-14T22:03:50.854Z",
-      "summary": null,
+      "summary": "(要約取得不可)",
       "tags": [
         "コラボ",
         "ショー/コレクション",
@@ -17391,7 +17409,7 @@
       "image": null,
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-14T22:03:50.854Z",
-      "summary": null,
+      "summary": "(要約取得不可)",
       "tags": [
         "店舗"
       ]
