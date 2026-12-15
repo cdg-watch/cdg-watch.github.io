@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-15T22:03:39.670Z",
+  "updatedAt": "2026-12-15T22:06:30.567Z",
   "items": [
-    {
-      "id": "f11c4447f31b5ead",
-      "title": "秋冬の定番「コート」の最新コーデ集！ミリタリーからきれいめまで、今季のトレンドを調査 (OCEANS) - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/b758231715306495dbe806e7a6a35487ed1bde88/images/005",
-      "publishedAt": "2026-12-15T11:18:51.000Z",
-      "publisher": "Yahoo!ニュース",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4z-QpeypSDJSWSj0OSbVBN-R1lBxRwUiGczKN_Uq4GUL6uByUwB9JB3jgzezvFUiQH6harNhYROHqJ2X00zraXzd38CpsSRNww2T1nS5OQ-5srJwyId37m2YfUeDdl6WGLBdoeZ5n95aJWF3S05Od8Q=",
-      "feed": "Google News (日本語)",
-      "fetchedAt": "2026-12-15T22:03:28.921Z",
-      "summary": null,
-      "tags": [
-        "ショー/コレクション"
-      ]
-    },
     {
       "id": "4cabe7def160f420",
       "title": "ウォレット・コム デ ギャルソン“枕のような”ふっくらレザー財布＆ポーチ",
@@ -24,8 +10,11 @@
       "image": "https://www.fashion-press.net/img/news/154731/top.jpg?1797322118",
       "feed": "Fashion Press",
       "fetchedAt": "2026-12-15T22:03:28.012Z",
-      "summary": null,
-      "tags": []
+      "summary": "ウォレット・コム デ ギャルソンが、枕のようにふっくらしたフォルムのラムスキン製新シリーズ「ピロー ウォレット」を2026年12月19日発売。二つ折りジップとL字ジップの財布、大小2サイズのジップポーチを黒・茶の2色展開する。",
+      "tags": [
+        "新作"
+      ],
+      "importance": 2
     },
     {
       "id": "62e19274fcf45d9f",
@@ -17206,8 +17195,11 @@
       "image": null,
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-15T22:03:28.922Z",
-      "summary": null,
-      "tags": []
+      "summary": "コム デ ギャルソンが2021年10月4日、東京都内で観客を入れて2022年春夏コレクションのショーを開催。パリ・コレクションを約1年見送っていた中での開催で、誇張を抑え色や造形から優しさやエレガンスを感じさせる作風だったと報じられた。",
+      "tags": [
+        "ショー/コレクション"
+      ],
+      "importance": 2
     },
     {
       "id": "f90ef7048cb3834b",
