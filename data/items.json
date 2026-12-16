@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-16T22:03:17.467Z",
+  "updatedAt": "2026-12-16T22:07:25.418Z",
   "items": [
-    {
-      "id": "f142dee1c488df8f",
-      "title": "ウォレットコムデギャルソン「ピロー ウォレット」12月19日(土)発売｜ラムスキンの財布・ポーチ4型",
-      "url": "https://cdg-freak.com/news/wallet-cdg-pillow-wallet-2026/",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publisher": null,
-      "image": "https://media.cdg-freak.com/reader-thumbnails/60829e236a8927d76455879d89afe965-landscape-960.df6023cb58b9.webp",
-      "feed": "CDG FREAK",
-      "fetchedAt": "2026-12-16T22:02:54.575Z",
-      "summary": null,
-      "tags": [
-        "新作"
-      ]
-    },
     {
       "id": "e57102b7d50226dc",
       "title": "COMME des GARCONS HOMME PLUS × Nike Terminator High \"Navy\"の新品/中古フリマ(通販)｜スニダン - SNKRDUNK",
@@ -24,10 +10,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/20230331064320-2.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-16T22:03:07.335Z",
-      "summary": null,
+      "summary": "コムデギャルソン オムプリュス×ナイキ「ターミネーターハイ ネイビー」(2023年4月発売、定価¥39,600)のスニダン出品状況。新品が定価より安い¥13,900からで73点出品されている一方、中古品の出品は現在ない。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "4cabe7def160f420",
@@ -53,8 +40,11 @@
       "image": "https://image.news.livedoor.com/newsimage/stf/9/e/9ea93_1845_083740df_f8db15c9.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-16T22:03:07.335Z",
-      "summary": null,
-      "tags": []
+      "summary": "「たなかの服」の動画をもとにした記事で、コムデギャルソン大阪旗艦店を訪れ2026年秋冬コレクションのファーストデリバリーを見た様子を紹介。ブラックコムデギャルソンのジャケットやオムプリュスのテーラードジャケットなどがあった一方、話題の螺旋パンツは店頭になかったという。",
+      "tags": [
+        "店舗"
+      ],
+      "importance": 1
     },
     {
       "id": "62e19274fcf45d9f",
@@ -3008,20 +2998,6 @@
       "tags": []
     },
     {
-      "id": "ec24102ed4ed9f3e",
-      "title": "Rei Kawakubo takes the crown at Comme des Garçons SS27 Womenswear - Dazed",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTm1UNm9ObG1CODQ2WlV3VHNPQTd4b2NEQWlTM3ZERy0yWDZieTZCTHBiTmNrSG5oNUFWWE04aDNFX2JDOGQxNlcxOVdJd0c1MjF4OHRMeHU3V2N0ZThHSjZhUkxCazNHaGZXaDRqX0RNX2NvbU9sNmFsUV8tTlF5QThDSHllU2RWbGpnTXpuU29hLVlrS05qYTkxMzFxLU1jVU9IQ052MHp2alBDMGFjeTBlOXdCU3lJNUpWMzdoX1l3dnFa?oc=5",
-      "publishedAt": "2026-10-04T07:00:00.000Z",
-      "publisher": "Dazed",
-      "image": null,
-      "feed": "Google News (English)",
-      "fetchedAt": "2026-12-16T22:03:07.752Z",
-      "summary": null,
-      "tags": [
-        "インタビュー"
-      ]
-    },
-    {
       "id": "a986056d92f993a7",
       "title": "Comme des Garçons Fans Reveal Why Fashion Is About More Than Clothes - ELLE",
       "url": "https://www.elle.com/fashion/personal-style/a73969555/comme-des-garcons-superfans/",
@@ -3296,10 +3272,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/009195ac-8dce-45a3-be0c-c5e3a2a862dc.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-16T22:03:07.335Z",
-      "summary": null,
+      "summary": "コムデギャルソンオム「ナイロンツイル3ポケット ムーンバッグ ブラック」(2026年10月2日発売、定価¥55,000)のスニダン出品状況。新品が¥64,800から1点出品されている一方、中古品の出品は現在ない。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "73423ca6824658a7",
@@ -5750,11 +5727,12 @@
       "image": null,
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-16T22:03:07.752Z",
-      "summary": null,
+      "summary": "(要約取得不可)",
       "tags": [
-        "コラボ",
-        "新作"
-      ]
+        "コラボ"
+      ],
+      "cluster": "cdg-hommeplus-airjordan11",
+      "importance": 2
     },
     {
       "id": "e3eb5ab84ce82825",
@@ -7626,10 +7604,11 @@
       "image": "https://www.hotnewhiphop.com/wp-content/uploads/2026/07/GettyImages-1429425060-scaled.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-16T22:03:07.752Z",
-      "summary": null,
+      "summary": "歴代のコムデギャルソン×ナイキ スニーカーコラボを15位から1位までランキング形式で振り返る記事。1999年の「Zoom Haven」から始まった関係を紹介し、上位にはAir Jordan 11コラボが並び1位は白の「Air Jordan 11」としている。",
       "tags": [
-        "コラボ"
-      ]
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "878b95a1b177d823",
