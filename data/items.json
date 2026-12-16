@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-15T22:06:30.567Z",
+  "updatedAt": "2026-12-16T22:03:17.467Z",
   "items": [
+    {
+      "id": "f142dee1c488df8f",
+      "title": "ウォレットコムデギャルソン「ピロー ウォレット」12月19日(土)発売｜ラムスキンの財布・ポーチ4型",
+      "url": "https://cdg-freak.com/news/wallet-cdg-pillow-wallet-2026/",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "publisher": null,
+      "image": "https://media.cdg-freak.com/reader-thumbnails/60829e236a8927d76455879d89afe965-landscape-960.df6023cb58b9.webp",
+      "feed": "CDG FREAK",
+      "fetchedAt": "2026-12-16T22:02:54.575Z",
+      "summary": null,
+      "tags": [
+        "新作"
+      ]
+    },
+    {
+      "id": "e57102b7d50226dc",
+      "title": "COMME des GARCONS HOMME PLUS × Nike Terminator High \"Navy\"の新品/中古フリマ(通販)｜スニダン - SNKRDUNK",
+      "url": "https://snkrdunk.com/products/FD4159-100",
+      "publishedAt": "2026-12-15T13:29:44.000Z",
+      "publisher": "SNKRDUNK",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/20230331064320-2.webp",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-16T22:03:07.335Z",
+      "summary": null,
+      "tags": [
+        "二次流通"
+      ]
+    },
     {
       "id": "4cabe7def160f420",
       "title": "ウォレット・コム デ ギャルソン“枕のような”ふっくらレザー財布＆ポーチ",
@@ -15,6 +43,18 @@
         "新作"
       ],
       "importance": 2
+    },
+    {
+      "id": "1cf545c8a469b882",
+      "title": "【素人がギャルソン】26AWファーストデリバリーで気になるアイテムを紹介！初心者は「無理ゲー」な理由とは - ライブドアニュース",
+      "url": "https://news.livedoor.com/article/detail/33063398/",
+      "publishedAt": "2026-12-15T04:29:32.000Z",
+      "publisher": "ライブドアニュース",
+      "image": "https://image.news.livedoor.com/newsimage/stf/9/e/9ea93_1845_083740df_f8db15c9.jpg",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-16T22:03:07.335Z",
+      "summary": null,
+      "tags": []
     },
     {
       "id": "62e19274fcf45d9f",
@@ -2968,6 +3008,20 @@
       "tags": []
     },
     {
+      "id": "ec24102ed4ed9f3e",
+      "title": "Rei Kawakubo takes the crown at Comme des Garçons SS27 Womenswear - Dazed",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTm1UNm9ObG1CODQ2WlV3VHNPQTd4b2NEQWlTM3ZERy0yWDZieTZCTHBiTmNrSG5oNUFWWE04aDNFX2JDOGQxNlcxOVdJd0c1MjF4OHRMeHU3V2N0ZThHSjZhUkxCazNHaGZXaDRqX0RNX2NvbU9sNmFsUV8tTlF5QThDSHllU2RWbGpnTXpuU29hLVlrS05qYTkxMzFxLU1jVU9IQ052MHp2alBDMGFjeTBlOXdCU3lJNUpWMzdoX1l3dnFa?oc=5",
+      "publishedAt": "2026-10-04T07:00:00.000Z",
+      "publisher": "Dazed",
+      "image": null,
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-16T22:03:07.752Z",
+      "summary": null,
+      "tags": [
+        "インタビュー"
+      ]
+    },
+    {
       "id": "a986056d92f993a7",
       "title": "Comme des Garçons Fans Reveal Why Fashion Is About More Than Clothes - ELLE",
       "url": "https://www.elle.com/fashion/personal-style/a73969555/comme-des-garcons-superfans/",
@@ -3232,6 +3286,20 @@
       ],
       "importance": 2,
       "cluster": "noir-kei-ninomiya-ss27"
+    },
+    {
+      "id": "b585b683914f1ad9",
+      "title": "COMME des GARCONS HOMME Nylon Twill 3-Pocket Moon Bag \"Black\"の新品/中古服・ブランド古着通販｜スニダン - SNKRDUNK",
+      "url": "https://snkrdunk.com/apparels/911480",
+      "publishedAt": "2026-10-02T07:00:00.000Z",
+      "publisher": "SNKRDUNK",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/009195ac-8dce-45a3-be0c-c5e3a2a862dc.webp",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-16T22:03:07.335Z",
+      "summary": null,
+      "tags": [
+        "二次流通"
+      ]
     },
     {
       "id": "73423ca6824658a7",
@@ -5674,6 +5742,21 @@
       "importance": 3
     },
     {
+      "id": "509b4c519139a530",
+      "title": "Comme des Garcons' Highly Anticipated Air Jordan 11 Has a Release Date - WWD",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjJ2VEdUQWNycWFZdm9CUlZKdk85WjJEX1dEemM1eE9EOWdmOVJoZFU0dmxYRk5uYTQ5bF82QksxR09SMWRfcGhtQnRjYTR0MzZJT0k5ei1DaDhjU0lYaUJYTmc3RzYzcmx5bUlNOEctMExzQW5UWFhqTUk0bElEbXdIY2d0VFlsOVQ0X0x4YjRHTFNYQTN3b1NzOFlBODZC?oc=5",
+      "publishedAt": "2026-08-14T07:00:00.000Z",
+      "publisher": "WWD",
+      "image": null,
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-16T22:03:07.752Z",
+      "summary": null,
+      "tags": [
+        "コラボ",
+        "新作"
+      ]
+    },
+    {
       "id": "e3eb5ab84ce82825",
       "title": "Street Style - 東京 - 築山 和也さん - 2026年08月13日撮影 - fashionsnap.com",
       "url": "https://www.fashionsnap.com/streetstyle/2026-08-13/524501/",
@@ -7533,6 +7616,20 @@
         "二次流通"
       ],
       "importance": 1
+    },
+    {
+      "id": "0904ca664178a0d3",
+      "title": "Ranking The Top 15 Comme Des Garcons Sneaker Collaborations Of All Time - HotNewHipHop",
+      "url": "https://www.hotnewhiphop.com/1002426-comme-des-garcons-sneaker-collaborations-ranked",
+      "publishedAt": "2026-07-19T07:00:00.000Z",
+      "publisher": "HotNewHipHop",
+      "image": "https://www.hotnewhiphop.com/wp-content/uploads/2026/07/GettyImages-1429425060-scaled.jpg",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-16T22:03:07.752Z",
+      "summary": null,
+      "tags": [
+        "コラボ"
+      ]
     },
     {
       "id": "878b95a1b177d823",
