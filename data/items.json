@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:03:02.530Z",
+  "updatedAt": "2026-12-17T22:07:01.021Z",
   "items": [
     {
       "id": "ca95b74abd19cdb3",
@@ -10,10 +10,11 @@
       "image": "https://cdn.snkrdunk.com/used_listing/6880293/aaff657f-8d6f-408e-aefd-8aae0b4328a4.jpeg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-17T22:02:48.815Z",
-      "summary": null,
+      "summary": "コムデギャルソン オムプリュス×ナイキのコラボスニーカー「センス96 SP」ブラックの中古品(28cm、ランクB)がスニーカーダンクに38,000円で出品された。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "e8b6c31119b6b3c1",
@@ -24,10 +25,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/20250312092345-0.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-17T22:02:48.815Z",
-      "summary": null,
+      "summary": "ブラックコムデギャルソン×ナイキのコラボスニーカー「エアフォース1 ロー レトロ」ブラック(2025年4月発売、定価40,700円)の新品・中古がスニーカーダンクに出品されている。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "e57102b7d50226dc",
@@ -153,20 +155,6 @@
         "その他"
       ],
       "importance": 1
-    },
-    {
-      "id": "fca4b13cdeb3dffd",
-      "title": "九州最大規模、コム デ ギャルソン 福岡店が移転リニューアル 限定Tシャツを発売 - Excite エキサイト",
-      "url": "https://www.excite.co.jp/news/article/Fashionsnap551576/image/1/",
-      "publishedAt": "2026-12-12T06:00:00.000Z",
-      "publisher": "Excite エキサイト",
-      "image": null,
-      "feed": "Google News (日本語)",
-      "fetchedAt": "2026-12-17T22:02:48.815Z",
-      "summary": null,
-      "tags": [
-        "新作"
-      ]
     },
     {
       "id": "1ec918136a646e25",
@@ -829,10 +817,11 @@
       "image": "https://cdn.snkrdunk.com/apparel_used_listings/f2f6bf67-4af3-4749-b0ad-e0df5a477fc7/991680.jpeg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-17T22:02:48.815Z",
-      "summary": null,
+      "summary": "シュプリーム×ジュンヤ ワタナベ コムデギャルソン マンのブラッシュトカモセーター、オリーブ色・Mサイズの中古品(ランクB)がスニーカーダンクに出品された。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "d2e86d82a7989229",
@@ -860,10 +849,11 @@
       "image": "https://img.webuomo.jp/article/sns/image/f3/f33d0935-3741-429d-b6ac-02652da42e9b-1200x630.jpg",
       "feed": "WEB UOMO (Google News経由)",
       "fetchedAt": "2026-12-17T22:02:48.291Z",
-      "summary": null,
+      "summary": "UOMOが、1994年製「ヌプシ」をベースにしたeYe ジュンヤ ワタナベ マン×ザ・ノース・フェイス(コム デ ギャルソン)のダウンジャケット(19万8000円)を冬のおすすめ1着として紹介した。",
       "tags": [
         "コラボ"
-      ]
+      ],
+      "importance": 2
     },
     {
       "id": "58038497c47ef2d8",
@@ -1699,20 +1689,6 @@
       "cluster": "cdg-newbalance-1890a"
     },
     {
-      "id": "78a5579ad6f077e9",
-      "title": "【プレイ・コム デ ギャルソン】が新作Tシャツを発売！ 人気のドット柄と迷彩柄のハートマークが目を引くデザイン - SPUR（シュプール）",
-      "url": "https://spur.hpplus.jp/fashion/news/2026-11-03-mzKz0A/",
-      "publishedAt": "2026-11-04T08:00:00.000Z",
-      "publisher": "SPUR（シュプール）",
-      "image": "https://img-spur.hpplus.jp/image/7f/7fa7f0ef-e200-4eb5-9383-98c1228578fd-1200x630.jpg",
-      "feed": "Google News (日本語)",
-      "fetchedAt": "2026-12-17T22:02:48.815Z",
-      "summary": null,
-      "tags": [
-        "新作"
-      ]
-    },
-    {
       "id": "2f8c5d90ebe2cd99",
       "title": "「PLAY COMME des GARÇONS（プレイ・コム デ ギャルソン）」の新作Tシャツは、人気のドット・迷彩柄の新デザインなど計12種！ - MEN'S NON-NO WEB",
       "url": "https://www.mensnonno.jp/fashion/new-topics/814774/",
@@ -1833,10 +1809,11 @@
       "image": "https://cdn.snkrdunk.com/apparel_used_listings/1888561c-178f-4946-8aad-5f47d90fe1f1/7503476.jpeg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-17T22:02:48.815Z",
-      "summary": null,
+      "summary": "コムデギャルソンのMA-1ジャケット「アルファ バイアス MA-1」ブラック・Mサイズの中古品(ランクB)がスニーカーダンクに出品された。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "efdd7b41deca144d",
