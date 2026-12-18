@@ -1,18 +1,16 @@
-# CDG Watch 日次ダイジェスト 2026-12-18
+# CDG Watch 日次ダイジェスト 2026-12-19
 
-collect.jsで新規7件収集。`summary: null` の7件を要約枠で処理(2件は重複記事と判明し削除、5件を要約)。
+collect.jsで新規3件収集。`summary: null` の3件すべてを要約枠で処理(重複・無関係記事はなし、3件とも要約)。
 
 ## 今日の要点
 
-- [eYe ジュンヤ ワタナベ マン×ザ・ノース・フェイス(コム デ ギャルソン)ダウンジャケット紹介](https://www.webuomo.jp/uomolist/down200-2026aw/qbPeIA/) — UOMOが、1994年製「ヌプシ」をベースにしたダウン(19万8000円)を冬のおすすめ1着として紹介(importance=2)。
-- [コムデギャルソン オムプリュス×ナイキ「センス96 SP」ブラック リセール](https://snkrdunk.com/products/HV1944-001/used/54907250) — スニーカーダンクに28cm・中古(ランクB)が38,000円で出品(importance=1)。
-- [ブラックコムデギャルソン×ナイキ「エアフォース1 ロー レトロ」ブラック リセール](https://snkrdunk.com/products/IB9949-001) — 2025年4月発売・定価40,700円のコラボスニーカーの新品・中古がスニーカーダンクに出品中(importance=1)。
-- ⚠古 [コムデギャルソン「アルファ バイアス MA-1」ブラック リセール](https://snkrdunk.com/apparels/26692/used/52380813) — Mサイズ・中古(ランクB)がスニーカーダンクに出品(importance=1)。
+- ⚠古 [コム デ ギャルソン CDG×ステューシー「8485 Zip Hoodie」(グレー) リセール](https://snkrdunk.com/apparels/938023) — スニーカーダンクで新品出品を確認。定価3万3880円に対し最安値は4万7000円前後から(importance=1)。
+- ⚠古 [福岡・岩田屋本店「THE BEATLES COMME des GARÇONS」「PLAY COMME des GARÇONS」ポップアップ](https://www.fukuoka-navi.jp/413465) — 10月7日から開催された先行グラフィックTシャツ・青山店限定バッグ等のポップアップ(開催済みイベント、PR記事)(importance=1)。
+- ⚠古 [コム デ ギャルソン オムプリュス×ナイキ エアジョーダン11「ブラック」 リセール](https://snkrdunk.com/products/IV7639-001) — スニーカーダンクで新品・中古出品を確認。定価5万3000円に対し新品最安値は6万円前後、中古は4万9500円から(importance=1)。
 
 ## 削除・重複
 
-- [九州最大規模、コム デ ギャルソン福岡店が移転リニューアル(Excite/FASHIONSNAP転載)](https://www.excite.co.jp/news/article/Fashionsnap551576/image/1/) — CDG FREAK記事(2026-12-12付、公開が古い)・FASHION PRESS記事(2026-12-14付)で既に要約採用済みの移転リニューアルの重複のため削除。`excluded-log.md` に登録済み。
-- [プレイ・コム デ ギャルソン新作ハートTシャツ(ドット・迷彩柄、SPUR)](https://spur.hpplus.jp/fashion/news/2026-11-03-mzKz0A/) — FASHIONSNAP・FASHION PRESS(いずれも2026-11-03付、公開が古い)で既に要約採用済みの11/7発売新作Tシャツの重複のため削除。`excluded-log.md` に登録済み。
+- 本日該当なし。
 
 ## 要約取得不可
 
@@ -20,11 +18,13 @@ collect.jsで新規7件収集。`summary: null` の7件を要約枠で処理(2�
 
 ## リリースカレンダー・重要度・cluster
 
-- productDrops: 本日要約した5件に新規の未来発売日なし(追加なし)。
-- storeLaunches: 本日はJST金曜のため対象外(月曜のみ実施)。
-- importance: UOMOダウンジャケット紹介記事のみ2(複数ブランドコラボの編集部おすすめ特集)、残り4件(リセール出品情報)はいずれも1。
-- cluster: 新規cluster付与なし(いずれも単発のリセール出品・特集記事で、同一イベントを指す既存clusterなし)。
+- productDrops: 本日要約した3件に新規の未来発売日なし(リセール出品2件・開催済みポップアップ1件のため追加なし)。
+- storeLaunches: 本日はJST土曜のため対象外(月曜のみ実施)。
+- importance: 3件とも1(リセール出品情報、および開催済みの過去ポップアップ紹介のPR記事)。
+- cluster: リセール2件は既存clusterを再利用(`cdg-stussy-20261204`、`cdg-hommeplus-airjordan11`)。ポップアップ記事は新規cluster `cdg-beatles-iwataya-popup` を付与し、同一イベントを既に要約済みだった既存2件(CDG FREAK・FASHION PRESS、いずれもcluster未設定だった)にも遡って同clusterを付与し紐付けた。
 
 ## directive
 
-`directive`ラベルのopen Issueは1件(#44、SNS 2段階クエリ方式)。SNS.mdへの対応は完了済みで、残りは監督(snow)の方針判断待ちの継続観察状態(2026-11-19付コメント以降、状況変化がない限り日次コメントは控える方針)。本日も状況変化なし。
+`directive`ラベルのopen Issueは2件。
+- #44(SNS 2段階クエリ方式): SNS.mdへの反映は完了済みで、改善傾向の確認は監督(snow)が数日分のデータで判断する継続観察状態。本日の日次エージェント側での追加対応なし。
+- #49(SNS下書きの新着件数記載・新規要約項目の検討漏れ、2026-12-18分): 対応主体はSNS運用エージェント(SNS.md、post-draft.md生成フロー)であり、本日の日次エージェント(collect/要約/ダイジェスト)の作業範囲外と判断。本日の新着3件・要約3件という実数は本ダイジェスト冒頭に明記した。

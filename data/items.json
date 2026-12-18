@@ -1388,10 +1388,13 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/2cc499cb-147e-4e79-bed3-7d90da54de95.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-18T22:02:34.826Z",
-      "summary": null,
+      "summary": "スニーカーダンクで、コム デ ギャルソン CDG×ステューシーのコラボジップパーカー「8485 Zip Hoodie」(グレー)の新品出品が確認できる。定価3万3880円に対し、最安値は4万7000円前後から。",
       "tags": [
-        "二次流通"
-      ]
+        "二次流通",
+        "コラボ"
+      ],
+      "cluster": "cdg-stussy-20261204",
+      "importance": 1
     },
     {
       "id": "17f747352e1d6330",
@@ -2885,7 +2888,8 @@
         "コラボ",
         "店舗"
       ],
-      "importance": 2
+      "importance": 2,
+      "cluster": "cdg-beatles-iwataya-popup"
     },
     {
       "id": "9e386c55efd41ddd",
@@ -3361,10 +3365,13 @@
       "image": "https://www.fukuoka-navi.jp/wp-content/uploads/2026/09/BEATLES_E-DM-FIX_R-1.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-18T22:02:34.826Z",
-      "summary": null,
+      "summary": "福岡・岩田屋本店で10月7日から、THE BEATLES COMME des GARÇONSの先行グラフィックTシャツや青山店限定バッグ、PLAY COMME des GARÇONSの商品を扱うポップアップが同時開催された。",
       "tags": [
-        "店舗"
-      ]
+        "店舗",
+        "コラボ"
+      ],
+      "cluster": "cdg-beatles-iwataya-popup",
+      "importance": 1
     },
     {
       "id": "b585b683914f1ad9",
@@ -3413,7 +3420,8 @@
         "コラボ",
         "店舗"
       ],
-      "importance": 2
+      "importance": 2,
+      "cluster": "cdg-beatles-iwataya-popup"
     },
     {
       "id": "1fdf12f04baf96a9",
@@ -8804,10 +8812,12 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/ae6ce7be-7fb8-42d3-bd11-62219505f748.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-18T22:02:34.826Z",
-      "summary": null,
+      "summary": "スニーカーダンクで、コム デ ギャルソン オムプリュス×ナイキ エアジョーダン11「ブラック」の新品・中古出品が確認できる。定価5万3000円に対し、新品最安値は6万円前後、中古は4万9500円から。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "cluster": "cdg-hommeplus-airjordan11",
+      "importance": 1
     },
     {
       "id": "50fa10a5b233df70",
