@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-18T22:02:46.965Z",
+  "updatedAt": "2026-12-19T22:03:28.630Z",
   "items": [
+    {
+      "id": "5c43dc13451a6050",
+      "title": "eYe ジュンヤワタナベマン × THE NORTH FACE「&apos;94 NUPTSE」12月18日(金)発売｜3型",
+      "url": "https://cdg-freak.com/news/eye-junya-watanabe-man-tnf-94-nuptse-2026/",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "publisher": null,
+      "image": "https://media.cdg-freak.com/reader-thumbnails/a8ed2d6191a8f8be2b30403244e4f8bd-landscape-960.b1f8a3293f32.webp",
+      "feed": "CDG FREAK",
+      "fetchedAt": "2026-12-19T22:03:09.329Z",
+      "summary": null,
+      "tags": [
+        "コラボ",
+        "新作"
+      ]
+    },
+    {
+      "id": "0095ad384eaa3999",
+      "title": "eYe ジュンヤワタナベマン × UNION、ボンバージャケット12月18日(金)発売｜110,000円",
+      "url": "https://cdg-freak.com/news/eye-junya-watanabe-man-union-bomber-2026/",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "publisher": null,
+      "image": "https://media.cdg-freak.com/reader-thumbnails/286b74271bdd21e2f7a51097935167a7-landscape-960.9606de5ee0c1.webp",
+      "feed": "CDG FREAK",
+      "fetchedAt": "2026-12-19T22:03:09.330Z",
+      "summary": null,
+      "tags": [
+        "コラボ",
+        "新作"
+      ]
+    },
     {
       "id": "ca95b74abd19cdb3",
       "title": "コムデギャルソン オムプリュス × ナイキ センス96 SP \"ブラック\" - SNKRDUNK",
@@ -353,6 +383,20 @@
       ],
       "importance": 2,
       "cluster": "cdg-wallet-parfums-extrasmall-2026"
+    },
+    {
+      "id": "5f3e9776ae474515",
+      "title": "COMME des GARCONS CDG x Stussy Stripes Tee \"White\"の新品/中古服・ブランド古着通販｜スニダン - SNKRDUNK",
+      "url": "https://snkrdunk.com/apparels/959604",
+      "publishedAt": "2026-12-04T02:14:39.000Z",
+      "publisher": "SNKRDUNK",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/25c44749-d7ed-42ef-94e9-90c2bcec70be.webp",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-19T22:03:19.936Z",
+      "summary": null,
+      "tags": [
+        "二次流通"
+      ]
     },
     {
       "id": "c79616feb0d88a2c",
@@ -2278,6 +2322,20 @@
         "その他"
       ],
       "importance": 1
+    },
+    {
+      "id": "46f29d94a85bc3b1",
+      "title": "特別配信★世界各地で展開されてきたコム デ ギャルソンの「ゲリラストア」が、10月27日（火）、福岡・薬院に登場！ - ふくおかナビ",
+      "url": "https://www.fukuoka-navi.jp/417890",
+      "publishedAt": "2026-10-23T07:00:00.000Z",
+      "publisher": "ふくおかナビ",
+      "image": "https://www.fukuoka-navi.jp/wp-content/uploads/2026/10/55f28e117e0d6d11a7fc21b301e7e809-2.jpg",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-19T22:03:19.936Z",
+      "summary": null,
+      "tags": [
+        "新作"
+      ]
     },
     {
       "id": "fecec22cee674bd1",
