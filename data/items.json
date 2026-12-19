@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:03:28.630Z",
+  "updatedAt": "2026-12-19T22:04:54.786Z",
   "items": [
     {
       "id": "5c43dc13451a6050",
@@ -10,11 +10,12 @@
       "image": "https://media.cdg-freak.com/reader-thumbnails/a8ed2d6191a8f8be2b30403244e4f8bd-landscape-960.b1f8a3293f32.webp",
       "feed": "CDG FREAK",
       "fetchedAt": "2026-12-19T22:03:09.329Z",
-      "summary": null,
+      "summary": "eYeジュンヤワタナベマンとザ・ノースフェイスが1994年の「'94 NUPTSE」をベースにコラボ。12月18日に黒一色のジャケット・ベスト・ブーツの3型が発売され、ロゴ刺繍までブラックで統一された仕様。",
       "tags": [
         "コラボ",
         "新作"
-      ]
+      ],
+      "importance": 2
     },
     {
       "id": "0095ad384eaa3999",
@@ -25,11 +26,12 @@
       "image": "https://media.cdg-freak.com/reader-thumbnails/286b74271bdd21e2f7a51097935167a7-landscape-960.9606de5ee0c1.webp",
       "feed": "CDG FREAK",
       "fetchedAt": "2026-12-19T22:03:09.330Z",
-      "summary": null,
+      "summary": "eYeジュンヤワタナベマンとセレクトショップUNIONがコラボしたリバーシブルボンバージャケットが12月18日に発売。表はブラック×ブルーロゴ刺繍、裏はオレンジの配色で、価格は110,000円。UNION東京・大阪店とオンラインで扱う。",
       "tags": [
         "コラボ",
         "新作"
-      ]
+      ],
+      "importance": 2
     },
     {
       "id": "ca95b74abd19cdb3",
@@ -393,10 +395,12 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/25c44749-d7ed-42ef-94e9-90c2bcec70be.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-19T22:03:19.936Z",
-      "summary": null,
+      "summary": "CDG(コムデギャルソン)とステューシーのコラボストライプTシャツが、フリマアプリ「スニーカーダンク」で新品出品されている。定価12,100円に対し、相場は13,500円前後からとなっている。",
       "tags": [
-        "二次流通"
-      ]
+        "二次流通",
+        "コラボ"
+      ],
+      "importance": 1
     },
     {
       "id": "c79616feb0d88a2c",
@@ -2332,10 +2336,11 @@
       "image": "https://www.fukuoka-navi.jp/wp-content/uploads/2026/10/55f28e117e0d6d11a7fc21b301e7e809-2.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-19T22:03:19.936Z",
-      "summary": null,
+      "summary": "福岡市中央区・薬院にコムデギャルソンの期間限定「ゲリラストア」が10月27日〜12月6日に出店(PR記事)。1階で直営16ブランド、2階でアーカイブ品を特別価格で販売し、12月には博多駅近くに九州最大の旗艦店を開業予定とも紹介された。",
       "tags": [
-        "新作"
-      ]
+        "店舗"
+      ],
+      "importance": 1
     },
     {
       "id": "fecec22cee674bd1",
