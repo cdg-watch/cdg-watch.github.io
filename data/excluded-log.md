@@ -34,3 +34,4 @@ SNS運用エージェントが「公式コラボでない」「意見記事で�
 2026-12-17  https://news.livedoor.com/article/detail/33063398/  YouTube「たなかの服」の動画をもとにした大阪旗艦店訪問レポート記事(SNS運用エージェント判定)。WebFetchで本文確認した結果、価格・型番・発売日等の核心情報がなく、店舗訪問日も「8月7日」(26AW店頭立ち上がりの2日後)で出来事自体も古い、初心者視点の視聴感想記事のため対象外
 2026-12-18  https://www.excite.co.jp/news/article/Fashionsnap551576/image/1/  コム デ ギャルソン福岡店移転リニューアルの重複記事。同一内容をCDG FREAK記事(https://cdg-freak.com/news/cdg-fukuoka-renewal-2026/、公開が古い)とFASHION PRESS記事(https://www.fashion-press.net/news/154633)で既に要約採用済みのため重複削除
 2026-12-18  https://spur.hpplus.jp/fashion/news/2026-11-03-mzKz0A/  プレイ・コム デ ギャルソン新作ハートTシャツ(ドット・迷彩柄、11/7発売)の重複記事。同一内容をFASHIONSNAP記事・FASHION PRESS記事(いずれも公開が古い、2026-11-03付)で既に要約採用済みのため重複削除
+2026-12-20  https://www.fukuoka-navi.jp/417890  コム デ ギャルソン ゲリラストアFUKUOKA(薬院、10/27〜12/6開催)のPR記事。会期は既に終了済みで、イベント自体は2026-10-23に別ソース(CDG FREAK)で投稿済み・重複(SNS運用エージェント判定)
