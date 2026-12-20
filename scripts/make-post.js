@@ -169,8 +169,12 @@ function main() {
   }
 
   const top = blocks[0];
+  // digestの箇条書き本文末尾に付く「(importance=N)」はダイジェスト内部向けの注記で
+  // 投稿文には不要なため、本文として使う前に取り除く(2026-12-21 観測: digest側の
+  // 書式変更でこの注記が箇条書き本文に混入し、叩き台にそのまま漏れ出ていた)。
+  const bodyClean = top.body.replace(/\s*\(importance=\d+\)\s*/, "");
   // 本文は文字数を抑える(URL・タグ・改行の余白を残す)
-  const lead = top.body.length > 90 ? top.body.slice(0, 88) + "…" : top.body;
+  const lead = bodyClean.length > 90 ? bodyClean.slice(0, 88) + "…" : bodyClean;
   // 単体投稿は記事の直リンク(読者は一次情報に直行でき、記事のOGカードが画像として出る)
   const single = `【CDG】${top.title}\n${lead}\n▼記事\n${top.url}\n${TAGS}`;
 
