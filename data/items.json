@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:03:31.360Z",
+  "updatedAt": "2026-12-20T22:05:04.643Z",
   "items": [
     {
       "id": "d112db75c3a096aa",
@@ -10,10 +10,12 @@
       "image": "https://media.cdg-freak.com/reader-thumbnails/2c7e58ef4ed8e8188940fa8ffcd5e9fa-landscape-960.e8272450be8e.webp",
       "feed": "CDG FREAK",
       "fetchedAt": "2026-12-20T22:03:15.366Z",
-      "summary": null,
+      "summary": "DOVER STREET MARKET発のブランド「ディーエスエムケイニノミヤ」が2027-28年秋冬パリ・メンズ・コレクションに初参加。ショーは2027年1月20日(水)18時30分(パリ時間、暫定)に開催予定。",
       "tags": [
         "ショー/コレクション"
-      ]
+      ],
+      "importance": 2,
+      "cluster": "dsm-kei-ninomiya-aw2728"
     },
     {
       "id": "5c43dc13451a6050",
@@ -56,10 +58,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/bfb6bf48-b10c-45d1-a4a6-b5b010ee7480.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-20T22:03:25.788Z",
-      "summary": null,
+      "summary": "SNKRDUNKにプレイコムデギャルソンの半袖Tシャツ(品番AX-T242-051、ホワイト)の新品出品ページ。中古の出品はなし。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "ca95b74abd19cdb3",
