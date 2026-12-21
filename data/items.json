@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:02:34.882Z",
+  "updatedAt": "2026-12-21T22:05:41.968Z",
   "items": [
     {
       "id": "35a369544386348d",
@@ -10,10 +10,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/CDGSH-0295.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-21T22:02:27.376Z",
-      "summary": null,
+      "summary": "SNKRDUNKにコムデギャルソンシャツのポロシャツ「FR-T521」(ブラック)の二次流通ページが掲載されたが、本稿時点で新品・中古とも出品はなくサイズS〜XLはすべて出品待ちの状態。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "a99c43bda2b0d830",
@@ -24,10 +25,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/a5c68558-ed80-4675-b1bf-72fb7e1f0b0d.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-21T22:02:27.376Z",
-      "summary": null,
+      "summary": "SNKRDUNKでプレイコムデギャルソンのドット柄長袖Tシャツ「AX-T166-051」(2024年9月発売)が新品75件出品されており、価格は定価11,330円を上回る12,777円〜で取引されている。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "55b83bb362644296",
@@ -38,10 +40,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/CDGSH-0048-1.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-21T22:02:27.376Z",
-      "summary": null,
+      "summary": "SNKRDUNKにコムデギャルソンシャツとラコステのコラボTシャツ「FL-T014」(23FW・グレー)の二次流通ページが掲載されたが、現時点で新品・中古とも出品はない。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "0a38063afad16dcc",
@@ -52,10 +55,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/DSM-0284.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-21T22:02:27.376Z",
-      "summary": null,
+      "summary": "SNKRDUNKにコムデギャルソンのウィメンズウールパンツ「GO-P005」(ブラック)の二次流通ページが掲載されたが、現時点で新品・中古とも出品はない。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "d112db75c3a096aa",
@@ -204,10 +208,11 @@
       "image": "https://cdn.snkrdunk.com/apparel_used_listings/52648588-cf3e-4f25-a320-2a8f6d799f8f/7539910.jpeg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-21T22:02:27.376Z",
-      "summary": null,
+      "summary": "SNKRDUNKにシュプリームとジュンヤワタナベ コムデギャルソン マンのゴアテックスデニムパーカ(インディゴ・サイズM)の中古出品があり、価格63,000円・状態はB(目立った傷や汚れなし)。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "62e19274fcf45d9f",
@@ -10448,8 +10453,11 @@
       "image": "https://senken.co.jp/production/uploads/file_content/file/432540/thumb_cbgb.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-21T22:02:27.376Z",
-      "summary": null,
-      "tags": []
+      "summary": "繊研新聞によると、コムデギャルソンが第48回繊研賞を受賞し、クリエイションとビジネスを両立する独自の手法が評価された。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 2
     },
     {
       "id": "6dbfabb65916ae46",
