@@ -1,13 +1,13 @@
-# CDG Watch 日次ダイジェスト 2026-12-22
+# CDG Watch 日次ダイジェスト 2026-12-23
 
-collect.jsで新規6件収集。`summary: null` の6件すべてを要約枠で処理(重複・無関係記事はなし、6件とも要約)。
+collect.jsで新規4件収集。`summary: null` の4件すべてを要約枠で処理(重複・無関係記事はなし、4件とも要約)。
 
 ## 今日の要点
 
-- [⚠古 「第48回繊研賞」をコムデギャルソンが受賞](https://senken.co.jp/posts/senken-award-260601) — 繊研新聞報道。クリエイションとビジネスを両立する独自の手法が評価された(importance=2)。
-- [PLAY COMME des GARCONS ドット柄長袖Tシャツ "AX-T166-051"](https://snkrdunk.com/apparels/384502) — SNKRDUNKで新品75件出品、定価11,330円を上回る12,777円〜で取引(importance=1)。
-- [コムデギャルソンシャツ x ラコステ Tシャツ "FL-T014"(23FW・グレー)](https://snkrdunk.com/apparels/971528) — SNKRDUNKに二次流通ページが掲載されたが現時点で出品はなし(importance=1)。
-- [⚠古 シュプリーム x ジュンヤ ワタナベ コムデギャルソン マン ゴアテックスデニムパーカ(インディゴ)](https://snkrdunk.com/apparels/33723/used/54736686) — SNKRDUNKに中古出品、価格63,000円・状態B(importance=1)。
+- [PLAY COMME des GARCONS ウィメンズポロシャツ "ホワイト"](https://snkrdunk.com/apparels/972138) — SNKRDUNKに二次流通ページが掲載されたが、新品・中古とも出品ゼロでS/M/Lすべて出品待ち(importance=1)。
+- [コム デ ギャルソン・シャツの着こなし術](https://news.yahoo.co.jp/articles/ff70108b0ffcaa93332306071863a0ffd919dfb6/images/005) — OCEANS、大人世代4人の着こなし例を紹介(importance=1)。
+- [⚠古 初冬のパタゴニアンスナップ5選](https://oceans.tokyo.jp/article/detail/56002?e=56133&n=5) — OCEANS、着用者の一人がコム デ ギャルソン オムのコートとシャツを合わせたスタイルを紹介(importance=1)。
+- [⚠古 コムデギャルソン オムプリュス×ナイキ センス96 SP "スピリットピンク"](https://snkrdunk.com/products/IF7038-600/used/46478357) — SNKRDUNKに中古出品(24cm・状態A+)、23,000円(importance=1)。
 
 ## 削除・重複
 
@@ -19,11 +19,11 @@ collect.jsで新規6件収集。`summary: null` の6件すべてを要約枠で�
 
 ## リリースカレンダー・重要度・cluster
 
-- productDrops: 6件とも発売日・入荷日の明記なし(リセール出品ページ・受賞記事のみ)のため追加なし。
-- storeLaunches: 本日(JST)は火曜のため対象外。
-- importance: 繊研賞受賞記事は2(ただし初出から約7ヶ月経過の古い記事、Google Newsフィード経由で本日「新着」計上)、SNKRDUNKリセール出品5件はいずれも1。
-- cluster: いずれも単発のリセール出品・単独記事のため新規cluster付与なし。
+- productDrops: 4件とも発売日・入荷日の明記なし(リセール出品ページ・スタイリング記事のみ)のため追加なし。
+- storeLaunches: 本日(JST)は水曜のため対象外。
+- importance: 4件とも小ネタ(在庫ゼロの二次流通ページ、スタイリング記事内の一部言及、単発中古出品)のためいずれも1。
+- cluster: ナイキ センス96 SP中古出品に新規cluster `cdg-nike-sense96` を付与(既存clusterに該当なし、過去の同モデル関連2件は未付与のまま)。パタゴニアンスナップ記事は本文閲覧の結果、Google Newsの中継URLから実記事URL(oceans.tokyo.jp)に差し替え、og画像も追加。
 
 ## directive
 
-`directive`ラベルのopen Issueは#44のみ。SNS.mdへの2段階クエリ方式明記(完了条件1・2)は既に反映済みで、残る論点(ヒット0件が続く構造的制約への対処)は監督権限を超える運用方針判断として2026-11-19付で継続観察・日次コメント停止とされている。進展がないため本日も対応なし(本日の日次エージェントの作業範囲外でもある)。
+`directive`ラベルのopen Issueは#44のみ。SNS.mdへの2段階クエリ方式明記(完了条件1)は既に反映済み。効果測定(完了条件3)はSNS運用エージェント側のpost-draft.md蓄積データを監督が数日分見て判断する性質のもので、本日の収集・要約エージェントの作業範囲外のため対応なし。

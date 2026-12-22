@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:03:19.767Z",
+  "updatedAt": "2026-12-22T22:05:24.193Z",
   "items": [
     {
       "id": "35a369544386348d",
@@ -25,10 +25,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/57047bdd-4364-4bec-9065-dd95182338af.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-22T22:03:11.930Z",
-      "summary": null,
+      "summary": "SNKRDUNKにPLAY COMME des GARCONSのウィメンズポロシャツ(ホワイト)の二次流通ページが掲載されたが、本稿時点で新品・中古とも出品はなく、S/M/Lサイズは全て出品待ちの状態。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "a99c43bda2b0d830",
@@ -84,8 +85,11 @@
       "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ48UwVOvpoIRJVXpTOH8rxl-o4TVUbwMGXL801Fw9YVhv-ydhL6TtD9YxMGZolPdLaG3NTkNH-uFWs2otG7btr08UoWNxn2NUxGagX9oM0aukMc3oiInhmKCtialPsfu4AWt6hVX5at2e4j1IjGzv9XI=",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-22T22:03:11.930Z",
-      "summary": null,
-      "tags": []
+      "summary": "OCEANSが大人世代4人のコム デ ギャルソン・シャツの着こなし例を紹介する記事で、ストライプ柄やサックスブルーのシャツをコートやデニム、ワークスタイルに差し色として合わせる手法を取り上げている。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "d112db75c3a096aa",
@@ -490,14 +494,17 @@
     {
       "id": "8eb58c406a4d8d8a",
       "title": "初冬のパタゴニアンスナップ5選！洒落者たちの愛用品は、フリース、ジャケット、バッグetc. (OCEANS) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2tBdjBjZVJnenZQSXZPQ0pMcENTU2JLanMtSWdxUGt2TXpUcUFsVHY2aEZtbWg4UnlrenE3YmlHUlVYenNHenFZaEJxMmZ3U3hxVlMwZGlNNWZ6RG5maGN1Si1RZ1JXUmRzQUI1U0FqaGNkY0N4akpGVThDWmV1b0dLWUlzcVF5alhVazF3?oc=5",
+      "url": "https://oceans.tokyo.jp/article/detail/56002?e=56133&n=5",
       "publishedAt": "2026-12-08T09:29:23.000Z",
       "publisher": "Yahoo!ニュース",
-      "image": null,
+      "image": "https://images.oceans.tokyo.jp/media/article/56002/images/editor/d03e9201063f521edd788ffa57b2c6102cb6833c.jpg?w=850",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-22T22:03:11.931Z",
-      "summary": null,
-      "tags": []
+      "summary": "OCEANSの「初冬のパタゴニアンスナップ5選」で、着用者の一人・小田圭さんがコム デ ギャルソン オムのコートとコム デ ギャルソン・シャツ、コム デ ギャルソン オム ドゥのパンツを合わせ、パタゴニアのバッグでスポーティーに外した着こなしを紹介している。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "ac4d8483796ccf91",
@@ -10431,10 +10438,12 @@
       "image": "https://cdn.snkrdunk.com/used_listing/558043/bdcbd4b1-461f-4f71-96ff-613830142531.jpeg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-22T22:03:11.931Z",
-      "summary": null,
+      "summary": "SNKRDUNKにコムデギャルソン オムプリュス×ナイキ センス96 SP「スピリットピンク」(品番IF7038-600)の中古出品(24cm・状態A+、箱にやや汚れあり)が¥23,000で掲載された。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1,
+      "cluster": "cdg-nike-sense96"
     },
     {
       "id": "5fa01f725640f408",
