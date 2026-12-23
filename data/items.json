@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:03:17.714Z",
+  "updatedAt": "2026-12-23T22:04:21.000Z",
   "items": [
     {
       "id": "5c38be5efae42da9",
@@ -10,10 +10,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/73d596a2-8dc2-45d9-bd80-f939e7d80834.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-23T22:03:11.410Z",
-      "summary": null,
+      "summary": "コムデギャルソンCDGの「コーチジャケット ブラック」(定価16,500円、2025年7月発売)がスニーカーダンクに新品37件出品されており、サイズ別に19,499円〜99,999円の価格帯で取引されている。中古の出品は現時点で0件。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "35a369544386348d",
@@ -716,10 +717,11 @@
       "image": "https://cdn.snkrdunk.com/apparel_used_listings/c9674f65-dc92-437d-910f-05869bb79e87/7816749.jpeg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-23T22:03:11.410Z",
-      "summary": null,
+      "summary": "コムデギャルソン コムコムの2017年製中綿ダウンベスト(型番RT-B017、ネイビー、XSサイズ)がスニーカーダンクの中古品として出品された。状態ランクA(未使用に近い)で価格は36,190円、真贋鑑定付き。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "7d5fb4e6c2a0f133",
