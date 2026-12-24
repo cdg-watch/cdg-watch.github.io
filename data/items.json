@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:02:46.916Z",
+  "updatedAt": "2026-12-24T22:03:51.224Z",
   "items": [
     {
       "id": "5c38be5efae42da9",
@@ -25,10 +25,11 @@
       "image": "https://img-spur.hpplus.jp/image/fd/fd874a34-4ed5-4d8d-bb16-ae33d22a8761-1200x630.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-24T22:02:37.022Z",
-      "summary": null,
+      "summary": "ウォレット コム デ ギャルソンがラムスキン製の新作財布「ピロー ウォレット」を発表。ふっくらとした立体フォルムが特徴で、L字型・二つ折り型のウォレットとZIPポーチ計4型をブラック・ブラウン展開で取り扱い店にて販売する。",
       "tags": [
         "新作"
-      ]
+      ],
+      "importance": 2
     },
     {
       "id": "35a369544386348d",
@@ -114,10 +115,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/671ba88a-faef-4b67-af21-b900b526896b.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-24T22:02:37.022Z",
-      "summary": null,
+      "summary": "コム デ ギャルソン25AWのウィメンズジャケット「ブラック」(品番GP-J002)が二次流通サイト「スニダン」に出品待ち登録されており、現時点では新品・中古とも在庫なし。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "a374732494775f96",

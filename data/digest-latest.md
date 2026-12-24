@@ -1,11 +1,11 @@
-# CDG Watch 日次ダイジェスト 2026-12-24
+# CDG Watch 日次ダイジェスト 2026-12-25
 
 collect.jsで新規2件収集。`summary: null` の2件すべてを要約枠で処理(重複・無関係記事はなし、2件とも要約)。
 
 ## 今日の要点
 
-- [CDG コーチジャケット "ブラック"](https://snkrdunk.com/apparels/578198) — SNKRDUNKに新品37件出品(19,499円〜)、中古出品は0件(二次流通・importance=1)。
-- [⚠古 コムコム 中綿ダウンベスト RT-B017](https://snkrdunk.com/apparel-free-used-items/53919648) — SNKRDUNKに2017年製ネイビー・XSの中古品出品、状態A、36,190円(二次流通・importance=1)。
+- [ウォレット コム デ ギャルソン「ピロー ウォレット」](https://spur.hpplus.jp/fashion/news/2026-12-22-gnH8rw/) — ラムスキン製の新作財布、ふっくらした立体フォルムが特徴。L字型・二つ折り型ウォレットとZIPポーチ計4型をブラック/ブラウン展開(新作・importance=2)。発売日・価格はschedule.jsonに既存登録済み(12/19発売)。
+- [CDGウィメンズジャケット「ブラック」(25AW/GP-J002)](https://snkrdunk.com/apparels/971439) — 二次流通サイト「スニダン」に出品待ち登録、現時点で新品・中古とも在庫なし(二次流通・importance=1)。
 
 ## 削除・重複
 
@@ -17,9 +17,9 @@ collect.jsで新規2件収集。`summary: null` の2件すべてを要約枠で�
 
 ## リリースカレンダー・重要度・cluster
 
-- productDrops: 2件とも二次流通(リセール)出品ページで発売日・入荷日の明記なしのため追加なし。
-- storeLaunches: 本日(JST)は木曜のため対象外。
-- importance: 2件とも単発の二次流通出品(在庫情報のみ)のためいずれも1。
+- productDrops: ピロー ウォレットの発売日(12/19)は既にschedule.jsonに登録済みのため追加なし。SNKRDUNK出品ページは発売日明記なしのため追加なし。
+- storeLaunches: 本日(JST)は金曜のため対象外。
+- importance: 新作発表は2、単発の二次流通出品(在庫情報のみ)は1。
 - cluster: 2件は別商品・別イベントのため新規cluster付与なし。
 
 ## directive
