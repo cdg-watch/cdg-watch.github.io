@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:03:09.059Z",
+  "updatedAt": "2026-12-25T22:04:44.479Z",
   "items": [
     {
       "id": "5c38be5efae42da9",
@@ -70,10 +70,11 @@
       "image": "https://cdn.snkrdunk.com/apparel_used_listings/e01719fa-f93f-4e80-91b1-1f2dd6d5a5e7/7814877.jpeg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-25T22:03:01.049Z",
-      "summary": null,
+      "summary": "SNKRDUNKにコムデギャルソンシャツの2025年春夏チェック柄ボタンダウンシャツ(ダークグリーン×ホワイト、XLサイズ)の中古が状態A(未使用に近い)・30,910円で出品された。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "a99c43bda2b0d830",
@@ -12703,10 +12704,11 @@
       "image": "https://cdn.snkrdunk.com/used_listing/235786/6fdec56c-ebbb-44c8-9867-e6d43eb7cc1a.jpeg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-25T22:03:01.050Z",
-      "summary": null,
+      "summary": "SNKRDUNKにナイキ×コムデギャルソンのウィメンズダンク ロー「ブラック/ブラック」(CZ2675-001、28.5cm)の中古が状態A・25,500円で出品された。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "6646edb8e43c449b",
