@@ -35,3 +35,4 @@ SNS運用エージェントが「公式コラボでない」「意見記事で�
 2026-12-18  https://www.excite.co.jp/news/article/Fashionsnap551576/image/1/  コム デ ギャルソン福岡店移転リニューアルの重複記事。同一内容をCDG FREAK記事(https://cdg-freak.com/news/cdg-fukuoka-renewal-2026/、公開が古い)とFASHION PRESS記事(https://www.fashion-press.net/news/154633)で既に要約採用済みのため重複削除
 2026-12-18  https://spur.hpplus.jp/fashion/news/2026-11-03-mzKz0A/  プレイ・コム デ ギャルソン新作ハートTシャツ(ドット・迷彩柄、11/7発売)の重複記事。同一内容をFASHIONSNAP記事・FASHION PRESS記事(いずれも公開が古い、2026-11-03付)で既に要約採用済みのため重複削除
 2026-12-20  https://www.fukuoka-navi.jp/417890  コム デ ギャルソン ゲリラストアFUKUOKA(薬院、10/27〜12/6開催)のPR記事。会期は既に終了済みで、イベント自体は2026-10-23に別ソース(CDG FREAK)で投稿済み・重複(SNS運用エージェント判定)
+2026-12-26  https://news.yahoo.co.jp/articles/ff70108b0ffcaa93332306071863a0ffd919dfb6/images/005  OCEANSの「シャツの着こなしが上手な大人たち」特集。コム デ ギャルソン・シャツは大人世代4人のコーディネート例の一つとして紹介されるのみで、価格・発売日・取扱店等の核心情報を伴わない意見記事(12/23・12/24・12/25の3日連続で同一判定が続いたため今回登録)
