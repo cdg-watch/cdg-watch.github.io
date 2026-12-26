@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-26T22:03:07.106Z",
+  "updatedAt": "2026-12-26T22:06:18.963Z",
   "items": [
-    {
-      "id": "520f79282e7052dc",
-      "title": "【差がつく大人のミニ財布】A.P.C.、コム デ ギャルソン... 年末のダブル開運日に買うべき7選【12月27日は「大安」×「一粒万倍日」】 - UOMO",
-      "url": "https://www.webuomo.jp/fashion/matome/LzkL2A/",
-      "publishedAt": "2026-12-26T09:00:00.000Z",
-      "publisher": "UOMO",
-      "image": "https://img.webuomo.jp/article/sns/image/1e/1e91538b-55bc-4aa9-a272-5f871c1baaf3-1200x630.jpg",
-      "feed": "WEB UOMO (Google News経由)",
-      "fetchedAt": "2026-12-26T22:02:57.351Z",
-      "summary": null,
-      "tags": [
-        "コラボ"
-      ]
-    },
     {
       "id": "5c38be5efae42da9",
       "title": "Comme des Garcons CDG Coach Jacket \"Black\"の新品/中古服・ブランド古着通販｜スニダン - SNKRDUNK",
@@ -29,18 +15,6 @@
         "二次流通"
       ],
       "importance": 1
-    },
-    {
-      "id": "355cc4f87f618124",
-      "title": "一目惚れしたバッグ♡ 私のお気に入りコムデギャルソン #コムデギャルソン #バッグ紹介 #ピンク髪 - YouTube",
-      "url": "https://youtu.be/eyIozduLLXE?si",
-      "publishedAt": "2026-12-22T01:45:47.000Z",
-      "publisher": "YouTube",
-      "image": null,
-      "feed": "Google News (日本語)",
-      "fetchedAt": "2026-12-26T22:02:57.756Z",
-      "summary": null,
-      "tags": []
     },
     {
       "id": "448b1f554dd3eef5",
@@ -186,10 +160,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/CDGOM-0549.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-26T22:02:57.756Z",
-      "summary": null,
+      "summary": "SNKRDUNKにCOMME des GARCONS HOMMEのセーター「Grey/Charcoal」の二次流通ページが掲載されたが、本稿時点で新品・中古とも出品はなくM/Lサイズは出品待ちの状態。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "d112db75c3a096aa",
@@ -370,24 +345,11 @@
       "image": "https://image.news.livedoor.com/newsimage/stf/f/4/f483e_1845_2237c593_e6bbffdc.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-26T22:02:57.756Z",
-      "summary": null,
+      "summary": "YouTuber「たなかの服」が、発売直後に即完売したコムデギャルソン×ナイキのコラボスニーカー「ドルチェ」をロンドンで入手し、歩きやすさに満足したと紹介する動画を基にした記事。",
       "tags": [
         "コラボ"
-      ]
-    },
-    {
-      "id": "5e74097a6e0fc09f",
-      "title": "【画像】【コムデギャルソン】即完コラボスニーカー「ドルチェ」を入手！ナイキの歩きやすさに感動 - ライブドアニュース",
-      "url": "https://news.livedoor.com/article/image_detail/33055634/?img_id",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "publisher": "ライブドアニュース",
-      "image": "https://image.news.livedoor.com/newsimage/stf/f/4/f483e_1845_2237c593_e6bbffdc.jpg",
-      "feed": "Google News (日本語)",
-      "fetchedAt": "2026-12-26T22:02:57.756Z",
-      "summary": null,
-      "tags": [
-        "コラボ"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "944a0e826b682eaa",
@@ -17592,10 +17554,12 @@
       "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2022/09/s-image5-7.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-26T22:02:57.757Z",
-      "summary": null,
+      "summary": "株式会社ポケモンとコム デ ギャルソンの社内ブランド「CDG」のコラボアイテムが2022年9月23日に発売。CDGらしいモノトーンにピカチュウを融合したコーチジャケットやブルゾン、VANSオールドスクールなどを展開。",
       "tags": [
         "コラボ"
-      ]
+      ],
+      "cluster": "cdg-pokemon-collab-2022",
+      "importance": 1
     },
     {
       "id": "4ff8bbe3964c212d",
