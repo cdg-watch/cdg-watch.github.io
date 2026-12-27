@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-26T22:06:18.963Z",
+  "updatedAt": "2026-12-27T22:03:29.703Z",
   "items": [
+    {
+      "id": "0731b2a567a0f341",
+      "title": "CDG PLAY x Nike Dunks for France to Honor Women's World Cup Run - House of Heat°",
+      "url": "https://houseofheat.co/nike/womens-world-cup-france-cdg-play",
+      "publishedAt": "2026-12-27T21:06:58.000Z",
+      "publisher": "House of Heat°",
+      "image": "https://cdn.sanity.io/images/pu5wtzfc/production/61cd30dba7d9a95f8ef4046658b9c4a69de6007a-2000x2500.jpg?rect=0,725,2000,1050&w=1200&h=630",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-27T22:03:23.943Z",
+      "summary": null,
+      "tags": [
+        "コラボ"
+      ]
+    },
+    {
+      "id": "2cda546922e05941",
+      "title": "Nike Reportedly Taps CPFM, CDG PLAY and POP MART for the 2027 Women’s World Cup - Hypebeast",
+      "url": "https://hypebeast.com/2026/12/nike-2027-womens-world-cup-cpfm-cdg-play-pop-mart-martine-rose-report",
+      "publishedAt": "2026-12-26T00:33:46.000Z",
+      "publisher": "Hypebeast",
+      "image": null,
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-27T22:03:23.943Z",
+      "summary": null,
+      "tags": [
+        "コラボ"
+      ]
+    },
     {
       "id": "5c38be5efae42da9",
       "title": "Comme des Garcons CDG Coach Jacket \"Black\"の新品/中古服・ブランド古着通販｜スニダン - SNKRDUNK",
@@ -30,6 +58,20 @@
         "新作"
       ],
       "importance": 2
+    },
+    {
+      "id": "0733f17d112326ee",
+      "title": "COMME des GARCONS SHIRT Pants \"Navy\"の新品/中古服・ブランド古着通販｜スニダン - SNKRDUNK",
+      "url": "https://snkrdunk.com/apparels/971494",
+      "publishedAt": "2026-12-21T14:15:55.000Z",
+      "publisher": "SNKRDUNK",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/CDGSH-0247.webp",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-27T22:03:23.498Z",
+      "summary": null,
+      "tags": [
+        "二次流通"
+      ]
     },
     {
       "id": "35a369544386348d",
@@ -686,6 +728,18 @@
         "その他"
       ],
       "importance": 1
+    },
+    {
+      "id": "7afe108a72ed2fde",
+      "title": "Kylie Jenner’s Vintage Comme des Garcons Tie-up Dress Has Cutouts Throughout - Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kylie-jenner-vintage-comme-des-100424378.html",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "publisher": "Yahoo",
+      "image": "https://s.yimg.com/lo/mysterio/api/690ec008409692e7cbbb799f2846c888d3d9ead98ed4005f6d5b6eb59771acfb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F619f1755c2699d3e17a73812480307e7",
+      "feed": "Google News (English)",
+      "fetchedAt": "2026-12-27T22:03:23.943Z",
+      "summary": null,
+      "tags": []
     },
     {
       "id": "0435e827eb8c6a46",
