@@ -10,10 +10,12 @@
       "image": "https://cdn.sanity.io/images/pu5wtzfc/production/61cd30dba7d9a95f8ef4046658b9c4a69de6007a-2000x2500.jpg?rect=0,725,2000,1050&w=1200&h=630",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-27T22:03:23.943Z",
-      "summary": null,
+      "summary": "Nikeが2027年女子ワールドカップに向け、フランス代表向けにCDG PLAYとのコラボを準備していると報じられた。ハート柄入りのNike Dunk Lowなど4足のほか移動用ウェアも展開予定で、正式発表はNike.comで2027年4月下旬頃の見込み(SNS発の未確定情報)。",
       "tags": [
         "コラボ"
-      ]
+      ],
+      "cluster": "cdg-nike-womensworldcup2027",
+      "importance": 2
     },
     {
       "id": "2cda546922e05941",
@@ -24,10 +26,11 @@
       "image": null,
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-27T22:03:23.943Z",
-      "summary": null,
+      "summary": "(要約取得不可)",
       "tags": [
         "コラボ"
-      ]
+      ],
+      "cluster": "cdg-nike-womensworldcup2027"
     },
     {
       "id": "5c38be5efae42da9",
@@ -68,10 +71,11 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/CDGSH-0247.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-27T22:03:23.498Z",
-      "summary": null,
+      "summary": "コムデギャルソンシャツの26FWパンツ「Navy」(品番FR-P505)のスニダン出品ページで、現時点では新品・中古とも出品がなく「出品待ち」の状態。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "35a369544386348d",
@@ -738,8 +742,11 @@
       "image": "https://s.yimg.com/lo/mysterio/api/690ec008409692e7cbbb799f2846c888d3d9ead98ed4005f6d5b6eb59771acfb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F619f1755c2699d3e17a73812480307e7",
       "feed": "Google News (English)",
       "fetchedAt": "2026-12-27T22:03:23.943Z",
-      "summary": null,
-      "tags": []
+      "summary": "カイリー・ジェンナーが、深いVネックと非対称なカットアウトが特徴のヴィンテージ・コムデギャルソンのドレスを自身のSNSで披露したと報じられた。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "0435e827eb8c6a46",
