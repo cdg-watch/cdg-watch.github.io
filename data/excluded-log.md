@@ -39,3 +39,4 @@ SNS運用エージェントが「公式コラボでない」「意見記事で�
 2026-12-27  https://www.webuomo.jp/fashion/matome/LzkL2A/  UOMOの「年末のダブル開運日に買うべき7選」ギフトガイド記事。コム デ ギャルソンの該当商品はウォレット コム デ ギャルソン「EXTRA SMALL」シリーズの財布・ポーチで、同シリーズは既存クラスタ`cdg-wallet-parfums-extrasmall-2026`に4件既に要約採用済みのため重複削除
 2026-12-27  https://youtu.be/eyIozduLLXE?si  YouTube「BELLA YouTube」のお気に入りバッグ紹介動画。oEmbedでタイトル以外の本文・説明文が取得できず、商品名・価格・発売日等の核心情報を伴わない個人の感想動画(2026-12-17のたなかの服動画記事と同型判定)のため対象外
 2026-12-27  https://news.livedoor.com/article/image_detail/33055634/?img_id  同一記事(たなかの服のナイキ×コムデギャルソン「ドルチェ」入手動画)の画像ギャラリーページ。topics/detail/33055634/に本体記事として既に要約採用済みのため重複削除
+2026-12-28  https://www.yahoo.com/entertainment/celebrity/fashion/articles/kylie-jenner-vintage-comme-des-100424378.html  カイリー・ジェンナーがヴィンテージCDGタイアップドレスを着用した件(2026-12-05投稿済みのNewsBreak記事と同一エピソード)の重複取材。同一着用報道は2026-12-05〜12-14だけで7件以上のシンジケート記事が確認されており継続的に再発するため、SNS運用エージェントが構造的対象外(重複取材)として登録
