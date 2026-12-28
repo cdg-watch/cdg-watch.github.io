@@ -10,8 +10,11 @@
       "image": null,
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-28T22:03:00.866Z",
-      "summary": null,
-      "tags": []
+      "summary": "表参道系セレクトショップの客によるスナップ企画で、PLAY コム デ ギャルソンのハートエンブレム入りピンクのラウンドネックカーディガンが紹介されている。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "0731b2a567a0f341",
@@ -203,10 +206,11 @@
       "image": "https://cdn.snkrdunk.com/apparel_used_listings/192c5054-fd20-45b3-9a20-27baee61d659/7709782.jpeg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-28T22:03:00.866Z",
-      "summary": null,
+      "summary": "中古流通サイトのSNKRDUNKに、コムデギャルソンのPVCクラフトトートバッグ(ブラウン×ピンク、FREEサイズ)が美品として11,400円で出品されている。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "a374732494775f96",
@@ -340,10 +344,11 @@
       "image": "https://cdn.snkrdunk.com/apparel_used_listings/8da75967-8713-437e-a520-2a75f6aaf7b5/7759641.jpeg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-28T22:03:00.866Z",
-      "summary": null,
+      "summary": "中古流通サイトのSNKRDUNKに、コムデギャルソンのフリルデザインが入った黒のコットンナイロン製カットソー(XSサイズ)が美品として21,890円で出品されている。",
       "tags": [
         "二次流通"
-      ]
+      ],
+      "importance": 1
     },
     {
       "id": "e57102b7d50226dc",
@@ -16864,8 +16869,11 @@
       "image": "https://img-spur.hpplus.jp/image/08/0888ea54-acd9-4f6e-a16c-24e88eaad945-6704x4427.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-28T22:03:00.868Z",
-      "summary": null,
-      "tags": []
+      "summary": "ファッションエディターが、パリコレ取材用にきちんと感のある黒のウールジャケットを探し歩いた末、表参道GYREでコム デ ギャルソン オム プリュスの一着(9万3,500円)に出会った体験を綴るコラム記事。",
+      "tags": [
+        "その他"
+      ],
+      "importance": 1
     },
     {
       "id": "de80750be586e0bc",
