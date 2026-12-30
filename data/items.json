@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:03:05.336Z",
+  "updatedAt": "2026-12-30T22:03:09.095Z",
   "items": [
     {
       "id": "3006e1ab7de57588",
@@ -15,6 +15,18 @@
         "その他"
       ],
       "importance": 1
+    },
+    {
+      "id": "25bb3594addc678a",
+      "title": "【2026年ベストバイ】繊研新聞 小笠原拓郎が今年買って良かったモノ - Fashionsnap.com",
+      "url": "https://www.fashionsnap.com/article/2026bestbuy-takuro-ogasawara/",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "publisher": "Fashionsnap.com",
+      "image": "https://fashionsnap-assets.com/asset/format=auto,width=1280,height=670,gravity=auto,fit=pad/article/images/2026/12/011544a0-4d5a-43e4-b817-bbcb5b54f269.jpg",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-30T22:03:02.400Z",
+      "summary": null,
+      "tags": []
     },
     {
       "id": "0731b2a567a0f341",
@@ -603,6 +615,20 @@
       ],
       "cluster": "undercover-cindysherman-cdgdm-2026",
       "importance": 3
+    },
+    {
+      "id": "33b8fc0c115a879f",
+      "title": "Dover Street Market x VERDY x COMME des GARCONS Vick Vinyl Toy \"Multi\"の新品/中古服・ブランド古着通販｜スニダン - SNKRDUNK",
+      "url": "https://snkrdunk.com/apparels/963309",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "publisher": "SNKRDUNK",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/DSM-0281.webp",
+      "feed": "Google News (日本語)",
+      "fetchedAt": "2026-12-30T22:03:02.400Z",
+      "summary": null,
+      "tags": [
+        "二次流通"
+      ]
     },
     {
       "id": "4a2c1060394ae27e",
