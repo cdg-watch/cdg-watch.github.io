@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:03:09.095Z",
+  "updatedAt": "2026-12-30T22:04:53.597Z",
   "items": [
     {
       "id": "3006e1ab7de57588",
@@ -25,8 +25,11 @@
       "image": "https://fashionsnap-assets.com/asset/format=auto,width=1280,height=670,gravity=auto,fit=pad/article/images/2026/12/011544a0-4d5a-43e4-b817-bbcb5b54f269.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-30T22:03:02.400Z",
-      "summary": null,
-      "tags": []
+      "summary": "繊研新聞・小笠原拓郎氏による「2026年ベストバイ」企画で、コム デ ギャルソンの2026年秋冬バッグ2型(レザーバッグと立体装飾付きバッグ)が購入品として紹介され、黒に回帰した26AWショーへの高評価や27SSの路線への言及もある。",
+      "tags": [
+        "ショー/コレクション"
+      ],
+      "importance": 1
     },
     {
       "id": "0731b2a567a0f341",
@@ -625,10 +628,13 @@
       "image": "https://cdn.snkrdunk.com/upload_bg_removed/DSM-0281.webp",
       "feed": "Google News (日本語)",
       "fetchedAt": "2026-12-30T22:03:02.400Z",
-      "summary": null,
+      "summary": "ドーバーストリートマーケット×VERDY×コムデギャルソンのコラボビニールトイ「Vick Vinyl Toy \"Multi\"」(定価32,450円、2026年12月10日発売の「Verdy Holidays at DSM」第1弾アイテム)が、フリマアプリ「スニダン」で36,000円から出品されている。",
       "tags": [
+        "コラボ",
         "二次流通"
-      ]
+      ],
+      "importance": 1,
+      "cluster": "verdy-holidays-dsm-cdgwallet-2026"
     },
     {
       "id": "4a2c1060394ae27e",
