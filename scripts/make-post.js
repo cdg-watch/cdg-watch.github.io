@@ -80,6 +80,15 @@ function parseDigest(md) {
     // 空行・次の項目・引用行に当たったら連結をやめる。
     let consumed = 0;
     let titleMatch = titleM;
+    // 見出しが太字・リンクいずれでも装飾されていない素のプレーンテキスト形式
+    // (- 見出し — 本文、次行にURL)にも対応する(directive: 2026-12-31分の
+    // digestがこの形式で、太字/リンク前提のtitleMが1件もマッチせず抽出が全滅していた)。
+    // 複数行連結ループ(太字が次行に続くケース用)より前に試す。後にすると
+    // 既に1行で完結しているプレーン見出しの次行(URL行)まで誤って連結してしまう。
+    if (!titleMatch) {
+      const plainM = rest.match(/^([^*\[].+?)\s*—\s*(.*)$/);
+      if (plainM) titleMatch = [null, undefined, plainM[1], plainM[2]];
+    }
     while (
       !titleMatch &&
       consumed < 2 &&
