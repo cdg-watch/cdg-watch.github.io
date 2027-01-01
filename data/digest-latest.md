@@ -1,14 +1,15 @@
-# CDG Watch 日次ダイジェスト 2027-01-01
+# CDG Watch 日次ダイジェスト 2027-01-02
 
-collect.jsで新規0件収集(既存1251件のまま)。`summary: null` の項目は0件で、要約待ちバックログなし。
+collect.jsで新規3件収集(既存1254件)。うち1件(SEOコンテンツファーム記事)を無関係記事として削除し、最終1253件。`summary: null` の項目は2件で、両方とも本日要約完了(バックログなし)。
 
 ## 今日の要点
 
-- 本日該当なし(新着収集0件、未要約バックログもなし)。
+- コムデギャルソン25AW「戦争なんてクソ食らえ」コレクションを、YouTuber「たなかの服」氏が2026年ベストバイとして紹介(ナポレオンジャケット等、軍服モチーフに色彩・花を組み合わせた反戦テーマを高評価)。https://news.livedoor.com/article/detail/33200587/
+- ⚠古 The Impressionが2026年3月のパリコレで発表されたコムデギャルソン2026年秋冬コレクションのランウェイ写真ギャラリー(レビュースコア9)。既存の同ショー別ギャラリー記事と共通クラスタ`cdg-26aw-show`を付与。https://theimpression.com/comme-des-garcons-fall-2026-fashion-show/
 
 ## 削除・重複
 
-- 本日該当なし。
+- 「最寄りのコムデギャルソン店舗・取扱店ガイド」(abvmucet25.co.in)をSEOコンテンツファーム記事(無関係記事)として削除、`excluded-log.md`に登録。
 
 ## 要約取得不可
 
@@ -16,9 +17,10 @@ collect.jsで新規0件収集(既存1251件のまま)。`summary: null` の項�
 
 ## リリースカレンダー・重要度・cluster
 
-- productDrops: 本日要約した記事なしのため追加なし。
-- storeLaunches: 本日(JST)金曜につき対象外(CDG FREAKスケジュール確認は月曜のみ)。
-- importance / cluster: 本日分の新規・要約項目なしのため対象なし。
+- productDrops: 本日要約した記事に未来の発売日記載なし(2件とも既発売/終了済みコレクションの話題)のため追加なし。
+- storeLaunches: 本日(JST)土曜につき対象外(CDG FREAKスケジュール確認は月曜のみ)。
+- importance: 新規要約2件にともに1を付与(小ネタ・過去ショー話題のため低め)。
+- cluster: The Impressionの2ギャラリー記事(本日分+既存分)に`cdg-26aw-show`を付与し紐付け。
 
 ## directive
 

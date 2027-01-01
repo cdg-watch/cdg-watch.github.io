@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:03:23.874Z",
+  "updatedAt": "2027-01-01T22:06:17.057Z",
   "items": [
     {
       "id": "db07ed1a7bdd3ec7",
@@ -10,8 +10,11 @@
       "image": "https://image.news.livedoor.com/newsimage/stf/0/f/0fb00_1845_1e0eefdb_0961b09a.jpg",
       "feed": "Google News (日本語)",
       "fetchedAt": "2027-01-01T22:03:14.976Z",
-      "summary": null,
-      "tags": []
+      "summary": "YouTuber「たなかの服」氏が2026年ベストバイとしてコムデギャルソン25AW「戦争なんてクソ食らえ」コレクションのナポレオンジャケット等を紹介。軍服モチーフに色彩や花を組み合わせた反戦テーマのデザインを高く評価し、着用感やサイズ選びの実体験も語っている。",
+      "tags": [
+        "ショー/コレクション"
+      ],
+      "importance": 1
     },
     {
       "id": "3006e1ab7de57588",
@@ -223,18 +226,6 @@
         "二次流通"
       ],
       "importance": 1
-    },
-    {
-      "id": "c925f328dc519f75",
-      "title": "最寄りのコムデギャルソン店舗・取扱店ガイド - www.abvmucet25.co.in",
-      "url": "https://www.abvmucet25.co.in/lifestyle/komudegyarusontenpochikaku-75259/",
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "publisher": "www.abvmucet25.co.in",
-      "image": "https://www.abvmucet25.co.in/assets/og-default.jpg",
-      "feed": "Google News (日本語)",
-      "fetchedAt": "2027-01-01T22:03:14.976Z",
-      "summary": null,
-      "tags": []
     },
     {
       "id": "8d27021b50427a7d",
@@ -12738,7 +12729,8 @@
       "tags": [
         "ショー/コレクション"
       ],
-      "image": "https://theimpression.com/wp-content/uploads/2026/03/comme-des-garcons-clp-f26-048.jpg"
+      "image": "https://theimpression.com/wp-content/uploads/2026/03/comme-des-garcons-clp-f26-048.jpg",
+      "cluster": "cdg-26aw-show"
     },
     {
       "id": "12eeed729b2ef2d8",
@@ -12749,8 +12741,12 @@
       "image": "https://theimpression.com/wp-content/uploads/2026/03/isi00409-11904628.jpg",
       "feed": "Google News (English)",
       "fetchedAt": "2027-01-01T22:03:15.410Z",
-      "summary": null,
-      "tags": []
+      "summary": "The Impressionが2026年3月のパリコレで発表されたコムデギャルソン2026年秋冬コレクションのランウェイ写真ギャラリーを掲載(レビュースコア9)。コレクションのテーマやデザインに関する本文記述はなし。",
+      "tags": [
+        "ショー/コレクション"
+      ],
+      "importance": 1,
+      "cluster": "cdg-26aw-show"
     },
     {
       "id": "841cf5b9f3f460a8",
